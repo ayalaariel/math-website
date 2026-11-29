@@ -4538,6 +4538,14 @@
     "file": "materials/10/10-thales-proofs-worksheet.pdf"
   },
   {
+    "grade": "10",
+    "level": "5",
+    "topic": "גאומטריה: משפט תאלס",
+    "title": "מצגת – משפט תאלס, הרחבה 1: היחס בין הקטעים המקבילים – הוכחה צעד אחר צעד, דוגמה פתורה ותרגול מהספר עם פתרונות (PDF)",
+    "type": "presentation",
+    "file": "materials/10/10-thales-extension1-presentation.pdf"
+  },
+  {
     "grade": "8",
     "level": "b",
     "domain": "geometry",
