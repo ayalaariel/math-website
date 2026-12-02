@@ -6,7 +6,8 @@
     "topic": "יחס, פרופורציה וקנה מידה",
     "title": "דף חזרה בנושא יחס",
     "type": "worksheet",
-    "file": "materials/8/8-288.pdf"
+    "file": "materials/8/8-288.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -15,7 +16,8 @@
     "topic": "משפט פיתגורס",
     "title": "פיתגורס פונקציות",
     "type": "presentation",
-    "file": "materials/8/8-452.pdf"
+    "file": "materials/8/8-452.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -24,7 +26,8 @@
     "topic": "משפט פיתגורס",
     "title": "פיתגורס פונקציות",
     "type": "presentation",
-    "file": "materials/8/8-452.pdf"
+    "file": "materials/8/8-452.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -33,7 +36,8 @@
     "topic": "אחוזים",
     "title": "אחוזים",
     "type": "presentation",
-    "file": "materials/8/8-432.pdf"
+    "file": "materials/8/8-432.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -42,7 +46,8 @@
     "topic": "אחוזים",
     "title": "אחוזים",
     "type": "presentation",
-    "file": "materials/8/8-432.pdf"
+    "file": "materials/8/8-432.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -51,7 +56,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "נוסחאות לחישוב ערך החציון",
     "type": "summary",
-    "file": "materials/8/8-477.pdf"
+    "file": "materials/8/8-477.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -60,7 +66,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "נוסחאות לחישוב ערך החציון",
     "type": "summary",
-    "file": "materials/8/8-477.pdf"
+    "file": "materials/8/8-477.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -69,7 +76,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "תרגול סטטיסטיקה ח הקבצה ב כולל דיאגרמות",
     "type": "worksheet",
-    "file": "materials/8/8-345.pdf"
+    "file": "materials/8/8-345.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -78,7 +86,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "פונקציה קווית סיכום",
     "type": "summary",
-    "file": "materials/8/8-479.pdf"
+    "file": "materials/8/8-479.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -87,7 +96,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "פונקציה קווית סיכום",
     "type": "summary",
-    "file": "materials/8/8-479.pdf"
+    "file": "materials/8/8-479.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -96,7 +106,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "שאלות אינטגרטיביות בפונקציה קווית עם שטחים",
     "type": "worksheet",
-    "file": "materials/8/8-1107.pdf"
+    "file": "materials/8/8-1107.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -105,7 +116,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "בעיות מילוליות",
     "type": "presentation",
-    "file": "materials/8/8-436.pdf"
+    "file": "materials/8/8-436.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -114,7 +126,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "בעיות מילוליות",
     "type": "presentation",
-    "file": "materials/8/8-436.pdf"
+    "file": "materials/8/8-436.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -123,7 +136,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "משוואות ובעיות מילוליות עמוד 182",
     "type": "presentation",
-    "file": "materials/8/8-443.pdf"
+    "file": "materials/8/8-443.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -132,7 +146,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "משוואות ובעיות מילוליות עמוד 182",
     "type": "presentation",
-    "file": "materials/8/8-443.pdf"
+    "file": "materials/8/8-443.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -141,7 +156,8 @@
     "topic": "דמיון משולשים",
     "title": "דימיון משולשים שאלות לתרגול",
     "type": "presentation",
-    "file": "materials/8/8-438.pdf"
+    "file": "materials/8/8-438.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -150,7 +166,8 @@
     "topic": "דמיון משולשים",
     "title": "דימיון משולשים שאלות לתרגול",
     "type": "presentation",
-    "file": "materials/8/8-438.pdf"
+    "file": "materials/8/8-438.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -159,7 +176,8 @@
     "topic": "דמיון משולשים",
     "title": "משימת הערכה מס' 1 כיתה ח",
     "type": "worksheet",
-    "file": "materials/8/8-526.pdf"
+    "file": "materials/8/8-526.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -168,7 +186,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "דף חזרה על מושגים",
     "type": "worksheet",
-    "file": "materials/8/8-291.pdf"
+    "file": "materials/8/8-291.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -177,7 +196,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "דף חזרה על מושגים",
     "type": "worksheet",
-    "file": "materials/8/8-291.pdf"
+    "file": "materials/8/8-291.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -186,7 +206,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "חידונים לפעילות סוף שנה",
     "type": "worksheet",
-    "file": "materials/8/8-308.pdf"
+    "file": "materials/8/8-308.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -194,7 +215,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן עמט ומצויינות ח סוף שנה",
     "type": "exam",
-    "file": "materials/8/8-1307.pdf"
+    "file": "materials/8/8-1307.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -203,7 +225,8 @@
     "topic": "לא שויך",
     "title": "מצגת שיעור 1 כיתה ח",
     "type": "presentation",
-    "file": "materials/8/8-442.pdf"
+    "file": "materials/8/8-442.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -212,7 +235,8 @@
     "topic": "לא שויך",
     "title": "מצגת שיעור 1 כיתה ח",
     "type": "presentation",
-    "file": "materials/8/8-442.pdf"
+    "file": "materials/8/8-442.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -221,7 +245,8 @@
     "topic": "משפט פיתגורס",
     "title": "דף תרגול משפט פיתגורס",
     "type": "worksheet",
-    "file": "materials/8/8-1009.pdf"
+    "file": "materials/8/8-1009.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -230,7 +255,8 @@
     "topic": "משפט פיתגורס",
     "title": "דף עבודה משפט פיתגורס כיתה ח ניתן לעריכה",
     "type": "worksheet",
-    "file": "materials/8/8-297.pdf"
+    "file": "materials/8/8-297.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -239,7 +265,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "ממוצע סטטיסטיקה כיתה ח",
     "type": "presentation",
-    "file": "materials/8/8-440.pdf"
+    "file": "materials/8/8-440.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -248,7 +275,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "ממוצע סטטיסטיקה כיתה ח",
     "type": "presentation",
-    "file": "materials/8/8-440.pdf"
+    "file": "materials/8/8-440.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -257,7 +285,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "סטטיסטיקה שיעור 1",
     "type": "presentation",
-    "file": "materials/8/8-448.pdf"
+    "file": "materials/8/8-448.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -266,7 +295,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "סטטיסטיקה שיעור 1",
     "type": "presentation",
-    "file": "materials/8/8-448.pdf"
+    "file": "materials/8/8-448.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -275,7 +305,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "סטטיסטיקה שיעור 2 שכיחות יחסית",
     "type": "presentation",
-    "file": "materials/8/8-1225.pdf"
+    "file": "materials/8/8-1225.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -284,7 +315,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "סטטיסטיקה שיעור 2 שכיחות יחסית",
     "type": "presentation",
-    "file": "materials/8/8-1225.pdf"
+    "file": "materials/8/8-1225.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -293,7 +325,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "שיעור מס' 1 כיתה ח'",
     "type": "presentation",
-    "file": "materials/8/8-455.pdf"
+    "file": "materials/8/8-455.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -302,7 +335,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "שיעור מס' 1 כיתה ח'",
     "type": "presentation",
-    "file": "materials/8/8-455.pdf"
+    "file": "materials/8/8-455.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -311,7 +345,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "תרגול סטטיסטיקה ח הקבצה ב",
     "type": "worksheet",
-    "file": "materials/8/8-344.pdf"
+    "file": "materials/8/8-344.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -320,7 +355,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "בעיות מילוליות + משוואות",
     "type": "presentation",
-    "file": "materials/8/8-435.pdf"
+    "file": "materials/8/8-435.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -329,7 +365,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "בעיות מילוליות + משוואות",
     "type": "presentation",
-    "file": "materials/8/8-435.pdf"
+    "file": "materials/8/8-435.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -338,7 +375,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "בעיות תנועה סוג 3",
     "type": "presentation",
-    "file": "materials/8/8-437.pdf"
+    "file": "materials/8/8-437.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -347,7 +385,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "בעיות תנועה סוג 3",
     "type": "presentation",
-    "file": "materials/8/8-437.pdf"
+    "file": "materials/8/8-437.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -356,7 +395,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "נקודות חיתוך בין ישרים",
     "type": "presentation",
-    "file": "materials/8/8-447.pdf"
+    "file": "materials/8/8-447.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -365,7 +405,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "נקודות חיתוך בין ישרים",
     "type": "presentation",
-    "file": "materials/8/8-447.pdf"
+    "file": "materials/8/8-447.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -374,7 +415,8 @@
     "topic": "משולשים: צלעות, תיכון, זווית חיצונית, שווה שוקיים",
     "title": "תיכון למשולש",
     "type": "presentation",
-    "file": "materials/8/8-459.pdf"
+    "file": "materials/8/8-459.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -383,7 +425,8 @@
     "topic": "משולשים: צלעות, תיכון, זווית חיצונית, שווה שוקיים",
     "title": "תיכון למשולש",
     "type": "presentation",
-    "file": "materials/8/8-459.pdf"
+    "file": "materials/8/8-459.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -392,7 +435,8 @@
     "topic": "דמיון משולשים",
     "title": "מצגת: דמיון משולשים",
     "type": "presentation",
-    "file": "materials/8/8-431.pdf"
+    "file": "materials/8/8-431.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -401,7 +445,8 @@
     "topic": "דמיון משולשים",
     "title": "מצגת: דמיון משולשים",
     "type": "presentation",
-    "file": "materials/8/8-431.pdf"
+    "file": "materials/8/8-431.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -410,7 +455,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן 2 כיתה ח הקבצה א",
     "type": "exam",
-    "file": "materials/8/8-509.pdf"
+    "file": "materials/8/8-509.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -419,7 +465,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן 4",
     "type": "exam",
-    "file": "materials/8/8-378.pdf"
+    "file": "materials/8/8-378.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -428,7 +475,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן 4 ח א1 פברואר",
     "type": "exam",
-    "file": "materials/8/8-510.pdf"
+    "file": "materials/8/8-510.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -437,7 +485,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן 4 כיתות ח א1ת",
     "type": "exam",
-    "file": "materials/8/8-511.pdf"
+    "file": "materials/8/8-511.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -446,7 +495,8 @@
     "topic": "לא שויך",
     "title": "עבודה לפסח כיתה ח",
     "type": "worksheet",
-    "file": "materials/8/8-483.pdf"
+    "file": "materials/8/8-483.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -455,7 +505,8 @@
     "topic": "יחס, פרופורציה וקנה מידה",
     "title": "דף עבודה: יחס ופרופורציה",
     "type": "worksheet",
-    "file": "materials/8/8-274-upgraded.pdf"
+    "file": "materials/8/8-274-upgraded.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -464,7 +515,8 @@
     "topic": "משפט פיתגורס",
     "title": "בוחן: פיתגורס ופונקציה קווית",
     "type": "quiz",
-    "file": "materials/8/8-355-upgraded.pdf"
+    "file": "materials/8/8-355-upgraded.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -473,7 +525,8 @@
     "topic": "משפט פיתגורס",
     "title": "דף עבודה: שורשים ומשפט פיתגורס",
     "type": "worksheet",
-    "file": "materials/8/8-1092-upgraded.pdf"
+    "file": "materials/8/8-1092-upgraded.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -482,7 +535,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "דף עבודה: ממוצע, טווח, שכיח וחציון",
     "type": "worksheet",
-    "file": "materials/8/8-341-upgraded.pdf"
+    "file": "materials/8/8-341-upgraded.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -491,7 +545,8 @@
     "topic": "יחס, פרופורציה וקנה מידה",
     "title": "כיתה ח א'2 מבדק מס' 2 בנושא חלוקה לפי יחס נתון ספטמבר",
     "type": "exam",
-    "file": "materials/8/8-532.pdf"
+    "file": "materials/8/8-532.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -500,7 +555,8 @@
     "topic": "משפט פיתגורס",
     "title": "משחק משפט פיתגורס",
     "type": "game",
-    "file": "materials/8/8-1234.pdf"
+    "file": "materials/8/8-1234.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -509,7 +565,8 @@
     "topic": "משפט פיתגורס",
     "title": "משחק משפט פיתגורס",
     "type": "game",
-    "file": "materials/8/8-1234.pdf"
+    "file": "materials/8/8-1234.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -518,7 +575,8 @@
     "topic": "משפט פיתגורס",
     "title": "משפט פיתגורס",
     "type": "presentation",
-    "file": "materials/8/8-1219.pdf"
+    "file": "materials/8/8-1219.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -527,7 +585,8 @@
     "topic": "משפט פיתגורס",
     "title": "משפט פיתגורס",
     "type": "presentation",
-    "file": "materials/8/8-1219.pdf"
+    "file": "materials/8/8-1219.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -536,7 +595,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "פונקציה קווית תרגול",
     "type": "worksheet",
-    "file": "materials/8/8-1080.pdf"
+    "file": "materials/8/8-1080.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -545,7 +605,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "בעיות כלליות",
     "type": "presentation",
-    "file": "materials/8/8-434.pdf"
+    "file": "materials/8/8-434.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -554,7 +615,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "בעיות כלליות",
     "type": "presentation",
-    "file": "materials/8/8-434.pdf"
+    "file": "materials/8/8-434.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -563,7 +625,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "תרגול שיטת ההצבה",
     "type": "worksheet",
-    "file": "materials/8/8-1122.pdf"
+    "file": "materials/8/8-1122.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -572,7 +635,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "תרגול משוואות שתי נעלמים",
     "type": "worksheet",
-    "file": "materials/8/8-1123.pdf"
+    "file": "materials/8/8-1123.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -581,7 +645,8 @@
     "topic": "חפיפת משולשים",
     "title": "מצגת משפט חפיפה ראשון",
     "type": "presentation",
-    "file": "materials/8/8-1211.pdf"
+    "file": "materials/8/8-1211.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -590,7 +655,8 @@
     "topic": "חפיפת משולשים",
     "title": "מצגת משפט חפיפה ראשון",
     "type": "presentation",
-    "file": "materials/8/8-1211.pdf"
+    "file": "materials/8/8-1211.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -599,7 +665,8 @@
     "topic": "מערכת משוואות",
     "title": "מערכת משוואות",
     "type": "worksheet",
-    "file": "materials/8/8-1041.pdf"
+    "file": "materials/8/8-1041.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -608,7 +675,8 @@
     "topic": "דמיון משולשים",
     "title": "משחק לפתיחת שנה כיתה ח חנמ",
     "type": "game",
-    "file": "materials/8/8-471.pdf"
+    "file": "materials/8/8-471.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -617,7 +685,8 @@
     "topic": "דמיון משולשים",
     "title": "משחק לפתיחת שנה כיתה ח חנמ",
     "type": "game",
-    "file": "materials/8/8-471.pdf"
+    "file": "materials/8/8-471.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -626,7 +695,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "חומר למבחן 1 כיתה ח הקבצה א",
     "type": "summary",
-    "file": "materials/8/8-497.pdf"
+    "file": "materials/8/8-497.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -635,7 +705,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כרטיס מבחן מס' 5 לכיתה ח",
     "type": "exam",
-    "file": "materials/8/8-546.pdf"
+    "file": "materials/8/8-546.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -644,7 +715,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן דצמבר כולל פיתרון",
     "type": "exam",
-    "file": "materials/8/8-379.pdf"
+    "file": "materials/8/8-379.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -653,7 +725,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן ח מרץ",
     "type": "exam",
-    "file": "materials/8/8-394.pdf"
+    "file": "materials/8/8-394.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -662,7 +735,8 @@
     "topic": "משפט פיתגורס",
     "title": "דף עבודה: משפט פיתגורס, מציאת היתר והניצב",
     "type": "worksheet",
-    "file": "materials/8/8-995-upgraded.pdf"
+    "file": "materials/8/8-995-upgraded.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -671,7 +745,8 @@
     "topic": "משפט פיתגורס",
     "title": "דף עבודה: משפט פיתגורס",
     "type": "worksheet",
-    "file": "materials/8/8-996-upgraded.pdf"
+    "file": "materials/8/8-996-upgraded.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -680,7 +755,8 @@
     "topic": "משפט פיתגורס",
     "title": "חוברת תרגול: משפט פיתגורס",
     "type": "worksheet",
-    "file": "materials/8/8-1091-upgraded.pdf"
+    "file": "materials/8/8-1091-upgraded.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -689,7 +765,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "דף עבודה: חציון",
     "type": "worksheet",
-    "file": "materials/8/8-294-upgraded.pdf"
+    "file": "materials/8/8-294-upgraded.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -698,7 +775,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "מצגת: סטטיסטיקה, שיעור 2",
     "type": "presentation",
-    "file": "materials/8/8-454-upgraded.pdf"
+    "file": "materials/8/8-454-upgraded.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -707,7 +785,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "מצגת: סטטיסטיקה, שיעור 2",
     "type": "presentation",
-    "file": "materials/8/8-454-upgraded.pdf"
+    "file": "materials/8/8-454-upgraded.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -716,7 +795,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "דף עבודה: שכיחות יחסית",
     "type": "worksheet",
-    "file": "materials/8/8-347-upgraded.pdf"
+    "file": "materials/8/8-347-upgraded.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -725,7 +805,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "תרגילי חזרה: סטטיסטיקה",
     "type": "worksheet",
-    "file": "materials/8/8-348-upgraded.pdf"
+    "file": "materials/8/8-348-upgraded.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -734,7 +815,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "חוברת חזרה למבחן כיתה ח'",
     "type": "worksheet",
-    "file": "materials/8/8-360.pdf"
+    "file": "materials/8/8-360.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -743,7 +825,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן מסכם כיתה ח'",
     "type": "exam",
-    "file": "materials/8/8-409.pdf"
+    "file": "materials/8/8-409.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -752,7 +835,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "הכנה למבחן פתיחת שנה כיתה ח",
     "type": "worksheet",
-    "file": "materials/8/8-358.pdf"
+    "file": "materials/8/8-358.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -761,7 +845,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "הכנה למיצב",
     "type": "worksheet",
-    "file": "materials/8/8-427.pdf"
+    "file": "materials/8/8-427.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -770,7 +855,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "חוברת חזרה למבחן כיתה ח הקבצה א",
     "type": "worksheet",
-    "file": "materials/8/8-495.pdf"
+    "file": "materials/8/8-495.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -779,7 +865,8 @@
     "topic": "לא שויך",
     "title": "פיצוחים 2",
     "type": "worksheet",
-    "file": "materials/8/8-473.pdf"
+    "file": "materials/8/8-473.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -788,7 +875,8 @@
     "topic": "לא שויך",
     "title": "פיצוחים",
     "type": "worksheet",
-    "file": "materials/8/8-474.pdf"
+    "file": "materials/8/8-474.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -797,7 +885,8 @@
     "topic": "סטטיסטיקה: שכיחות, מדדי מרכז",
     "title": "עבודת קיץ ח' איילה אריאל",
     "type": "summer",
-    "file": "materials/8/8-487.pdf"
+    "file": "materials/8/8-487.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -806,7 +895,8 @@
     "topic": "אחוזים",
     "title": "עבודת קיץ ח רמה ב",
     "type": "summer",
-    "file": "materials/8/8-563.pdf"
+    "file": "materials/8/8-563.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -815,7 +905,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "עבודת קיץ לבוגרי כיתה ח",
     "type": "summer",
-    "file": "materials/8/8-488.pdf"
+    "file": "materials/8/8-488.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -824,7 +915,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "חזרה למבחן 3 כיתה ח הקבצה א",
     "type": "worksheet",
-    "file": "materials/8/8-498.pdf"
+    "file": "materials/8/8-498.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -833,7 +925,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "חזרה על חומר של כיתה ח",
     "type": "worksheet",
-    "file": "materials/8/8-307.pdf"
+    "file": "materials/8/8-307.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -842,7 +935,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כרטיס מבחן 2 כיתה ח",
     "type": "exam",
-    "file": "materials/8/8-369.pdf"
+    "file": "materials/8/8-369.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -851,7 +945,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כרטיס מבחן ח א2 9.1",
     "type": "exam",
-    "file": "materials/8/8-538.pdf"
+    "file": "materials/8/8-538.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -860,7 +955,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כרטיס מבחן ח הקבצה א2",
     "type": "exam",
-    "file": "materials/8/8-539.pdf"
+    "file": "materials/8/8-539.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -869,7 +965,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כרטיס מבחן כיתה ח הקבצה א",
     "type": "exam",
-    "file": "materials/8/8-507.pdf"
+    "file": "materials/8/8-507.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -878,7 +975,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כרטיס מבחן כיתה ח הקבצה ב",
     "type": "exam",
-    "file": "materials/8/8-542.pdf"
+    "file": "materials/8/8-542.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -887,7 +985,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כרטיס מבחן כיתה ח",
     "type": "exam",
-    "file": "materials/8/8-372.pdf"
+    "file": "materials/8/8-372.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -896,7 +995,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן 2 כיתה ח'",
     "type": "exam",
-    "file": "materials/8/8-377.pdf"
+    "file": "materials/8/8-377.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -905,7 +1005,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן ח הקבצה א2 איילה אריאל",
     "type": "exam",
-    "file": "materials/8/8-551.pdf"
+    "file": "materials/8/8-551.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -914,7 +1015,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן ח לדוגמה",
     "type": "exam",
-    "file": "materials/8/8-390.pdf"
+    "file": "materials/8/8-390.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -923,7 +1025,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן כיתה ח",
     "type": "exam",
-    "file": "materials/8/8-397.pdf"
+    "file": "materials/8/8-397.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -932,7 +1035,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן כיתה ח הקבצה א",
     "type": "exam",
-    "file": "materials/8/8-517.pdf"
+    "file": "materials/8/8-517.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -941,7 +1045,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן מסכם כיתה ח",
     "type": "exam",
-    "file": "materials/8/8-410.pdf"
+    "file": "materials/8/8-410.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -949,7 +1054,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן כיתה ח עמט ומצויינות – ינואר 2021",
     "type": "exam",
-    "file": "materials/8/8-1309.pdf"
+    "file": "materials/8/8-1309.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -958,7 +1064,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "עבודת קיץ ח רמה א",
     "type": "summer",
-    "file": "materials/8/8-561.pdf"
+    "file": "materials/8/8-561.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -967,7 +1074,8 @@
     "topic": "משולשים: צלעות, תיכון, זווית חיצונית, שווה שוקיים",
     "title": "משולש שווה שוקיים ודלתון",
     "type": "worksheet",
-    "file": "materials/8/8-1058.pdf"
+    "file": "materials/8/8-1058.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -976,7 +1084,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "בוחן מעברים בין ייצוגי פונקציה קווית",
     "type": "quiz",
-    "file": "materials/8/8-528.pdf"
+    "file": "materials/8/8-528.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -985,7 +1094,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "בוחן פונקציה קווית שיפוע",
     "type": "quiz",
-    "file": "materials/8/8-354.pdf"
+    "file": "materials/8/8-354.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -994,7 +1104,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "דף עבודה פונקציה קווית שיפוע +ייצוג אלגברי",
     "type": "worksheet",
-    "file": "materials/8/8-295.pdf"
+    "file": "materials/8/8-295.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1003,7 +1114,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "דף עבודה פונקציה קווית ח",
     "type": "worksheet",
-    "file": "materials/8/8-296.pdf"
+    "file": "materials/8/8-296.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1012,7 +1124,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "פונקציה קווית חזרה שיפועים",
     "type": "worksheet",
-    "file": "materials/8/8-1078.pdf"
+    "file": "materials/8/8-1078.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1021,7 +1134,8 @@
     "topic": "חפיפת משולשים",
     "title": "כיתה ח א2 מבחן 1 בנושא יחס וחפיפת משולשים עותק מתוקן",
     "type": "exam",
-    "file": "materials/8/8-536.pdf"
+    "file": "materials/8/8-536.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1030,7 +1144,8 @@
     "topic": "חפיפת משולשים",
     "title": "כרטיס מבחן כיתה ח יחס ישר הפוך ופרופורציה חפיפת משולשים",
     "type": "exam",
-    "file": "materials/8/8-371.pdf"
+    "file": "materials/8/8-371.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1039,7 +1154,8 @@
     "topic": "חפיפת משולשים",
     "title": "מבדק מס 2 בנושא משולשים חופפים וצלע או זווית משותפת",
     "type": "quiz",
-    "file": "materials/8/8-548.pdf"
+    "file": "materials/8/8-548.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1048,7 +1164,8 @@
     "topic": "חפיפת משולשים",
     "title": "מבחן 1 במתמטיקה יחס, יחס ישר, פרופורציה, משולשים חופפים עמודים 170 204, 129 148",
     "type": "exam",
-    "file": "materials/8/8-550.pdf"
+    "file": "materials/8/8-550.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1057,7 +1174,8 @@
     "topic": "חפיפת משולשים",
     "title": "משפט חפיפה ראשון",
     "type": "worksheet",
-    "file": "materials/8/8-1066.pdf"
+    "file": "materials/8/8-1066.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1066,7 +1184,8 @@
     "topic": "חפיפת משולשים",
     "title": "מבחן ח 1 אוקטובר יחס פרופורציה וחפיפה",
     "type": "exam",
-    "file": "materials/8/8-519.pdf"
+    "file": "materials/8/8-519.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1075,7 +1194,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "חזרה למבחן 3 כיתה ח",
     "type": "worksheet",
-    "file": "materials/8/8-364.pdf"
+    "file": "materials/8/8-364.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1084,7 +1204,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כיתה ח א2 כרטיס מבחן 1 (4 עמודים)",
     "type": "exam",
-    "file": "materials/8/8-530.pdf"
+    "file": "materials/8/8-530.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1093,7 +1214,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כיתה ח א2 כרטיס מבחן מס 2 דצמבר",
     "type": "exam",
-    "file": "materials/8/8-531.pdf"
+    "file": "materials/8/8-531.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1102,7 +1224,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כיתה ח א2 מבחן מס'3",
     "type": "exam",
-    "file": "materials/8/8-533.pdf"
+    "file": "materials/8/8-533.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1111,7 +1234,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כיתה ח א2 עבודת חזרה למבחן מס 3",
     "type": "exam",
-    "file": "materials/8/8-534.pdf"
+    "file": "materials/8/8-534.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1120,7 +1244,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כיתה ח הקבצה א מבחן 2",
     "type": "exam",
-    "file": "materials/8/8-500.pdf"
+    "file": "materials/8/8-500.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1129,7 +1254,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כיתה ח מבחן מס' 5",
     "type": "exam",
-    "file": "materials/8/8-535.pdf"
+    "file": "materials/8/8-535.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1138,7 +1264,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כרטיס מבחן 4 לשכבת ח",
     "type": "exam",
-    "file": "materials/8/8-537.pdf"
+    "file": "materials/8/8-537.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1147,7 +1274,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כרטיס מבחן כיתה ח 5",
     "type": "exam",
-    "file": "materials/8/8-370.pdf"
+    "file": "materials/8/8-370.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1156,7 +1284,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כרטיס מבחן מס' 1 לכיתה ח",
     "type": "exam",
-    "file": "materials/8/8-543.pdf"
+    "file": "materials/8/8-543.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1165,7 +1294,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כרטיס מבחן מס' 2 לכיתה ח",
     "type": "exam",
-    "file": "materials/8/8-544.pdf"
+    "file": "materials/8/8-544.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1174,7 +1304,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כרטיס מבחן מס' 3 לכיתה ח",
     "type": "exam",
-    "file": "materials/8/8-545.pdf"
+    "file": "materials/8/8-545.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1183,7 +1314,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן מס' 3 ח' א'2",
     "type": "exam",
-    "file": "materials/8/8-549.pdf"
+    "file": "materials/8/8-549.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1192,7 +1324,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן ח הקבצה א נובמבר",
     "type": "exam",
-    "file": "materials/8/8-513.pdf"
+    "file": "materials/8/8-513.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1201,7 +1334,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן לדוגמה כיתה ח",
     "type": "exam",
-    "file": "materials/8/8-403.pdf"
+    "file": "materials/8/8-403.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1210,7 +1344,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן מס' 1 שכבת ח",
     "type": "exam",
-    "file": "materials/8/8-552.pdf"
+    "file": "materials/8/8-552.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1219,7 +1354,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן מס' 2 שכבת ח עותק סופי",
     "type": "exam",
-    "file": "materials/8/8-553.pdf"
+    "file": "materials/8/8-553.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1228,7 +1364,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן מסכם ח",
     "type": "exam",
-    "file": "materials/8/8-407.pdf"
+    "file": "materials/8/8-407.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1237,7 +1374,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן ראשון ח מחצית א הקבצה ב",
     "type": "exam",
-    "file": "materials/8/8-555.pdf"
+    "file": "materials/8/8-555.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1245,7 +1383,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן כיתה ח עמט ומצויינות – נובמבר 2019",
     "type": "exam",
-    "file": "materials/8/8-1310.pdf"
+    "file": "materials/8/8-1310.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1254,7 +1393,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "עבודת חזרה למבחן 2 כיתה ח א2",
     "type": "worksheet",
-    "file": "materials/8/8-556.pdf"
+    "file": "materials/8/8-556.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1263,7 +1403,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "עבודת חזרה למבחן מס 4 כיתה ח א2",
     "type": "worksheet",
-    "file": "materials/8/8-557.pdf"
+    "file": "materials/8/8-557.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1272,7 +1413,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "שיעור חזרה לקראת מבחן 3",
     "type": "worksheet",
-    "file": "materials/8/8-419.pdf"
+    "file": "materials/8/8-419.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1280,7 +1422,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "תרגול לקראת מבחן עמט ומצויינות ח ינואר",
     "type": "worksheet",
-    "file": "materials/8/8-1312.pdf"
+    "file": "materials/8/8-1312.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1289,7 +1432,8 @@
     "topic": "לא שויך",
     "title": "שאלות נוספות כיתה ח אלגברה",
     "type": "worksheet",
-    "file": "materials/8/8-335.pdf"
+    "file": "materials/8/8-335.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1298,7 +1442,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "עבודת הגשה לחנוכה כיתה ח",
     "type": "worksheet",
-    "file": "materials/8/8-485.pdf"
+    "file": "materials/8/8-485.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1307,7 +1452,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "פונקציה קווית כיתה ח",
     "type": "worksheet",
-    "file": "materials/8/8-328.pdf"
+    "file": "materials/8/8-328.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1316,7 +1462,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "בינגו משואות עם נעלם במכנה",
     "type": "worksheet",
-    "file": "materials/8/8-462.pdf"
+    "file": "materials/8/8-462.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1325,7 +1472,8 @@
     "topic": "דמיון משולשים",
     "title": "שאלות נוספות כיתה ח גיאומטריה",
     "type": "worksheet",
-    "file": "materials/8/8-338.pdf"
+    "file": "materials/8/8-338.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1334,7 +1482,8 @@
     "topic": "מבוא לפונקציות וייצוגים",
     "title": "מבדק בנושא חישובי שטחים של צורות במערכת צירים",
     "type": "quiz",
-    "file": "materials/8/8-547.pdf"
+    "file": "materials/8/8-547.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1343,7 +1492,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "בוחן בנושא פונקציה קווית",
     "type": "quiz",
-    "file": "materials/8/8-527.pdf"
+    "file": "materials/8/8-527.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1352,7 +1502,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "דף עבודה פונקציה קווית ייצוג אלגברי",
     "type": "worksheet",
-    "file": "materials/8/8-1005.pdf"
+    "file": "materials/8/8-1005.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1361,7 +1512,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "הבדלים בין נקודות חיתוך עם הצירים לנקודות חיתוך בין ישרים",
     "type": "worksheet",
-    "file": "materials/8/8-301.pdf"
+    "file": "materials/8/8-301.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1370,7 +1522,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "מציאת ייצוג אלגברי עפ נקודה ושיפוע",
     "type": "worksheet",
-    "file": "materials/8/8-1049.pdf"
+    "file": "materials/8/8-1049.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1379,7 +1532,8 @@
     "topic": "פונקציה קווית ושיפוע",
     "title": "פונקציה קווית בוחן מס' 1",
     "type": "quiz",
-    "file": "materials/8/8-558.pdf"
+    "file": "materials/8/8-558.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1388,7 +1542,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "משוואות עם מכנה",
     "type": "worksheet",
-    "file": "materials/8/8-1053.pdf"
+    "file": "materials/8/8-1053.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1397,7 +1552,8 @@
     "topic": "חפיפת משולשים",
     "title": "חפיפת משולשים",
     "type": "worksheet",
-    "file": "materials/8/8-309.pdf"
+    "file": "materials/8/8-309.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1406,7 +1562,8 @@
     "topic": "דמיון משולשים",
     "title": "דף עבודה דימיון ח",
     "type": "worksheet",
-    "file": "materials/8/8-292.pdf"
+    "file": "materials/8/8-292.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1415,7 +1572,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "בוחן אי שיוויונות",
     "type": "quiz",
-    "file": "materials/8/8-353.pdf"
+    "file": "materials/8/8-353.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1423,7 +1581,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "בוחן מכינה עמט ח",
     "type": "quiz",
-    "file": "materials/8/8-1306.pdf"
+    "file": "materials/8/8-1306.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1432,7 +1591,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "בעיות גיל ובעיות כלליות שאלות ממיצבים",
     "type": "worksheet",
-    "file": "materials/8/8-425.pdf"
+    "file": "materials/8/8-425.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1441,7 +1601,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כיתה ח א2 כרטיס מבחן 1 (2 עמודים)",
     "type": "exam",
-    "file": "materials/8/8-529.pdf"
+    "file": "materials/8/8-529.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1450,7 +1611,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "כרטיס מבחן חא2 מבחן 6 ואחרון",
     "type": "exam",
-    "file": "materials/8/8-540.pdf"
+    "file": "materials/8/8-540.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1459,7 +1621,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן פתיחת שנה כיתה ח",
     "type": "exam",
-    "file": "materials/8/8-413.pdf"
+    "file": "materials/8/8-413.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1468,7 +1631,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "תרגילי חזרה למבחן 4",
     "type": "worksheet",
-    "file": "materials/8/8-420.pdf"
+    "file": "materials/8/8-420.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1476,7 +1640,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "חוק הפילוג המורחב",
     "type": "worksheet",
-    "file": "materials/8/8-1330.pdf"
+    "file": "materials/8/8-1330.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1485,7 +1650,8 @@
     "topic": "משוואות ושאלות מילוליות",
     "title": "חזרה משוואות כיתה ח",
     "type": "worksheet",
-    "file": "materials/8/8-306.pdf"
+    "file": "materials/8/8-306.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -1494,7 +1660,8 @@
     "topic": "מערכת משוואות",
     "title": "מבוך מערכת משוואות",
     "type": "worksheet",
-    "file": "materials/8/8-1232.pdf"
+    "file": "materials/8/8-1232.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1503,7 +1670,8 @@
     "topic": "משולשים ומרובעים: סכום זוויות",
     "title": "עבודת הגשה לפסח כיתה ז",
     "type": "worksheet",
-    "file": "materials/7/7-231.pdf"
+    "file": "materials/7/7-231.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1511,7 +1679,8 @@
     "topic": "שטחים והיקפים",
     "title": "חוברת עמט ז",
     "type": "worksheet",
-    "file": "materials/7/7-1287.pdf"
+    "file": "materials/7/7-1287.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1520,7 +1689,8 @@
     "topic": "משולשים ומרובעים: סכום זוויות",
     "title": "עבודת הגשה לפסח כיתה ז",
     "type": "worksheet",
-    "file": "materials/7/7-230.pdf"
+    "file": "materials/7/7-230.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1529,7 +1699,8 @@
     "topic": "משולשים ומרובעים: סכום זוויות",
     "title": "עבודת הגשה לפסח כיתה ז",
     "type": "worksheet",
-    "file": "materials/7/7-232.pdf"
+    "file": "materials/7/7-232.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1538,7 +1709,8 @@
     "topic": "חזרות ומבחנים",
     "title": "הכנה למפמר ז",
     "type": "worksheet",
-    "file": "materials/7/7-175.pdf"
+    "file": "materials/7/7-175.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1547,7 +1719,8 @@
     "topic": "זוויות",
     "title": "חוברת למכינה שלב ב חדש",
     "type": "worksheet",
-    "file": "materials/7/7-86.pdf"
+    "file": "materials/7/7-86.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1556,7 +1729,8 @@
     "topic": "זוויות",
     "title": "מכינה במתמטיקה שלב ב למורה",
     "type": "worksheet",
-    "file": "materials/7/7-54.pdf"
+    "file": "materials/7/7-54.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1565,7 +1739,8 @@
     "topic": "שטחים והיקפים",
     "title": "שטח והיקף מלבן שאלות חזרה",
     "type": "worksheet",
-    "file": "materials/7/7-75.pdf"
+    "file": "materials/7/7-75.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1574,7 +1749,8 @@
     "topic": "המשתנה וביטויים אלגבריים",
     "title": "משתנים וביטויים אלגבריים צמרת ז עמודים 1 2",
     "type": "presentation",
-    "file": "materials/7/7-211.pdf"
+    "file": "materials/7/7-211.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1583,7 +1759,8 @@
     "topic": "המשתנה וביטויים אלגבריים",
     "title": "מכינה כיתה ז",
     "type": "worksheet",
-    "file": "materials/7/7-56.pdf"
+    "file": "materials/7/7-56.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1591,7 +1768,8 @@
     "topic": "איסוף מידע ושכיחות",
     "title": "מתמטקאיםמצטיינים",
     "type": "presentation",
-    "file": "materials/7/7-1304.pdf"
+    "file": "materials/7/7-1304.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1600,7 +1778,8 @@
     "topic": "חזרות ומבחנים",
     "title": "עבודה חזרה למפמר ז",
     "type": "worksheet",
-    "file": "materials/7/7-191.pdf"
+    "file": "materials/7/7-191.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1609,7 +1788,8 @@
     "topic": "חזרות ומבחנים",
     "title": "עבודת קיץ למסיימי כיתה ז איילה אריאל",
     "type": "summer",
-    "file": "materials/7/7-241.pdf"
+    "file": "materials/7/7-241.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1618,7 +1798,8 @@
     "topic": "חזרות ומבחנים",
     "title": "עבודת קיץ כיתה ז",
     "type": "summer",
-    "file": "materials/7/7-235.pdf"
+    "file": "materials/7/7-235.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1627,7 +1808,8 @@
     "topic": "מערכת צירים",
     "title": "עבודת הגשה למסיימי ז א2",
     "type": "worksheet",
-    "file": "materials/7/7-252.pdf"
+    "file": "materials/7/7-252.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1636,7 +1818,8 @@
     "topic": "מספרים מכוונים",
     "title": "07 03 1101 פרק 11 מספרים מכוונים רמה א",
     "type": "worksheet",
-    "file": "materials/7/7-265.pdf"
+    "file": "materials/7/7-265.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1645,7 +1828,8 @@
     "topic": "מספרים מכוונים",
     "title": "מספרים מכוונים1",
     "type": "presentation",
-    "file": "materials/7/7-209.pdf"
+    "file": "materials/7/7-209.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1654,7 +1838,8 @@
     "topic": "זוויות",
     "title": "07 03 1701 פרק 17 מבוא לזוויות רמה א",
     "type": "worksheet",
-    "file": "materials/7/7-269.pdf"
+    "file": "materials/7/7-269.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1663,7 +1848,8 @@
     "topic": "שטחים והיקפים",
     "title": "משחק הנקודות נפח ושטח פנים,סדר פעולות חשבון,חוקיות,שטחים והיקפים, וביטויים אלגבריים",
     "type": "game",
-    "file": "materials/7/7-223.pdf"
+    "file": "materials/7/7-223.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1671,7 +1857,8 @@
     "topic": "שטחים והיקפים",
     "title": "בוחן ז הקבצת מצוינות ()נפח ושטח קוביה סדר פעולות חשבון וכינוס איברים דומים",
     "type": "quiz",
-    "file": "materials/7/7-1290.pdf"
+    "file": "materials/7/7-1290.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1680,7 +1867,8 @@
     "topic": "המשתנה וביטויים אלגבריים",
     "title": "ביטויים אלגבריים",
     "type": "presentation",
-    "file": "materials/7/7-1195.pdf"
+    "file": "materials/7/7-1195.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1689,7 +1877,8 @@
     "topic": "חוק הפילוג",
     "title": "השמטת סוגריים",
     "type": "worksheet",
-    "file": "materials/7/7-33.pdf"
+    "file": "materials/7/7-33.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1698,7 +1887,8 @@
     "topic": "גופים במרחב",
     "title": "נפח תיבה וקוביה",
     "type": "presentation",
-    "file": "materials/7/7-1223.pdf"
+    "file": "materials/7/7-1223.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1707,7 +1897,8 @@
     "topic": "משוואות",
     "title": "07 03 1501 פרק 15 מבוא למשוואות רמה א",
     "type": "worksheet",
-    "file": "materials/7/7-268.pdf"
+    "file": "materials/7/7-268.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1715,7 +1906,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מאגר פריטים למבחן מפמר מותאם למצוינות",
     "type": "exam",
-    "file": "materials/7/7-1302.pdf"
+    "file": "materials/7/7-1302.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1723,7 +1915,8 @@
     "topic": "חזרות ומבחנים",
     "title": "טיוטת מבחן ז עמט ומצויינות פברואר",
     "type": "exam",
-    "file": "materials/7/7-1293.pdf"
+    "file": "materials/7/7-1293.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1732,7 +1925,8 @@
     "topic": "חזרות ומבחנים",
     "title": "משחק הנקודות לקראת מבחן 5 כיתה ז",
     "type": "game",
-    "file": "materials/7/7-168.pdf"
+    "file": "materials/7/7-168.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1741,7 +1935,8 @@
     "topic": "חזרות ומבחנים",
     "title": "עבודה לקראת מפמר (תוקן)",
     "type": "worksheet",
-    "file": "materials/7/7-194.pdf"
+    "file": "materials/7/7-194.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1750,7 +1945,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן מסכם שכבה ז",
     "type": "exam",
-    "file": "materials/7/7-155.pdf"
+    "file": "materials/7/7-155.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1759,7 +1955,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן ז א1 20.3",
     "type": "exam",
-    "file": "materials/7/7-244.pdf"
+    "file": "materials/7/7-244.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1768,7 +1965,8 @@
     "topic": "חזרות ומבחנים",
     "title": "דף הכנה למבחן 4 כיתה ז",
     "type": "exam",
-    "file": "materials/7/7-100.pdf"
+    "file": "materials/7/7-100.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1777,7 +1975,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן ז א1 9.1",
     "type": "exam",
-    "file": "materials/7/7-245.pdf"
+    "file": "materials/7/7-245.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1786,7 +1985,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן מספר 4",
     "type": "exam",
-    "file": "materials/7/7-124.pdf"
+    "file": "materials/7/7-124.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1795,7 +1995,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן 2 כיתה ז",
     "type": "exam",
-    "file": "materials/7/7-115.pdf"
+    "file": "materials/7/7-115.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1804,7 +2005,8 @@
     "topic": "מערכת צירים",
     "title": "פיתגורס במערכת צירים",
     "type": "worksheet",
-    "file": "materials/7/7-1087.pdf"
+    "file": "materials/7/7-1087.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1813,7 +2015,8 @@
     "topic": "מערכת צירים",
     "title": "מערכת צירים",
     "type": "worksheet",
-    "file": "materials/7/7-1044.pdf"
+    "file": "materials/7/7-1044.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1822,7 +2025,8 @@
     "topic": "מספרים מכוונים",
     "title": "07 03 1321 פרק 13 כפל חילוק מכוונים רמה א",
     "type": "worksheet",
-    "file": "materials/7/7-266.pdf"
+    "file": "materials/7/7-266.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1831,7 +2035,8 @@
     "topic": "מספרים מכוונים",
     "title": "מבחן מספר 5 מספרים מכוונים פעולות חשבון, שטחי מצולעים",
     "type": "exam",
-    "file": "materials/7/7-162.pdf"
+    "file": "materials/7/7-162.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1840,7 +2045,8 @@
     "topic": "מספרים מכוונים",
     "title": "כרטיס מבחן מספר 5 מספרים מכוונים פעולות חשבון, שטחי מצולעים",
     "type": "exam",
-    "file": "materials/7/7-125.pdf"
+    "file": "materials/7/7-125.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1849,7 +2055,8 @@
     "topic": "מספרים מכוונים",
     "title": "דף עבודה סדר פעולות חשבון במספרים מכוונים",
     "type": "worksheet",
-    "file": "materials/7/7-13.pdf"
+    "file": "materials/7/7-13.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1858,7 +2065,8 @@
     "topic": "זוויות",
     "title": "07 03 1702 פרק 17 מבוא לזוויות רמה ב",
     "type": "worksheet",
-    "file": "materials/7/7-272.pdf"
+    "file": "materials/7/7-272.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1867,7 +2075,8 @@
     "topic": "זוויות",
     "title": "דף עבודה זוויות",
     "type": "worksheet",
-    "file": "materials/7/7-11.pdf"
+    "file": "materials/7/7-11.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1876,7 +2085,8 @@
     "topic": "משולשים ומרובעים: סכום זוויות",
     "title": "מבדק מכינה",
     "type": "quiz",
-    "file": "materials/7/7-1155.pdf"
+    "file": "materials/7/7-1155.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1885,7 +2095,8 @@
     "topic": "חזקות ושורש ריבועי",
     "title": "07 03 1421 פרק 14 חזקות רמה א",
     "type": "worksheet",
-    "file": "materials/7/7-267.pdf"
+    "file": "materials/7/7-267.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1894,7 +2105,8 @@
     "topic": "שטחים והיקפים",
     "title": "07 03 0901 פרק 9 מלבן רמה א",
     "type": "worksheet",
-    "file": "materials/7/7-263.pdf"
+    "file": "materials/7/7-263.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1903,7 +2115,8 @@
     "topic": "המשתנה וביטויים אלגבריים",
     "title": "שגיאות נפוצות הצבה",
     "type": "worksheet",
-    "file": "materials/7/7-73.pdf"
+    "file": "materials/7/7-73.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1912,7 +2125,8 @@
     "topic": "חוק הפילוג",
     "title": "השמטת סוגריים דף עבודה",
     "type": "worksheet",
-    "file": "materials/7/7-34.pdf"
+    "file": "materials/7/7-34.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1921,7 +2135,8 @@
     "topic": "חוק הפילוג",
     "title": "07 03 0501 פרק 5 חוק הפילוג רמה א",
     "type": "worksheet",
-    "file": "materials/7/7-262.pdf"
+    "file": "materials/7/7-262.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1930,7 +2145,8 @@
     "topic": "משוואות",
     "title": "דף עבודה תרגילים בעיות מילוליות עם נעלם בשני אגפים כיתה ז",
     "type": "worksheet",
-    "file": "materials/7/7-15.pdf"
+    "file": "materials/7/7-15.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1939,7 +2155,8 @@
     "topic": "משוואות",
     "title": "בינגו משוואות",
     "type": "worksheet",
-    "file": "materials/7/7-219.pdf"
+    "file": "materials/7/7-219.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1948,7 +2165,8 @@
     "topic": "משוואות",
     "title": "בעיות מילוליות כיתה ז",
     "type": "presentation",
-    "file": "materials/7/7-201.pdf"
+    "file": "materials/7/7-201.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1957,7 +2175,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן ז מחצית ראשונה הטרוגני",
     "type": "exam",
-    "file": "materials/7/7-258.pdf"
+    "file": "materials/7/7-258.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1966,7 +2185,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן עולים לח א2",
     "type": "exam",
-    "file": "materials/7/7-251.pdf"
+    "file": "materials/7/7-251.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1975,7 +2195,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן ז לכיתה הטרוגנית 2",
     "type": "exam",
-    "file": "materials/7/7-256.pdf"
+    "file": "materials/7/7-256.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1983,7 +2204,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן סיום שלב א כיתה מואצת",
     "type": "exam",
-    "file": "materials/7/7-1299.pdf"
+    "file": "materials/7/7-1299.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -1991,7 +2213,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן ז עמט ומצויינות נובמבר",
     "type": "exam",
-    "file": "materials/7/7-1298.pdf"
+    "file": "materials/7/7-1298.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2000,7 +2223,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן מספר 5",
     "type": "exam",
-    "file": "materials/7/7-126.pdf"
+    "file": "materials/7/7-126.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2009,7 +2233,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן כיתה ז",
     "type": "exam",
-    "file": "materials/7/7-152.pdf"
+    "file": "materials/7/7-152.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2018,7 +2243,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן במתמטיקה כיתה ז רבעון 3 לאחר תיקונים",
     "type": "exam",
-    "file": "materials/7/7-145.pdf"
+    "file": "materials/7/7-145.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2027,7 +2253,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 3 כיתה ז",
     "type": "exam",
-    "file": "materials/7/7-139.pdf"
+    "file": "materials/7/7-139.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2036,7 +2263,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 5 מתמטיקה ז",
     "type": "exam",
-    "file": "materials/7/7-141.pdf"
+    "file": "materials/7/7-141.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2045,7 +2273,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן שני מחצית א כיתה ז",
     "type": "exam",
-    "file": "materials/7/7-165.pdf"
+    "file": "materials/7/7-165.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2054,7 +2283,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 1 כיתה ז",
     "type": "exam",
-    "file": "materials/7/7-134.pdf"
+    "file": "materials/7/7-134.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2063,7 +2293,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן במתמטיקה 4 זא2 לינור ואיילה",
     "type": "exam",
-    "file": "materials/7/7-248.pdf"
+    "file": "materials/7/7-248.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2072,7 +2303,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 3 זא2",
     "type": "exam",
-    "file": "materials/7/7-247.pdf"
+    "file": "materials/7/7-247.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2081,7 +2313,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כיתה ז כרטיס מבחן 2",
     "type": "exam",
-    "file": "materials/7/7-107.pdf"
+    "file": "materials/7/7-107.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2090,7 +2323,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חזרה למבחן מתמטיקה ראשון שכבת ז תשפ",
     "type": "worksheet",
-    "file": "materials/7/7-106.pdf"
+    "file": "materials/7/7-106.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2099,7 +2333,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חזרה למבחן כיתה ז",
     "type": "worksheet",
-    "file": "materials/7/7-104.pdf"
+    "file": "materials/7/7-104.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2108,7 +2343,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן מס 1 כיתה ז הקבצה ב נובמבר",
     "type": "exam",
-    "file": "materials/7/7-250.pdf"
+    "file": "materials/7/7-250.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2117,7 +2353,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כיתה ז מבחן ספר א",
     "type": "exam",
-    "file": "materials/7/7-111.pdf"
+    "file": "materials/7/7-111.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2126,7 +2363,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כיתה ז חזרה למבחן",
     "type": "exam",
-    "file": "materials/7/7-110.pdf"
+    "file": "materials/7/7-110.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2135,7 +2373,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן 3",
     "type": "exam",
-    "file": "materials/7/7-118.pdf"
+    "file": "materials/7/7-118.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2144,7 +2383,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן 3 כיתה ז",
     "type": "exam",
-    "file": "materials/7/7-117.pdf"
+    "file": "materials/7/7-117.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2153,7 +2393,8 @@
     "topic": "מערכת צירים",
     "title": "שעשועון למערכת צירים",
     "type": "worksheet",
-    "file": "materials/7/7-1241.pdf"
+    "file": "materials/7/7-1241.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2162,7 +2403,8 @@
     "topic": "מערכת צירים",
     "title": "חזרה למבחן מערכת צירים כיתה ז",
     "type": "worksheet",
-    "file": "materials/7/7-105.pdf"
+    "file": "materials/7/7-105.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2171,7 +2413,8 @@
     "topic": "מערכת צירים",
     "title": "מערכת צירים 231205 130425",
     "type": "worksheet",
-    "file": "materials/7/7-1043.pdf"
+    "file": "materials/7/7-1043.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2180,7 +2423,8 @@
     "topic": "מספרים מכוונים",
     "title": "חיסור מספרים מכוונים וכפל גיאומטריה חישוב שטח משולש תרגול",
     "type": "worksheet",
-    "file": "materials/7/7-39.pdf"
+    "file": "materials/7/7-39.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2189,7 +2433,8 @@
     "topic": "מספרים מכוונים",
     "title": "מבדק בנושא חיסור וחיבור מספרים מכוונים",
     "type": "quiz",
-    "file": "materials/7/7-128.pdf"
+    "file": "materials/7/7-128.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2198,7 +2443,8 @@
     "topic": "מספרים מכוונים",
     "title": "גובה במקבילית , חיבור וחיסור מספרים מכוונים סיכום",
     "type": "summary",
-    "file": "materials/7/7-226.pdf"
+    "file": "materials/7/7-226.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2207,7 +2453,8 @@
     "topic": "מספרים מכוונים",
     "title": "חילוק מספרים מכוונים",
     "type": "presentation",
-    "file": "materials/7/7-206.pdf"
+    "file": "materials/7/7-206.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2216,7 +2463,8 @@
     "topic": "מספרים מכוונים",
     "title": "בוחן חיסור מספרים מכוונים",
     "type": "quiz",
-    "file": "materials/7/7-96.pdf"
+    "file": "materials/7/7-96.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2225,7 +2473,8 @@
     "topic": "מספרים מכוונים",
     "title": "בינגו מספרים מכוונים כפל חילוק חיבור וחיסור",
     "type": "worksheet",
-    "file": "materials/7/7-217.pdf"
+    "file": "materials/7/7-217.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2234,7 +2483,8 @@
     "topic": "מספרים מכוונים",
     "title": "מצגת חיבור מספרים מכוונים 38afd6ca",
     "type": "presentation",
-    "file": "materials/7/7-1214.pdf"
+    "file": "materials/7/7-1214.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2243,7 +2493,8 @@
     "topic": "זוויות",
     "title": "זוויות מתחלפות ומתאימות",
     "type": "worksheet",
-    "file": "materials/7/7-1019.pdf"
+    "file": "materials/7/7-1019.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2251,7 +2502,8 @@
     "topic": "זוויות",
     "title": "זוויות בין ישרים מקבילים רמת עמט",
     "type": "worksheet",
-    "file": "materials/7/7-1329.pdf"
+    "file": "materials/7/7-1329.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2260,7 +2512,8 @@
     "topic": "זוויות",
     "title": "לקראת מבחני מפמ",
     "type": "worksheet",
-    "file": "materials/7/7-52.pdf"
+    "file": "materials/7/7-52.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2269,7 +2522,8 @@
     "topic": "זוויות",
     "title": "angles game",
     "type": "worksheet",
-    "file": "materials/7/7-215.pdf"
+    "file": "materials/7/7-215.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2278,7 +2532,8 @@
     "topic": "זוויות",
     "title": "ישרים מקבילים מצגת",
     "type": "presentation",
-    "file": "materials/7/7-1206.pdf"
+    "file": "materials/7/7-1206.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2287,7 +2542,8 @@
     "topic": "זוויות",
     "title": "זויות מתחלפות ומתאימות",
     "type": "worksheet",
-    "file": "materials/7/7-1023.pdf"
+    "file": "materials/7/7-1023.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2296,7 +2552,8 @@
     "topic": "משולשים ומרובעים: סכום זוויות",
     "title": "trgylym nvspym lprq mlbn",
     "type": "worksheet",
-    "file": "materials/7/7-6.pdf"
+    "file": "materials/7/7-6.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2305,7 +2562,8 @@
     "topic": "משולשים ומרובעים: סכום זוויות",
     "title": "העשרה האם כל משולש הוא מלבן",
     "type": "worksheet",
-    "file": "materials/7/7-30.pdf"
+    "file": "materials/7/7-30.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2314,7 +2572,8 @@
     "topic": "משולשים ומרובעים: סכום זוויות",
     "title": "דף רענון 7",
     "type": "worksheet",
-    "file": "materials/7/7-23.pdf"
+    "file": "materials/7/7-23.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2323,7 +2582,8 @@
     "topic": "חזקות ושורש ריבועי",
     "title": "תרגילים בנושא המשתנה+חזקות +שורש+ביטויים אלגבריים",
     "type": "worksheet",
-    "file": "materials/7/7-85.pdf"
+    "file": "materials/7/7-85.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2332,7 +2592,8 @@
     "topic": "חזקות ושורש ריבועי",
     "title": "07 03 0702 פרק 7 חזקות רמה ב",
     "type": "worksheet",
-    "file": "materials/7/7-270.pdf"
+    "file": "materials/7/7-270.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2340,7 +2601,8 @@
     "topic": "שטחים והיקפים",
     "title": "בוחן ז הקבצת מצוינותנפח ושטח קוביה סדר פעולות חשבון וכינוס איברים דומים",
     "type": "quiz",
-    "file": "materials/7/7-1291.pdf"
+    "file": "materials/7/7-1291.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2348,7 +2610,8 @@
     "topic": "שטחים והיקפים",
     "title": "תרגול שטחים והיקפים עמט ז",
     "type": "worksheet",
-    "file": "materials/7/7-1286.pdf"
+    "file": "materials/7/7-1286.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2357,7 +2620,8 @@
     "topic": "שטחים והיקפים",
     "title": "בוחן נפח ושטח פנים של תיבה",
     "type": "quiz",
-    "file": "materials/7/7-1142.pdf"
+    "file": "materials/7/7-1142.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2366,7 +2630,8 @@
     "topic": "שטחים והיקפים",
     "title": "גבהים במקבילית",
     "type": "presentation",
-    "file": "materials/7/7-202.pdf"
+    "file": "materials/7/7-202.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2375,7 +2640,8 @@
     "topic": "שטחים והיקפים",
     "title": "גפרורים3",
     "type": "worksheet",
-    "file": "materials/7/7-988.pdf"
+    "file": "materials/7/7-988.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2384,7 +2650,8 @@
     "topic": "שטחים והיקפים",
     "title": "בוחן היקף ושטח מלבן",
     "type": "quiz",
-    "file": "materials/7/7-93.pdf"
+    "file": "materials/7/7-93.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2393,7 +2660,8 @@
     "topic": "המשתנה וביטויים אלגבריים",
     "title": "חוקיות גפרורים",
     "type": "worksheet",
-    "file": "materials/7/7-1025.pdf"
+    "file": "materials/7/7-1025.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2402,7 +2670,8 @@
     "topic": "המשתנה וביטויים אלגבריים",
     "title": "חוקיות",
     "type": "worksheet",
-    "file": "materials/7/7-1024.pdf"
+    "file": "materials/7/7-1024.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2411,7 +2680,8 @@
     "topic": "המשתנה וביטויים אלגבריים",
     "title": "תרגול שיטת הצבה",
     "type": "worksheet",
-    "file": "materials/7/7-1125.pdf"
+    "file": "materials/7/7-1125.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2420,7 +2690,8 @@
     "topic": "המשתנה וביטויים אלגבריים",
     "title": "מצגת חוקיות כיתה ז",
     "type": "presentation",
-    "file": "materials/7/7-210.pdf"
+    "file": "materials/7/7-210.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2429,7 +2700,8 @@
     "topic": "המשתנה וביטויים אלגבריים",
     "title": "ביטויים אלגברים",
     "type": "worksheet",
-    "file": "materials/7/7-982.pdf"
+    "file": "materials/7/7-982.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2438,7 +2710,8 @@
     "topic": "המשתנה וביטויים אלגבריים",
     "title": "עבודה להגשה כינוס ונפח",
     "type": "worksheet",
-    "file": "materials/7/7-227.pdf"
+    "file": "materials/7/7-227.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2447,7 +2720,8 @@
     "topic": "המשתנה וביטויים אלגבריים",
     "title": "הצבה",
     "type": "worksheet",
-    "file": "materials/7/7-32.pdf"
+    "file": "materials/7/7-32.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2456,7 +2730,8 @@
     "topic": "המשתנה וביטויים אלגבריים",
     "title": "דף עבודה חזרה על ביטויים אלגברים וסדרות",
     "type": "worksheet",
-    "file": "materials/7/7-12.pdf"
+    "file": "materials/7/7-12.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2465,7 +2740,8 @@
     "topic": "המשתנה וביטויים אלגבריים",
     "title": "כינוס איברים דומים והצבה",
     "type": "worksheet",
-    "file": "materials/7/7-44.pdf"
+    "file": "materials/7/7-44.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2474,7 +2750,8 @@
     "topic": "חוק הפילוג",
     "title": "בוחן הצלחה חוק הפילוג",
     "type": "quiz",
-    "file": "materials/7/7-1141.pdf"
+    "file": "materials/7/7-1141.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2483,7 +2760,8 @@
     "topic": "גופים במרחב",
     "title": "נפח תיבה וקוביה עם סרטון הסבר",
     "type": "worksheet",
-    "file": "materials/7/7-64.pdf"
+    "file": "materials/7/7-64.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2492,7 +2770,8 @@
     "topic": "גופים במרחב",
     "title": "07 03 1001 פרק 10 תיבה רמה א",
     "type": "worksheet",
-    "file": "materials/7/7-264.pdf"
+    "file": "materials/7/7-264.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2501,7 +2780,8 @@
     "topic": "גופים במרחב",
     "title": "07 03 1002 פרק 10 תיבה רמה ב",
     "type": "worksheet",
-    "file": "materials/7/7-271.pdf"
+    "file": "materials/7/7-271.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2510,7 +2790,8 @@
     "topic": "משוואות",
     "title": "משימה גרפים וכו איילה אריאל 203215223",
     "type": "worksheet",
-    "file": "materials/7/7-61.pdf"
+    "file": "materials/7/7-61.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2519,7 +2800,8 @@
     "topic": "משוואות",
     "title": "מעגל ופתרון משוואה ממעלה ראשונה",
     "type": "worksheet",
-    "file": "materials/7/7-58.pdf"
+    "file": "materials/7/7-58.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2528,7 +2810,8 @@
     "topic": "סדר פעולות וחשבון",
     "title": "סדר פעולות חשבון",
     "type": "worksheet",
-    "file": "materials/7/7-66.pdf"
+    "file": "materials/7/7-66.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2537,7 +2820,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן ז סיום חלק א לכיתה הטרוגנית תשף",
     "type": "exam",
-    "file": "materials/7/7-261.pdf"
+    "file": "materials/7/7-261.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2546,7 +2830,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חומר למבחן 2 כיתה ז הטרוגני",
     "type": "summary",
-    "file": "materials/7/7-253.pdf"
+    "file": "materials/7/7-253.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2555,7 +2840,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חומר למבחן כיתה ז הטרוגני",
     "type": "summary",
-    "file": "materials/7/7-254.pdf"
+    "file": "materials/7/7-254.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2564,7 +2850,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חומר למבחן ראשון ז רגיל",
     "type": "summary",
-    "file": "materials/7/7-255.pdf"
+    "file": "materials/7/7-255.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2572,7 +2859,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חומר למבחן 3 ז מצוינות",
     "type": "summary",
-    "file": "materials/7/7-1292.pdf"
+    "file": "materials/7/7-1292.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2581,7 +2869,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן מספר 5 איילה ולינור",
     "type": "exam",
-    "file": "materials/7/7-161.pdf"
+    "file": "materials/7/7-161.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2590,7 +2879,8 @@
     "topic": "חזרות ומבחנים",
     "title": "דף שאלות ממבחני מפמר בנושא מעגל",
     "type": "worksheet",
-    "file": "materials/7/7-173.pdf"
+    "file": "materials/7/7-173.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2599,7 +2889,8 @@
     "topic": "חזרות ומבחנים",
     "title": "למידה לקראת מבחן",
     "type": "exam",
-    "file": "materials/7/7-127.pdf"
+    "file": "materials/7/7-127.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2608,7 +2899,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 1 ז",
     "type": "exam",
-    "file": "materials/7/7-130.pdf"
+    "file": "materials/7/7-130.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2617,7 +2909,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מחוון מבחן כניסה למכינה",
     "type": "exam",
-    "file": "materials/7/7-167.pdf"
+    "file": "materials/7/7-167.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2626,7 +2919,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חומר למבחן 2 כיתה ז",
     "type": "summary",
-    "file": "materials/7/7-102.pdf"
+    "file": "materials/7/7-102.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2635,7 +2929,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חומר למבחן 2 כיתה ז",
     "type": "summary",
-    "file": "materials/7/7-101.pdf"
+    "file": "materials/7/7-101.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2644,7 +2939,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חזרה על מושגים שנלמד",
     "type": "presentation",
-    "file": "materials/7/7-205.pdf"
+    "file": "materials/7/7-205.pdf",
+    "source": "external"
   },
   {
     "grade": "7",
@@ -2653,7 +2949,8 @@
     "topic": "כללי",
     "title": "מכינה",
     "type": "worksheet",
-    "file": "materials/7/7-1040.pdf"
+    "file": "materials/7/7-1040.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2662,7 +2959,8 @@
     "topic": "פונקציה ריבועית",
     "title": "חוברת לחופש כיתה ט",
     "type": "summer",
-    "file": "materials/9/9-650.pdf"
+    "file": "materials/9/9-650.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2671,7 +2969,8 @@
     "topic": "פונקציה ריבועית",
     "title": "חוברת לחופש כיתה ט",
     "type": "summer",
-    "file": "materials/9/9-650.pdf"
+    "file": "materials/9/9-650.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2680,7 +2979,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן 1 כיתה ט הקבצה ב",
     "type": "exam",
-    "file": "materials/9/9-742.pdf"
+    "file": "materials/9/9-742.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2689,7 +2989,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן כיתה ט הקבצה ב",
     "type": "exam",
-    "file": "materials/9/9-749.pdf"
+    "file": "materials/9/9-749.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2698,7 +2999,8 @@
     "topic": "חזרות ומבחנים",
     "title": "עבודת חזרה לכיתה ט",
     "type": "worksheet",
-    "file": "materials/9/9-617.pdf"
+    "file": "materials/9/9-617.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2707,7 +3009,8 @@
     "topic": "חזרות ומבחנים",
     "title": "עבודת חזרה לכיתה ט",
     "type": "worksheet",
-    "file": "materials/9/9-617.pdf"
+    "file": "materials/9/9-617.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2716,7 +3019,8 @@
     "topic": "חזרות ומבחנים",
     "title": "עבודת הכנה למפמר ט א2",
     "type": "worksheet",
-    "file": "materials/9/9-778.pdf"
+    "file": "materials/9/9-778.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2725,7 +3029,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חזרה למבחן כיתה ט",
     "type": "worksheet",
-    "file": "materials/9/9-662.pdf"
+    "file": "materials/9/9-662.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2734,7 +3039,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חזרה למבחן כיתה ט",
     "type": "worksheet",
-    "file": "materials/9/9-662.pdf"
+    "file": "materials/9/9-662.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2743,7 +3049,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן כיתה ט",
     "type": "exam",
-    "file": "materials/9/9-671.pdf"
+    "file": "materials/9/9-671.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2752,7 +3059,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן כיתה ט",
     "type": "exam",
-    "file": "materials/9/9-671.pdf"
+    "file": "materials/9/9-671.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2761,7 +3069,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן מסכם כיתה ט",
     "type": "exam",
-    "file": "materials/9/9-679.pdf"
+    "file": "materials/9/9-679.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2770,7 +3079,8 @@
     "topic": "חזרות ומבחנים",
     "title": "עבודת קיץ ט' איילה אריאל",
     "type": "summer",
-    "file": "materials/9/9-714.pdf"
+    "file": "materials/9/9-714.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2779,7 +3089,8 @@
     "topic": "חזרות ומבחנים",
     "title": "עבודת קיץ ט' איילה אריאל",
     "type": "summer",
-    "file": "materials/9/9-714.pdf"
+    "file": "materials/9/9-714.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2788,7 +3099,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חוברת חזרה לכיתה ט",
     "type": "worksheet",
-    "file": "materials/9/9-647.pdf"
+    "file": "materials/9/9-647.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2797,7 +3109,8 @@
     "topic": "טכניקה אלגברית: פילוג, כפל מקוצר, פירוק",
     "title": "נוסחאות כפל מקוצר",
     "type": "presentation",
-    "file": "materials/9/9-701.pdf"
+    "file": "materials/9/9-701.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2806,7 +3119,8 @@
     "topic": "פונקציה ריבועית",
     "title": "פונקציה ריבועית +c",
     "type": "presentation",
-    "file": "materials/9/9-702.pdf"
+    "file": "materials/9/9-702.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2815,7 +3129,8 @@
     "topic": "פונקציה ריבועית",
     "title": "פונקציה ריבועית +c",
     "type": "presentation",
-    "file": "materials/9/9-702.pdf"
+    "file": "materials/9/9-702.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2823,7 +3138,8 @@
     "topic": "פונקציה ריבועית",
     "title": "מטלה 4 ריבה חתם ואיילה אריאל",
     "type": "worksheet",
-    "file": "materials/9/9-1319.pdf"
+    "file": "materials/9/9-1319.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2832,7 +3148,8 @@
     "topic": "סטטיסטיקה והסתברות",
     "title": "שיעור א1 חזרה בהסתברות",
     "type": "presentation",
-    "file": "materials/9/9-717.pdf"
+    "file": "materials/9/9-717.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2841,7 +3158,8 @@
     "topic": "סטטיסטיקה והסתברות",
     "title": "דפי סיכום בגיאומטריה, אלגברה, הסתברות",
     "type": "summary",
-    "file": "materials/9/9-1245.pdf"
+    "file": "materials/9/9-1245.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2850,7 +3168,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "חזרה לחנוכה מרובעים גיאומטריה",
     "type": "worksheet",
-    "file": "materials/9/9-1250.pdf"
+    "file": "materials/9/9-1250.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2859,7 +3178,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "חזרה לחנוכה מרובעים גיאומטריה",
     "type": "worksheet",
-    "file": "materials/9/9-1250.pdf"
+    "file": "materials/9/9-1250.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2868,7 +3188,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "דף עבודה ל10.05.17",
     "type": "worksheet",
-    "file": "materials/9/9-578.pdf"
+    "file": "materials/9/9-578.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2877,7 +3198,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "דף עבודה ל10.05.17",
     "type": "worksheet",
-    "file": "materials/9/9-578.pdf"
+    "file": "materials/9/9-578.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2886,7 +3208,8 @@
     "topic": "גאומטריה: משולשים וחפיפה",
     "title": "מרחק בין שתי נקודות 2",
     "type": "worksheet",
-    "file": "materials/9/9-1050.pdf"
+    "file": "materials/9/9-1050.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2895,7 +3218,8 @@
     "topic": "גאומטריה: משולשים וחפיפה",
     "title": "מרחק בין שתי נקודות 2",
     "type": "worksheet",
-    "file": "materials/9/9-1050.pdf"
+    "file": "materials/9/9-1050.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2904,7 +3228,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן ט הקבצה ב",
     "type": "exam",
-    "file": "materials/9/9-760.pdf"
+    "file": "materials/9/9-760.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2913,7 +3238,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן ט הקבצה ב",
     "type": "exam",
-    "file": "materials/9/9-746.pdf"
+    "file": "materials/9/9-746.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2922,7 +3248,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן ט 11.01",
     "type": "exam",
-    "file": "materials/9/9-744.pdf"
+    "file": "materials/9/9-744.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2931,7 +3258,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 2 כיתה ט הקבצה ב",
     "type": "exam",
-    "file": "materials/9/9-753.pdf"
+    "file": "materials/9/9-753.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2940,7 +3268,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן מבחן 2",
     "type": "exam",
-    "file": "materials/9/9-751.pdf"
+    "file": "materials/9/9-751.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2949,7 +3278,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חזרה כיתה ט",
     "type": "worksheet",
-    "file": "materials/9/9-597.pdf"
+    "file": "materials/9/9-597.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2958,7 +3288,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חזרה כיתה ט",
     "type": "worksheet",
-    "file": "materials/9/9-597.pdf"
+    "file": "materials/9/9-597.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2967,7 +3298,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן כיתה ט הקבצה ב",
     "type": "exam",
-    "file": "materials/9/9-770.pdf"
+    "file": "materials/9/9-770.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2976,7 +3308,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן כיתה ט הקבצה ב מאי",
     "type": "exam",
-    "file": "materials/9/9-767.pdf"
+    "file": "materials/9/9-767.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2985,7 +3318,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן כיתה ט2",
     "type": "exam",
-    "file": "materials/9/9-673.pdf"
+    "file": "materials/9/9-673.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -2994,7 +3328,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן כיתה ט2",
     "type": "exam",
-    "file": "materials/9/9-673.pdf"
+    "file": "materials/9/9-673.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3003,7 +3338,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כרטיס מבחן ט 3",
     "type": "exam",
-    "file": "materials/9/9-666.pdf"
+    "file": "materials/9/9-666.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3012,7 +3348,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן מתמטיקה ט א2 ורד ולינור 18.2",
     "type": "exam",
-    "file": "materials/9/9-726.pdf"
+    "file": "materials/9/9-726.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3021,7 +3358,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כיתה ט הקבצה ב מבחן אפריל",
     "type": "exam",
-    "file": "materials/9/9-738.pdf"
+    "file": "materials/9/9-738.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3030,7 +3368,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כיתה ט הקבצה ב מבחן 2",
     "type": "exam",
-    "file": "materials/9/9-736.pdf"
+    "file": "materials/9/9-736.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3039,7 +3378,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן מתמטיקה 3 כיתה ט",
     "type": "exam",
-    "file": "materials/9/9-684.pdf"
+    "file": "materials/9/9-684.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3048,7 +3388,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן מתמטיקה 3 כיתה ט",
     "type": "exam",
-    "file": "materials/9/9-684.pdf"
+    "file": "materials/9/9-684.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3057,7 +3398,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן מספר 5 כיתה ט",
     "type": "exam",
-    "file": "materials/9/9-682.pdf"
+    "file": "materials/9/9-682.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3066,7 +3408,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן מעודכן",
     "type": "exam",
-    "file": "materials/9/9-683.pdf"
+    "file": "materials/9/9-683.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3075,7 +3418,8 @@
     "topic": "טכניקה אלגברית: פילוג, כפל מקוצר, פירוק",
     "title": "חוק הפילוג דף חזרה1",
     "type": "worksheet",
-    "file": "materials/9/9-593.pdf"
+    "file": "materials/9/9-593.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3084,7 +3428,8 @@
     "topic": "טכניקה אלגברית: פילוג, כפל מקוצר, פירוק",
     "title": "חוק הפילוג דף חזרה",
     "type": "worksheet",
-    "file": "materials/9/9-721.pdf"
+    "file": "materials/9/9-721.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3093,7 +3438,8 @@
     "topic": "פונקציה ריבועית",
     "title": "דף עבודה פרבולה עם הזזה לאורך ציר וואי",
     "type": "worksheet",
-    "file": "materials/9/9-590.pdf"
+    "file": "materials/9/9-590.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3102,7 +3448,8 @@
     "topic": "פונקציה ריבועית",
     "title": "דף עבודה פרבולה עם הזזה לאורך ציר וואי",
     "type": "worksheet",
-    "file": "materials/9/9-590.pdf"
+    "file": "materials/9/9-590.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3111,7 +3458,8 @@
     "topic": "פונקציה ריבועית",
     "title": "פרבולה פונקציה ריבועית",
     "type": "presentation",
-    "file": "materials/9/9-706.pdf"
+    "file": "materials/9/9-706.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3120,7 +3468,8 @@
     "topic": "פונקציה ריבועית",
     "title": "פרבולה פונקציה ריבועית",
     "type": "presentation",
-    "file": "materials/9/9-706.pdf"
+    "file": "materials/9/9-706.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3129,7 +3478,8 @@
     "topic": "פונקציה ריבועית",
     "title": "פרבולה עם הזזה",
     "type": "presentation",
-    "file": "materials/9/9-705.pdf"
+    "file": "materials/9/9-705.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3138,7 +3488,8 @@
     "topic": "פונקציה ריבועית",
     "title": "פרבולה עם הזזה",
     "type": "presentation",
-    "file": "materials/9/9-705.pdf"
+    "file": "materials/9/9-705.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3147,7 +3498,8 @@
     "topic": "חזקות",
     "title": "מבחן 2 ט א1 חזקות,שורשים,כתיבה מדעית,משולש שווה שוקיים,דלתון",
     "type": "exam",
-    "file": "materials/9/9-716.pdf"
+    "file": "materials/9/9-716.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3156,7 +3508,8 @@
     "topic": "חזקות",
     "title": "דפי עבודה חוקי חזקות",
     "type": "worksheet",
-    "file": "materials/9/9-720.pdf"
+    "file": "materials/9/9-720.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3165,7 +3518,8 @@
     "topic": "חזקות",
     "title": "בוחן ט חזקות שושורשים ט",
     "type": "quiz",
-    "file": "materials/9/9-655.pdf"
+    "file": "materials/9/9-655.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3173,7 +3527,8 @@
     "topic": "חזקות",
     "title": "מטלה 7 פונקצית שורש ריבה חתם ואיילה אריאל",
     "type": "worksheet",
-    "file": "materials/9/9-1321.pdf"
+    "file": "materials/9/9-1321.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3182,7 +3537,8 @@
     "topic": "סטטיסטיקה והסתברות",
     "title": "דף עבודה בהסתברות",
     "type": "worksheet",
-    "file": "materials/9/9-993.pdf"
+    "file": "materials/9/9-993.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3191,7 +3547,8 @@
     "topic": "סטטיסטיקה והסתברות",
     "title": "דף תרגול הסתברות",
     "type": "worksheet",
-    "file": "materials/9/9-1008.pdf"
+    "file": "materials/9/9-1008.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3200,7 +3557,8 @@
     "topic": "סטטיסטיקה והסתברות",
     "title": "הסתברותוסביבונים",
     "type": "worksheet",
-    "file": "materials/9/9-1018.pdf"
+    "file": "materials/9/9-1018.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3209,7 +3567,8 @@
     "topic": "סטטיסטיקה והסתברות",
     "title": "הסתברות מאורעות דו שלביים",
     "type": "presentation",
-    "file": "materials/9/9-694.pdf"
+    "file": "materials/9/9-694.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3218,7 +3577,8 @@
     "topic": "סטטיסטיקה והסתברות",
     "title": "הסתברות",
     "type": "presentation",
-    "file": "materials/9/9-695.pdf"
+    "file": "materials/9/9-695.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3227,7 +3587,8 @@
     "topic": "סטטיסטיקה והסתברות",
     "title": "בוחן בהסתברות",
     "type": "quiz",
-    "file": "materials/9/9-654.pdf"
+    "file": "materials/9/9-654.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3236,7 +3597,8 @@
     "topic": "שאלות מילוליות ואוריינות",
     "title": "עבודה לקיץ ט",
     "type": "summer",
-    "file": "materials/9/9-616.pdf"
+    "file": "materials/9/9-616.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3245,7 +3607,8 @@
     "topic": "דלתון ומשולש שווה שוקיים",
     "title": "בוחן מס 2 ישרים מקבילים ודלתון",
     "type": "quiz",
-    "file": "materials/9/9-728.pdf"
+    "file": "materials/9/9-728.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3254,7 +3617,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "מקבילית",
     "type": "presentation",
-    "file": "materials/9/9-700.pdf"
+    "file": "materials/9/9-700.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3263,7 +3627,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "מקבילית",
     "type": "presentation",
-    "file": "materials/9/9-700.pdf"
+    "file": "materials/9/9-700.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3272,7 +3637,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "דף חזרה משוש+ישרים מקבילים+טרפז+חפיפת משולשים",
     "type": "worksheet",
-    "file": "materials/9/9-576.pdf"
+    "file": "materials/9/9-576.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3281,7 +3647,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "דף חזרה משוש+ישרים מקבילים+טרפז+חפיפת משולשים",
     "type": "worksheet",
-    "file": "materials/9/9-576.pdf"
+    "file": "materials/9/9-576.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3290,7 +3657,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "קטע אמצעים במשולש ובטרפז",
     "type": "worksheet",
-    "file": "materials/9/9-629.pdf"
+    "file": "materials/9/9-629.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3299,7 +3667,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "קטע אמצעים במשולש ובטרפז",
     "type": "worksheet",
-    "file": "materials/9/9-629.pdf"
+    "file": "materials/9/9-629.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3308,7 +3677,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "mivhan mesakem mezumzam a",
     "type": "worksheet",
-    "file": "materials/9/9-652.pdf"
+    "file": "materials/9/9-652.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3317,7 +3687,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "מעוין ונוסחת הכפל המקוצר",
     "type": "worksheet",
-    "file": "materials/9/9-608.pdf"
+    "file": "materials/9/9-608.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3326,7 +3697,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "מעוין ונוסחת הכפל המקוצר",
     "type": "worksheet",
-    "file": "materials/9/9-608.pdf"
+    "file": "materials/9/9-608.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3335,7 +3707,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "טרפז דף עבודה כיתה ט",
     "type": "worksheet",
-    "file": "materials/9/9-600.pdf"
+    "file": "materials/9/9-600.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3344,7 +3717,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "טרפז דף עבודה כיתה ט",
     "type": "worksheet",
-    "file": "materials/9/9-600.pdf"
+    "file": "materials/9/9-600.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3353,7 +3727,8 @@
     "topic": "משולש ישר זווית, תיכון ליתר, פיתגורס",
     "title": "פיתגורס ושטח משולש",
     "type": "presentation",
-    "file": "materials/9/9-703.pdf"
+    "file": "materials/9/9-703.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3362,7 +3737,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן במתמטיקה מחצית ראשונה כיתה ט הקבצה ב",
     "type": "exam",
-    "file": "materials/9/9-757.pdf"
+    "file": "materials/9/9-757.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3371,7 +3747,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 5 כיתה ט",
     "type": "exam",
-    "file": "materials/9/9-754.pdf"
+    "file": "materials/9/9-754.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3379,7 +3756,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 1 ט עמט ומצוינות נובמבר",
     "type": "exam",
-    "file": "materials/9/9-1324.pdf"
+    "file": "materials/9/9-1324.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3387,7 +3765,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן דצמבר ט מצויינות",
     "type": "exam",
-    "file": "materials/9/9-1326.pdf"
+    "file": "materials/9/9-1326.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3395,7 +3774,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 2 מתמטיקה כיתה ט דצמבר עמט ומצוינות",
     "type": "exam",
-    "file": "materials/9/9-1325.pdf"
+    "file": "materials/9/9-1325.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3404,7 +3784,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן מתמטיקה 3 11.01 ט א2",
     "type": "exam",
-    "file": "materials/9/9-774.pdf"
+    "file": "materials/9/9-774.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3413,7 +3794,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כיתה ט א2 מבחן מס 2 עותק עדכני",
     "type": "exam",
-    "file": "materials/9/9-741.pdf"
+    "file": "materials/9/9-741.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3422,7 +3804,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חומר מבחן מסכם ט",
     "type": "exam",
-    "file": "materials/9/9-660.pdf"
+    "file": "materials/9/9-660.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3431,7 +3814,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חומר מבחן מסכם ט",
     "type": "exam",
-    "file": "materials/9/9-660.pdf"
+    "file": "materials/9/9-660.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3440,7 +3824,8 @@
     "topic": "חזרות ומבחנים",
     "title": "הכנה למפמר",
     "type": "worksheet",
-    "file": "materials/9/9-689.pdf"
+    "file": "materials/9/9-689.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3449,7 +3834,8 @@
     "topic": "חזרות ומבחנים",
     "title": "הכנה למפמר",
     "type": "worksheet",
-    "file": "materials/9/9-689.pdf"
+    "file": "materials/9/9-689.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3458,7 +3844,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כיתה ט עבודת חזרה למבחן",
     "type": "exam",
-    "file": "materials/9/9-663.pdf"
+    "file": "materials/9/9-663.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3467,7 +3854,8 @@
     "topic": "חזרות ומבחנים",
     "title": "שאלות חזרה לקראת מבחן 3",
     "type": "exam",
-    "file": "materials/9/9-685.pdf"
+    "file": "materials/9/9-685.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3476,7 +3864,8 @@
     "topic": "חזרות ומבחנים",
     "title": "שאלות חזרה לקראת מבחן 3",
     "type": "exam",
-    "file": "materials/9/9-685.pdf"
+    "file": "materials/9/9-685.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3485,7 +3874,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 2 עם פתרון",
     "type": "exam",
-    "file": "materials/9/9-676.pdf"
+    "file": "materials/9/9-676.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3494,7 +3884,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 2 עם פתרון",
     "type": "exam",
-    "file": "materials/9/9-676.pdf"
+    "file": "materials/9/9-676.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3503,7 +3894,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן ט",
     "type": "exam",
-    "file": "materials/9/9-677.pdf"
+    "file": "materials/9/9-677.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3512,7 +3904,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 1 כיתה ט",
     "type": "exam",
-    "file": "materials/9/9-675.pdf"
+    "file": "materials/9/9-675.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3521,7 +3914,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 1 כיתה ט",
     "type": "exam",
-    "file": "materials/9/9-675.pdf"
+    "file": "materials/9/9-675.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3530,7 +3924,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כיתה ט א2 מבחן מס 4 פברואר",
     "type": "exam",
-    "file": "materials/9/9-731.pdf"
+    "file": "materials/9/9-731.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3539,7 +3934,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כיתה ט א2 מבחן מס 1",
     "type": "exam",
-    "file": "materials/9/9-730.pdf"
+    "file": "materials/9/9-730.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3548,7 +3944,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כיתה ט א2 מבחן מס 5",
     "type": "exam",
-    "file": "materials/9/9-734.pdf"
+    "file": "materials/9/9-734.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3557,7 +3954,8 @@
     "topic": "חזרות ומבחנים",
     "title": "כיתה ט א2 מבחן מס 2",
     "type": "exam",
-    "file": "materials/9/9-740.pdf"
+    "file": "materials/9/9-740.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3566,7 +3964,8 @@
     "topic": "חזרות ומבחנים",
     "title": "שאלות חזרה לבחינה",
     "type": "worksheet",
-    "file": "materials/9/9-724.pdf"
+    "file": "materials/9/9-724.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3575,7 +3974,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חומר למבחן 2 ט הקבצה א",
     "type": "summary",
-    "file": "materials/9/9-715.pdf"
+    "file": "materials/9/9-715.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3584,7 +3984,8 @@
     "topic": "כללי",
     "title": "הוכחות גיאומטריות לנוסחאות",
     "type": "presentation",
-    "file": "materials/9/9-692.pdf"
+    "file": "materials/9/9-692.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3593,7 +3994,8 @@
     "topic": "כללי",
     "title": "הוכחות גיאומטריות לנוסחאות",
     "type": "presentation",
-    "file": "materials/9/9-692.pdf"
+    "file": "materials/9/9-692.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3601,7 +4003,8 @@
     "topic": "כללי",
     "title": "מטלה 3 נקודות קיצון ריבה חתם ואיילה אריאל",
     "type": "worksheet",
-    "file": "materials/9/9-1318.pdf"
+    "file": "materials/9/9-1318.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3610,7 +4013,8 @@
     "topic": "כללי",
     "title": "חומר כיתה ט שאלות סיכום",
     "type": "summary",
-    "file": "materials/9/9-710.pdf"
+    "file": "materials/9/9-710.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3619,7 +4023,8 @@
     "topic": "כללי",
     "title": "חומר כיתה ט שאלות סיכום",
     "type": "summary",
-    "file": "materials/9/9-710.pdf"
+    "file": "materials/9/9-710.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3628,7 +4033,8 @@
     "topic": "כללי",
     "title": "חוברת תרגול לחיזוק מיומנויות אלגבריות",
     "type": "worksheet",
-    "file": "materials/9/9-651.pdf"
+    "file": "materials/9/9-651.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3637,7 +4043,8 @@
     "topic": "כללי",
     "title": "חוברת תרגול לחיזוק מיומנויות אלגבריות",
     "type": "worksheet",
-    "file": "materials/9/9-651.pdf"
+    "file": "materials/9/9-651.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3646,7 +4053,8 @@
     "topic": "טכניקה אלגברית: פילוג, כפל מקוצר, פירוק",
     "title": "דף עבודה לטרינום כיתה ט",
     "type": "worksheet",
-    "file": "materials/9/9-579.pdf"
+    "file": "materials/9/9-579.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3655,7 +4063,8 @@
     "topic": "פונקציה ריבועית",
     "title": "פרבולה ומלבן",
     "type": "presentation",
-    "file": "materials/9/9-704.pdf"
+    "file": "materials/9/9-704.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3664,7 +4073,8 @@
     "topic": "פונקציה ריבועית",
     "title": "פרבולה ומלבן",
     "type": "presentation",
-    "file": "materials/9/9-704.pdf"
+    "file": "materials/9/9-704.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3673,7 +4083,8 @@
     "topic": "פונקציה ריבועית",
     "title": "פרבולה נוסחת השורשים",
     "type": "worksheet",
-    "file": "materials/9/9-621.pdf"
+    "file": "materials/9/9-621.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3682,7 +4093,8 @@
     "topic": "פונקציה ריבועית",
     "title": "פרבולה נוסחת השורשים",
     "type": "worksheet",
-    "file": "materials/9/9-621.pdf"
+    "file": "materials/9/9-621.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3691,7 +4103,8 @@
     "topic": "משוואות ריבועיות",
     "title": "מבדק הצלחה נוסחת השורשים",
     "type": "quiz",
-    "file": "materials/9/9-1152.pdf"
+    "file": "materials/9/9-1152.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3700,7 +4113,8 @@
     "topic": "תכונות של פונקציה",
     "title": "סיכום תכונות המרובעים",
     "type": "summary",
-    "file": "materials/9/9-711.pdf"
+    "file": "materials/9/9-711.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3709,7 +4123,8 @@
     "topic": "סטטיסטיקה והסתברות",
     "title": "הסתברות 2",
     "type": "presentation",
-    "file": "materials/9/9-693.pdf"
+    "file": "materials/9/9-693.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3718,7 +4133,8 @@
     "topic": "שאלות מילוליות ואוריינות",
     "title": "שאלת אוריינות מומלצת לצרף למבחן ט",
     "type": "exam",
-    "file": "materials/9/9-686.pdf"
+    "file": "materials/9/9-686.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3727,7 +4143,8 @@
     "topic": "שאלות מילוליות ואוריינות",
     "title": "נוסחת הכפל המקוצר פתרון משוואות",
     "type": "worksheet",
-    "file": "materials/9/9-615.pdf"
+    "file": "materials/9/9-615.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3736,7 +4153,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "טרפז שאלות מתקדמות",
     "type": "worksheet",
-    "file": "materials/9/9-1028.pdf"
+    "file": "materials/9/9-1028.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3745,7 +4163,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "טרפז שאלות מתקדמות",
     "type": "worksheet",
-    "file": "materials/9/9-1028.pdf"
+    "file": "materials/9/9-1028.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3754,7 +4173,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "מרובעים סיכום משפטים",
     "type": "summary",
-    "file": "materials/9/9-1246.pdf"
+    "file": "materials/9/9-1246.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3763,7 +4183,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "מרובעים סיכום משפטים",
     "type": "summary",
-    "file": "materials/9/9-1246.pdf"
+    "file": "materials/9/9-1246.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3772,7 +4193,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "מקבילית שאלות זחרה",
     "type": "presentation",
-    "file": "materials/9/9-698.pdf"
+    "file": "materials/9/9-698.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3781,7 +4203,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "מקבילית שאלות זחרה",
     "type": "presentation",
-    "file": "materials/9/9-698.pdf"
+    "file": "materials/9/9-698.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3790,7 +4213,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "כתיבת הוכחה פורמלית מעוין",
     "type": "worksheet",
-    "file": "materials/9/9-607.pdf"
+    "file": "materials/9/9-607.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3799,7 +4223,8 @@
     "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
     "title": "כתיבת הוכחה פורמלית מעוין",
     "type": "worksheet",
-    "file": "materials/9/9-607.pdf"
+    "file": "materials/9/9-607.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3808,7 +4233,8 @@
     "topic": "כללי",
     "title": "מצגת גיאומטריה שאלות להצגה בכיתה",
     "type": "presentation",
-    "file": "materials/9/9-697.pdf"
+    "file": "materials/9/9-697.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3817,7 +4243,8 @@
     "topic": "כללי",
     "title": "מצגת גיאומטריה שאלות להצגה בכיתה",
     "type": "presentation",
-    "file": "materials/9/9-697.pdf"
+    "file": "materials/9/9-697.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3826,7 +4253,8 @@
     "topic": "כללי",
     "title": "צמצום כפל וחלוקת שברים2",
     "type": "worksheet",
-    "file": "materials/9/9-628.pdf"
+    "file": "materials/9/9-628.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3835,7 +4263,8 @@
     "topic": "כללי",
     "title": "צמצום כפל וחלוקת שברים2",
     "type": "worksheet",
-    "file": "materials/9/9-628.pdf"
+    "file": "materials/9/9-628.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3844,7 +4273,8 @@
     "topic": "כללי",
     "title": "שאלה לפורים",
     "type": "worksheet",
-    "file": "materials/9/9-631.pdf"
+    "file": "materials/9/9-631.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3853,7 +4283,8 @@
     "topic": "כללי",
     "title": "שאלה לפורים",
     "type": "worksheet",
-    "file": "materials/9/9-631.pdf"
+    "file": "materials/9/9-631.pdf",
+    "source": "external"
   },
   {
     "grade": "9",
@@ -3897,7 +4328,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חזרה למבחן כיתה י",
     "type": "exam",
-    "file": "materials/10/10-786.pdf"
+    "file": "materials/10/10-786.pdf",
+    "source": "external"
   },
   {
     "grade": "10",
@@ -3905,7 +4337,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן במתמטיקה – כיתה י' 5 יח ל",
     "type": "exam",
-    "file": "materials/10/10-789.pdf"
+    "file": "materials/10/10-789.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -3913,7 +4346,8 @@
     "topic": "חזרות ומבחנים",
     "title": "תרגול כיתה יא",
     "type": "worksheet",
-    "file": "materials/11/11-806.pdf"
+    "file": "materials/11/11-806.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -3921,7 +4355,8 @@
     "topic": "גיאומטריה אנליטית",
     "title": "בוחן אמצע קטע כיתה יא",
     "type": "quiz",
-    "file": "materials/11/11-817.pdf"
+    "file": "materials/11/11-817.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -3929,7 +4364,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חוברת חזרה למבחן כיתה יא",
     "type": "exam",
-    "file": "materials/11/11-824.pdf"
+    "file": "materials/11/11-824.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -3937,7 +4373,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן יא ראשון",
     "type": "exam",
-    "file": "materials/11/11-829.pdf"
+    "file": "materials/11/11-829.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -3945,7 +4382,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן יא",
     "type": "exam",
-    "file": "materials/11/11-831.pdf"
+    "file": "materials/11/11-831.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -3953,7 +4391,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 2 יא 4 יחידות",
     "type": "exam",
-    "file": "materials/11/11-841.pdf"
+    "file": "materials/11/11-841.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -3961,7 +4400,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן יא 471",
     "type": "exam",
-    "file": "materials/11/11-846.pdf"
+    "file": "materials/11/11-846.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -3969,7 +4409,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן יא 481 פברואר",
     "type": "exam",
-    "file": "materials/11/11-848.pdf"
+    "file": "materials/11/11-848.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -3977,7 +4418,8 @@
     "topic": "חשבון דיפרנציאלי",
     "title": "בעיות קיצון שאלות בגרות",
     "type": "worksheet",
-    "file": "materials/11/11-860.pdf"
+    "file": "materials/11/11-860.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -3985,7 +4427,8 @@
     "topic": "הכנה לבגרות",
     "title": "מתכונת 3 במתמטיקה",
     "type": "exam",
-    "file": "materials/11/11-864.pdf"
+    "file": "materials/11/11-864.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -3993,7 +4436,8 @@
     "topic": "הכנה לבגרות",
     "title": "מתכונת 3",
     "type": "exam",
-    "file": "materials/11/11-865.pdf"
+    "file": "materials/11/11-865.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4001,7 +4445,8 @@
     "topic": "הכנה לבגרות",
     "title": "מתכונת מספר 2",
     "type": "exam",
-    "file": "materials/11/11-868.pdf"
+    "file": "materials/11/11-868.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4009,7 +4454,8 @@
     "topic": "חשבון דיפרנציאלי",
     "title": "הגדרת הנגזרת בפולינומים",
     "type": "presentation",
-    "file": "materials/11/11-891.pdf"
+    "file": "materials/11/11-891.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4017,7 +4463,8 @@
     "topic": "חשבון דיפרנציאלי",
     "title": "אוסף שאלות בגרות 471- חדו א פונקציית שורש",
     "type": "worksheet",
-    "file": "materials/11/11-898.pdf"
+    "file": "materials/11/11-898.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4025,7 +4472,8 @@
     "topic": "הכנה לבגרות",
     "title": "מתכונת 1 מתמטיקה 471",
     "type": "exam",
-    "file": "materials/11/11-906.pdf"
+    "file": "materials/11/11-906.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4033,7 +4481,8 @@
     "topic": "הכנה לבגרות",
     "title": "מתכונת 3 481",
     "type": "exam",
-    "file": "materials/11/11-913.pdf"
+    "file": "materials/11/11-913.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4041,7 +4490,8 @@
     "topic": "הכנה לבגרות",
     "title": "מתכונת 481 מספר 3",
     "type": "exam",
-    "file": "materials/11/11-915.pdf"
+    "file": "materials/11/11-915.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4049,7 +4499,8 @@
     "topic": "חשבון דיפרנציאלי",
     "title": "מפונקציה לשרטוט 471",
     "type": "worksheet",
-    "file": "materials/11/11-924.pdf"
+    "file": "materials/11/11-924.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4057,7 +4508,8 @@
     "topic": "חזרות ומבחנים",
     "title": "תרגילים 471 להגשה",
     "type": "worksheet",
-    "file": "materials/11/11-927.pdf"
+    "file": "materials/11/11-927.pdf",
+    "source": "external"
   },
   {
     "grade": "12",
@@ -4065,7 +4517,8 @@
     "topic": "חזרות ומבחנים",
     "title": "דף הכנה למבחן מס 2 כיתה יב 4 יחל",
     "type": "exam",
-    "file": "materials/12/12-934.pdf"
+    "file": "materials/12/12-934.pdf",
+    "source": "external"
   },
   {
     "grade": "10",
@@ -4073,7 +4526,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן כיתה י 5 יחל גרסה ב מתוקן 4",
     "type": "exam",
-    "file": "materials/10/10-799.pdf"
+    "file": "materials/10/10-799.pdf",
+    "source": "external"
   },
   {
     "grade": "10",
@@ -4081,7 +4535,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן כיתה י 5 יחל גרסה ב פתרון",
     "type": "exam",
-    "file": "materials/10/10-800.pdf"
+    "file": "materials/10/10-800.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4089,7 +4544,8 @@
     "topic": "הכנה לבגרות",
     "title": "מתכונת יא",
     "type": "exam",
-    "file": "materials/11/11-804.pdf"
+    "file": "materials/11/11-804.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4097,7 +4553,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חוברת חזרה יא כולל פתרונות",
     "type": "worksheet",
-    "file": "materials/11/11-814.pdf"
+    "file": "materials/11/11-814.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4105,7 +4562,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חזרה למבחן כיתה יא",
     "type": "exam",
-    "file": "materials/11/11-828.pdf"
+    "file": "materials/11/11-828.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4113,7 +4571,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן לדוגמה יא",
     "type": "exam",
-    "file": "materials/11/11-832.pdf"
+    "file": "materials/11/11-832.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4121,7 +4580,8 @@
     "topic": "חזרות ומבחנים",
     "title": "תרגילים לחזרה יא 471",
     "type": "worksheet",
-    "file": "materials/11/11-836.pdf"
+    "file": "materials/11/11-836.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4129,7 +4589,8 @@
     "topic": "חשבון דיפרנציאלי",
     "title": "בוחן כיתה יא 4 יחל פונקצית מנה",
     "type": "quiz",
-    "file": "materials/11/11-838.pdf"
+    "file": "materials/11/11-838.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4137,7 +4598,8 @@
     "topic": "חזרות ומבחנים",
     "title": "חזרה למבחן פברואר יא 4 יחל",
     "type": "exam",
-    "file": "materials/11/11-840.pdf"
+    "file": "materials/11/11-840.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4145,7 +4607,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן יא 4 יח",
     "type": "exam",
-    "file": "materials/11/11-844.pdf"
+    "file": "materials/11/11-844.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4153,7 +4616,8 @@
     "topic": "הכנה לבגרות",
     "title": "מתכונת 1",
     "type": "exam",
-    "file": "materials/11/11-862.pdf"
+    "file": "materials/11/11-862.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4161,7 +4625,8 @@
     "topic": "הכנה לבגרות",
     "title": "מתכונת שניה במתמטיקה",
     "type": "exam",
-    "file": "materials/11/11-872.pdf"
+    "file": "materials/11/11-872.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4169,7 +4634,8 @@
     "topic": "חשבון דיפרנציאלי",
     "title": "פונקצית מנה שאלות בגרות",
     "type": "worksheet",
-    "file": "materials/11/11-875.pdf"
+    "file": "materials/11/11-875.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4185,7 +4651,8 @@
     "topic": "גיאומטריה אנליטית",
     "title": "שאלות בגרות אנליטית",
     "type": "worksheet",
-    "file": "materials/11/11-877.pdf"
+    "file": "materials/11/11-877.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4193,7 +4660,8 @@
     "topic": "חשבון דיפרנציאלי",
     "title": "משוואת משיק",
     "type": "worksheet",
-    "file": "materials/11/11-886.pdf"
+    "file": "materials/11/11-886.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4201,7 +4669,8 @@
     "topic": "גיאומטריה אנליטית",
     "title": "תרגילי חזרה אנליטית",
     "type": "worksheet",
-    "file": "materials/11/11-887.pdf"
+    "file": "materials/11/11-887.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4209,7 +4678,8 @@
     "topic": "הכנה לבגרות",
     "title": "חוברת חזרה לקראת בגרות 481",
     "type": "worksheet",
-    "file": "materials/11/11-899.pdf"
+    "file": "materials/11/11-899.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4217,7 +4687,8 @@
     "topic": "הכנה לבגרות",
     "title": "מתכונת 1 שאלון 481",
     "type": "exam",
-    "file": "materials/11/11-910.pdf"
+    "file": "materials/11/11-910.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4225,7 +4696,8 @@
     "topic": "הכנה לבגרות",
     "title": "מתכונת 2 במתמטיקה 481",
     "type": "exam",
-    "file": "materials/11/11-911.pdf"
+    "file": "materials/11/11-911.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4233,7 +4705,8 @@
     "topic": "טריגונומטריה",
     "title": "כרטיסיות ניווט טריגו 481",
     "type": "worksheet",
-    "file": "materials/11/11-922.pdf"
+    "file": "materials/11/11-922.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4241,7 +4714,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן 471",
     "type": "exam",
-    "file": "materials/11/11-929.pdf"
+    "file": "materials/11/11-929.pdf",
+    "source": "external"
   },
   {
     "grade": "11",
@@ -4249,7 +4723,8 @@
     "topic": "חזרות ומבחנים",
     "title": "מבחן במתמטיקה 471",
     "type": "exam",
-    "file": "materials/11/11-931.pdf"
+    "file": "materials/11/11-931.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -4258,7 +4733,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מבחן לדוגמה: פיתגורס, יחס, משוואות, זוויות ואוריינות",
     "type": "exam",
-    "file": "materials/8/8-1333.pdf"
+    "file": "materials/8/8-1333.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -4267,7 +4743,8 @@
     "topic": "חזרות ומבחנים מסכמים",
     "title": "מחוון – מבחן לדוגמה: פיתגורס, יחס, משוואות, זוויות ואוריינות",
     "type": "solution",
-    "file": "materials/8/8-1334.pdf"
+    "file": "materials/8/8-1334.pdf",
+    "source": "external"
   },
   {
     "grade": "8",
@@ -4357,7 +4834,8 @@
     "topic": "סטטיסטיקה",
     "title": "סטטיסטיקה לכיתה יא – התפלגות נורמלית (עם פתרונות)",
     "type": "worksheet",
-    "file": "materials/11/11-932.pdf"
+    "file": "materials/11/11-932.pdf",
+    "source": "external"
   },
   {
     "grade": "8",

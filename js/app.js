@@ -48,6 +48,7 @@ function materialItem(m, withPlace, withTopic) {
   return el("li", {},
     el("span", { class: `tag tag-${m.type}` }, TYPE_LABELS[m.type] || "חומר"),
     el("a", { href: m.file, target: "_blank", rel: isExternal ? "noopener noreferrer" : "" }, m.title),
+    m.source === "external" ? el("span", { class: "tag tag-other-source" }, "ממקור אחר") : null,
     withPlace && section
       ? el("a", { class: "place", href: `#/s/${section.id}/${m.level}` }, [section.short, (m.levels || [m.level]).map(id => (findLevel(section, id) || {}).name).filter(Boolean).join(", "), domain && domain.name, m.topic].filter(Boolean).join(" · "))
       : withTopic && m.topic ? el("span", { class: "place" }, [domain && domain.name, m.topic].filter(Boolean).join(" · ")) : null
@@ -364,11 +365,14 @@ function assessmentRubrics(all) {
 }
 
 // לשוניות בדף של כל כיתה/רמה: חומרי לימוד, מצגות, משחקים, מבחנים ובחנים
+// חומרים ממקורות אחרים (source: "external") מוצגים רק בלשונית נפרדת משלהם
+const own = m => m.source !== "external";
 const LEVEL_TABS = [
-  { id: "", title: "חומרי לימוד", icon: "📚", test: m => !["presentation", "game", "quiz", "exam", "summer"].includes(m.type) },
-  { id: "presentations", title: "מצגות", icon: "🖥️", test: m => m.type === "presentation" },
-  { id: "games", title: "משחקים", icon: "🎲", test: m => m.type === "game" },
-  { id: "tests", title: "מבחנים ובחנים", icon: "📝", test: m => ["quiz", "exam", "summer"].includes(m.type) },
+  { id: "", title: "חומרי לימוד", icon: "📚", test: m => own(m) && !["presentation", "game", "quiz", "exam", "summer"].includes(m.type) },
+  { id: "presentations", title: "מצגות", icon: "🖥️", test: m => own(m) && m.type === "presentation" },
+  { id: "games", title: "משחקים", icon: "🎲", test: m => own(m) && m.type === "game" },
+  { id: "tests", title: "מבחנים ובחנים", icon: "📝", test: m => own(m) && ["quiz", "exam", "summer"].includes(m.type) },
+  { id: "other", title: "ממקורות אחרים", icon: "📂", test: m => !own(m) },
 ];
 
 function groupedContent(level, items, emptyText) {
@@ -408,7 +412,11 @@ function renderLevel(section, level, tabId = "") {
 
   const list = all.filter(tab.test);
   let content;
-  if (tab.id === "tests") content = [assessmentRubrics(all)];
+  if (tab.id === "tests") content = [assessmentRubrics(all.filter(own))];
+  else if (tab.id === "other") content = [
+    el("p", { class: "other-source-note" }, "החומרים בלשונית הזו נאספו ממקורות אחרים ואינם פרי עבודתי. כל הזכויות שמורות לבעליהם."),
+    ...groupedContent(level, list, "אין חומרים ממקורות אחרים ברמה הזו."),
+  ];
   else if (tab.id === "presentations") content = groupedContent(level, list, "עדיין אין מצגות. בקרוב!");
   else if (tab.id === "games") content = groupedContent(level, list, "עדיין אין משחקים. בקרוב!");
   else content = groupedContent(level, list, "עדיין אין חומרים לרמה הזו. בקרוב!");

@@ -282,3 +282,6 @@ a { color: var(--primary); }
 .level-tabs a.active { background: var(--primary); border-color: var(--primary); color: #fff; }
 .level-tabs .count { font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
 .level-tabs a.active .count { background: rgba(255,255,255,.25); color: #fff; }
+
+.tag-other-source { background: #f1f1f1; color: #666; margin-inline-start: 6px; }
+.other-source-note { background: #f7f7f7; border-inline-start: 4px solid #999; padding: 10px 14px; color: #555; border-radius: 6px; }
