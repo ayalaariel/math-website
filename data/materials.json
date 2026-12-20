@@ -5183,5 +5183,21 @@
     "title": "דף חזרה בנושא משפט תאלס והרחבותיו – משפטים, שאלות ופתרונות מלאים",
     "type": "worksheet",
     "file": "materials/10/10-practice-08-thales.pdf"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "סימולציה למבחן – משיק ופרמטר, חקירה, קדם אנליזה, גיאומטריה",
+    "type": "exam",
+    "file": "materials/10/10-simulation-dec.pdf"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "פתרון מלא – סימולציה למבחן",
+    "type": "solution",
+    "file": "materials/10/10-simulation-dec-solution.pdf"
   }
 ]
