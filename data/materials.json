@@ -5103,5 +5103,85 @@
     "title": "דף עבודה: שכיחות יחסית וממוצע – שיבוץ בטבלה, חקירת טבלה וחישובי ממוצע (עם פתרונות)",
     "type": "worksheet",
     "file": "materials/8/8-relative-frequency-mean-b.pdf"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "חוברת חזרה למבחן – 49 שאלות מהקל לקשה",
+    "type": "exam",
+    "file": "materials/10/10-review-booklet-dec.pdf"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "חוברת פתרונות מלאים לחוברת החזרה",
+    "type": "solution",
+    "file": "materials/10/10-review-booklet-dec-solutions.pdf"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "תרגול לפי נושא: משוואת משיק – משפטים, שאלות ופתרונות מלאים",
+    "type": "worksheet",
+    "file": "materials/10/10-practice-01-tangent.pdf"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "תרגול לפי נושא: פתרון משוואות עם פרמטר – משפטים, שאלות ופתרונות מלאים",
+    "type": "worksheet",
+    "file": "materials/10/10-practice-02-parameter-equations.pdf"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "תרגול לפי נושא: חקירת פונקציה עם פרמטר – משפטים, שאלות ופתרונות מלאים",
+    "type": "worksheet",
+    "file": "materials/10/10-practice-03-parameter-investigation.pdf"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "תרגול לפי נושא: קדם אנליזה – פונקציות פולינום – משפטים, שאלות ופתרונות מלאים",
+    "type": "worksheet",
+    "file": "materials/10/10-practice-04-polynomials.pdf"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "תרגול לפי נושא: קטע אמצעים במשולש – משפטים, שאלות ופתרונות מלאים",
+    "type": "worksheet",
+    "file": "materials/10/10-practice-05-midsegment-triangle.pdf"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "תרגול לפי נושא: קטע אמצעים בטרפז – משפטים, שאלות ופתרונות מלאים",
+    "type": "worksheet",
+    "file": "materials/10/10-practice-06-midsegment-trapezoid.pdf"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "תרגול לפי נושא: משפט התיכונים ויחס שטחים – משפטים, שאלות ופתרונות מלאים",
+    "type": "worksheet",
+    "file": "materials/10/10-practice-07-medians-areas.pdf"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "תרגול לפי נושא: משפט תאלס והרחבותיו – משפטים, שאלות ופתרונות מלאים",
+    "type": "worksheet",
+    "file": "materials/10/10-practice-08-thales.pdf"
   }
 ]
