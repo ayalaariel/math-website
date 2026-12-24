@@ -5199,5 +5199,13 @@
     "title": "פתרון מלא – סימולציה למבחן",
     "type": "solution",
     "file": "materials/10/10-simulation-dec-solution.pdf"
+  },
+  {
+    "grade": "11",
+    "level": "4",
+    "topic": "חזרות ומבחנים",
+    "title": "משחק – מסע לבגרות 471: סטטיסטיקה, רגרסיה, אנליטית, מעגל, חקירת מנה וחקירת שורש",
+    "type": "game",
+    "file": "materials/11/11-471-journey-game.html"
   }
 ]

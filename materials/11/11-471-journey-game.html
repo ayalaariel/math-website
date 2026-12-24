@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>מסע לבגרות 471</title>
+<meta name="claude:search" content="משחק חזרה בעברית לבגרות במתמטיקה 471, במפת הר עם שש תחנות: סטטיסטיקה, רגרסיה, אנליטית, מעגל, חקירת מנה וחקירת שורש. בוחרים שם, עונים על שאלות אמריקאיות עם רמז והסבר, ומקבלים 10 שאלות תרגול בנושא חלש. התוצאות נשלחות למורה. כולל מעבדה שמראה מתי מקדם המתאם, הממוצע וסטיית התקן משתנים. Math review quiz game.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Secular+One&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#bfe6ee,#16263a);--ink:light-dark(#22304a,#eaf3f6);--card:light-dark(#fff,#22344c);--soft:light-dark(#e6f4f4,#2b415c);--line:light-dark(#b9cfd6,#486079);--teal:light-dark(#0c7a74,#5fd6cd);--btn:light-dark(#2f3e55,#5fd6cd);--btnt:light-dark(#fff,#13233a);--or:light-dark(#a85a08,#ffb765);--orbg:light-dark(#fdeed9,#4a3820);--okbg:light-dark(#d5f2e9,#1c4f4c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.55 Assistant,Arial,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Secular One",Arial,sans-serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(34px,8vw,50px)}h2{font-size:28px}p{margin:8px 0}
+[hidden]{display:none!important}
+.katex{direction:ltr;unicode-bidi:isolate;white-space:normal;max-width:100%;display:inline-block;font-size:1.12em}#fb .katex{line-height:2.1}#fb .katex .base{line-height:1.2}
+button{font:600 17px/1.3 Assistant,Arial,sans-serif;color:inherit;min-height:46px;border-radius:12px;border:2px solid var(--line);background:var(--card);padding:9px 16px;cursor:pointer}
+button.go{background:var(--btn);color:var(--btnt);border-color:var(--btn)}
+:focus-visible{outline:3px solid #d9882f;outline-offset:2px}
+main{max-width:1000px;margin:auto;padding:0 16px 40px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.card{background:var(--card);border-radius:18px;padding:18px;max-width:700px;margin:0 auto 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{display:flex;align-items:center;gap:10px;max-width:1000px;margin:auto;padding:12px 16px}
+header svg{width:42px;flex:none}header b{display:block;line-height:1.1}header span{color:var(--teal);font-weight:600;font-size:15px}
+#homeb{margin-inline-start:auto}
+</style>
+<header>
+<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#1BA39C"/><circle cx="50" cy="50" r="41" fill="#2F3E55"/><text x="50" y="68" font-family="DejaVu Sans,Arial" font-weight="bold" font-size="52" fill="#fff" text-anchor="middle">π</text></svg>
+<div><b>איילה אריאל</b><span>מתמטיקה</span></div>
+<button id="homeb" hidden>חזרה למפה</button>
+</header>
+<main>
+<style>
+#home{display:grid;gap:14px}
+#map{position:relative;width:100%;max-width:560px;margin:auto;border-radius:22px;overflow:hidden}
+#map svg{display:block;width:100%}
+#map button{position:absolute;transform:translate(-50%,-50%);width:36%;min-height:48px;padding:3px 6px;font-size:15px;line-height:1.2;box-shadow:0 3px 0 #0004;border-color:#2f3e55}
+#map button small{display:block;font-size:13px;color:var(--teal)}
+#map button.done{background:var(--okbg);border-color:#1ba39c}
+#cols button{width:46px;padding:0;border-radius:50%}#cols [aria-pressed=true]{outline:3px solid var(--ink);outline-offset:2px}#map .s{color:#c9740f;font-size:15px;letter-spacing:1px}
+@media(min-width:800px){#home{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);align-items:center}#map{grid-column:2;grid-row:1/3}#intro{align-self:end}#side{align-self:start}}
+</style>
+<style>
+#who .card{margin-top:4vh}#names{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}#names button{min-height:64px;font:400 22px "Secular One",Arial,sans-serif;background:var(--soft)}
+#of{display:flex;gap:8px;align-items:end;flex-wrap:wrap}#of label{flex:1 1 180px;font-weight:600}
+input,textarea{display:block;font:17px Assistant,Arial,sans-serif;width:100%;min-height:46px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);padding:8px 12px}
+</style>
+<section id="who" hidden><div class="card"><h1>מסע לבגרות 471</h1><p>מי יוצאת למסע? כתבי את השם הפרטי שלך, באותו כתיב בכל פעם.</p><div id="names"></div><p>התשובות שלך נשלחות אוטומטית למורה איילה, כדי שתדע במה לעזור.</p>
+<form id="of"><label for="other">השם הפרטי שלי<input id="other" autocomplete="off" maxlength="20" required pattern="[A-Za-zא-ת][A-Za-zא-ת '\-]*" title="אותיות בלבד"></label><button>כניסה</button></form></div></section>
+<section id="home" hidden>
+<div id="intro"><h1>מסע לבגרות 471</h1><p><b id="hi"></b> שש תחנות בדרך לפסגה. אפשר להתחיל מכל תחנה, וההתקדמות נשמרת במכשיר.</p></div>
+<div id="map">
+<svg viewBox="0 0 400 560" aria-hidden="true">
+<defs><linearGradient id="g1" x2="0" y2="1"><stop id="c1" stop-color="#7cc6dc"/><stop id="c2" offset="1" stop-color="#fbe3bd"/></linearGradient><linearGradient id="g2" x2="0" y2="1"><stop stop-color="#5d7596"/><stop offset="1" stop-color="#2f3e55"/></linearGradient></defs>
+<path fill="url(#g1)" d="M0 0h400v560H0z"/><g id="stars" fill="#fff"></g><circle id="sun" cx="332" cy="78" r="34" fill="#fff3c9"/>
+<path id="cl" fill="#fff" opacity=".85" d="M22 92q4-17 22-14 9-20 29-9 19-5 21 13 14 1 12 10H22zM290 150q4-12 17-10 9-14 23-5 15-3 16 10 10 0 9 5z"/>
+<path fill="#9fc3cf" d="M0 270q50-80 90-92 35 40 60 72 60-70 120-90 60 30 130 110v290H0z"/>
+<path fill="url(#g2)" d="M205 62q22 22 38 62 28 26 44 74 40 42 60 108 34 50 53 120v134H0V430q26-60 62-104 20-68 58-114 22-62 48-92 16-34 37-58z"/>
+<path fill="#22304a" opacity=".45" d="M205 62q22 22 38 62 28 26 44 74 40 42 60 108 34 50 53 120v134H250q30-120-14-210 14-90-20-150-14-56-11-104z"/>
+<path fill="#fff" d="M205 62q22 22 36 58l-14-8-12 16-13-14-14 14-15-10q14-32 32-56z"/>
+<path fill="#1ba39c" d="M0 476q70-40 150-6 110 36 250-20v110H0z"/><path fill="#0f7d77" d="M0 520q120-30 220 0 90 20 180-8v48H0z"/>
+<path fill="none" stroke="#fbe9cd" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 13" d="M200 556Q300 540 296 490 280 440 110 428 90 380 285 364 300 320 125 300 110 250 265 235 280 190 160 172 170 130 205 72"/>
+<g fill="#0a5f5a"><path d="M26 540l16-46 16 46zM352 545l14-42 14 42zM60 552l11-32 11 32z"/><path d="M28 520l14-40 14 40zM354 525l12-36 12 36z"/></g>
+<path d="M205 66V22" stroke="#22304a" stroke-width="4" stroke-linecap="round"/><path fill="#d9882f" d="M205 22q16-7 24 1 9 6 20 0v20q-12 6-20 0-9-7-24 0z"/><text x="225" y="38" font-size="13" font-weight="700" fill="#fff" text-anchor="middle" font-family="Arial">471</text>
+<g id="hiker"><ellipse cx="0" cy="24" rx="13" ry="3" fill="#0004"/><path d="M-5 14v9M5 14v9" stroke="#5a3a22" stroke-width="4" stroke-linecap="round"/><rect x="-14" y="-9" width="11" height="18" rx="4" fill="#d9882f"/><path id="dress" fill="#1ba39c" d="M-7-9H7L12 16H-12z"/><circle cy="-17" r="9" fill="#f2c9a1"/><path fill="#5a3a22" d="M-10-15q-2-13 10-13t10 11q-9 0-13-6-1 6-7 8zM-9-19q-8 6-4 14l5-6z"/><circle cx="2" cy="-16" r="1.2"/><circle cx="6" cy="-16" r="1.2"/><path d="M8-4l9 2M17-8V24" stroke="#7a4d2b" stroke-width="2.5" stroke-linecap="round"/></g>
+</svg><div id="pins"></div></div>
+<div id="side"><div class="row"><button class="go" id="labb">מעבדת הרגרסיה</button><button id="repb">הדוח שלי</button><button id="sw">החלפת שם</button></div><p>במעבדה רואים מתי <span class="m">$r$</span>, הממוצע וסטיית התקן משתנים, ומתי לא.</p><p><b>צבע הדמות שלי</b></p><div class="row" id="cols" style="margin-top:0"></div><p>השמיים משתנים ככל שמתקדמים. בסוף המסע מחכה לילה מלא כוכבים.</p></div>
+</section>
+
+<style>
+#top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:10px}
+#dots{display:flex;gap:4px;margin:12px 0}#dots i{flex:1;height:8px;border-radius:4px;background:var(--line)}#dots .r2{background:#1ba39c}#dots .r1{background:#e0a04f}#dots .r0{background:#c4574d}#dots .now{background:var(--ink)}
+#qt{font-size:19px;margin:10px 0}#fig svg{display:block;width:min(100%,330px);margin:8px auto;background:#fff;border-radius:10px}
+#num{white-space:nowrap}.conf{position:fixed;inset:0;overflow:hidden;pointer-events:none}.conf i{position:absolute;top:-20px;width:10px;height:16px;border-radius:2px;animation:fall 2.5s ease-in both}@keyframes fall{to{transform:translateY(110vh) rotate(700deg)}}@media(prefers-reduced-motion:reduce){.conf{display:none}}
+#ops{display:grid;gap:10px}#ops button{text-align:start;min-height:52px}
+#ops .ok{background:var(--okbg);border-color:#1ba39c}#ops .no{opacity:.6;border-style:dashed}#ops button:disabled{cursor:default}
+.note{border-radius:12px;padding:12px 14px;margin-top:14px;background:var(--soft)}.note.hint{background:var(--orbg)}
+</style>
+<section id="play" hidden><div class="card">
+<div id="top"><h2 id="st"></h2><span id="num"></span></div><div id="dots"></div>
+<p id="qt"></p><div id="fig"></div><div id="ops"></div><div id="fb" aria-live="polite"></div>
+</div></section>
+
+<section id="end" hidden><div class="card"><h2 id="et"></h2><p id="ep"></p><div class="row" id="eb"></div></div></section>
+
+<style>
+#lab svg{display:block;width:100%;max-width:460px;margin:10px auto;background:#fff;border-radius:12px}
+#acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#acts button{padding:8px;font-size:16px}#acts [aria-pressed=true]{background:var(--btn);color:var(--btnt);border-color:var(--btn)}
+table{width:100%;border-collapse:collapse;margin-top:10px}td,th{padding:8px 4px;border-bottom:1px solid var(--line);text-align:start;line-height:1.35}th{font-size:15px}
+.ch{color:var(--or);font-weight:700}.sm{color:var(--teal);font-weight:700}
+</style>
+<section id="lab" hidden>
+<div class="card"><h2>מעבדת הרגרסיה</h2><p>8 תלמידות: <span class="m">$x$</span> שעות תרגול, <span class="m">$y$</span> תשובות נכונות. בחרי שינוי, נחשי מה יקרה ובדקי בטבלה. (נתונים לדוגמה)</p>
+<div id="acts"></div><div id="lp"></div><p style="text-align:center;font-size:15px">אפור: לפני השינוי. טורקיז: אחרי השינוי, עם ישר הרגרסיה.</p>
+<table><thead><tr><th>מדד</th><th>לפני</th><th>אחרי</th><th>השתנה?</th></tr></thead><tbody id="lt"></tbody></table><div class="note" id="lc"></div></div>
+<div class="card"><h2>מתי זה משתנה?</h2><table><thead><tr><th>מה עשו</th><th>הממוצע</th><th class="m">$S$</th><th class="m">$r$</th></tr></thead><tbody id="rules"></tbody></table>
+<p style="font-size:16px">בשלוש השורות הראשונות השינוי נעשה לכל הערכים של משתנה אחד, והממוצע וסטיית התקן הם של אותו משתנה.</p><div class="row"><button class="go" id="torg">לתחנת הרגרסיה</button></div></div>
+</section>
+
+<style>
+.bar{margin:14px 0}.bar div{height:14px;border-radius:7px;background:var(--soft);overflow:hidden;border:1px solid var(--line)}.bar i{display:block;height:100%;background:#1ba39c}.bar button{margin-top:8px}.btn{font-weight:600;text-decoration:none;min-height:46px;border-radius:12px;padding:10px 16px;background:var(--btn);color:var(--btnt)}.bar p{gap:10px;display:flex;justify-content:space-between;margin:0 0 4px}
+</style>
+<section id="rep" hidden><div class="card"><h2 id="rn"></h2><div id="bars"></div><div class="note" id="adv"></div>
+<p>הדוח נשלח אוטומטית למורה, ולא צריך לשלוח כלום.</p><div class="row"><a class="go btn" id="wa" hidden target="_blank" rel="noopener" href="https://wa.me/">שליחה בוואטסאפ</a><button id="copy" hidden>העתקת הדוח</button><button id="reset">איפוס ההתקדמות שלי</button></div><p id="cs" aria-live="polite"></p></div></section>
+<style>
+#paste{min-height:110px;margin-top:8px}#tr h2{font-size:23px;margin:26px 0 8px}.tp{padding:10px 0;border-bottom:1px solid var(--line)}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.c{border-radius:20px;padding:3px 12px;background:var(--soft);font-weight:600}.c.need{background:light-dark(#b5402f,#ff9d8a);color:light-dark(#fff,#2a0f0a)}.c.up{background:var(--orbg);color:var(--or)}.c.ok{background:var(--okbg);color:var(--teal)}
+details{border-bottom:1px solid var(--line)}summary{padding:12px 0;cursor:pointer;min-height:46px}summary b{margin-inline-end:10px}.sb{padding:4px 0 8px}.sb p{margin:4px 0;font-weight:600}.sb ul{margin:2px 0;padding-inline-start:22px}.sb small{font-size:15px}
+</style>
+<section id="teach" hidden><div class="card"><h2>אזור המורה</h2><p>הדביקי כאן את הדוחות שהבנות שלחו, אפשר כמה יחד. מסומנת לתגבור מי שטעתה ביותר משאלה אחת בנושא, ועוד לא הצליחה 8 מתוך 10 בתרגול הנוסף.</p>
+<label for="paste"><b>הודעות מהבנות</b></label><textarea id="paste"></textarea><div class="row"><button class="go" id="add">קליטת הדוחות</button><button id="clr">מחיקת הדוחות</button></div><p id="ts" aria-live="polite"></p><p id="miss"></p>
+<div class="chips"><span class="c need">צריכה תגבור</span><span class="c up">התחזקה בתרגול</span><span class="c">באמצע</span><span class="c ok">שולטת</span></div><div id="tr"></div><p style="font-size:15px">הדוחות נשמרים רק בדפדפן הזה.</p></div></section>
+</main>
+<footer style="text-align:center;padding:0 16px 24px;font-size:15px"><button id="tb" hidden>אזור המורה</button><p>המשחק נוצר על ידי איילה אריאל, מורה למתמטיקה<br>© איילה אריאל</p></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),R=String.raw;
+const tx=s=>s.replace(/([א-ת]*־)?\$([^$]+)\$([.,:?]?)/g,(_,a='',m,z)=>{let k;try{k=katex.renderToString(m,{throwOnError:false})}catch(e){k='<bdi dir="ltr">'+m.replace(/</g,'&lt;')+'</bdi>'}return '<span style="white-space:nowrap">'+a+k+z+'</span>'});
+
+/* ---------- ציור גרפים ---------- */
+function plot(o){
+  const W=o.w||300,H=o.h||230,[x0,x1,y0,y1]=o.r,p=14,X=x=>p+(x-x0)/(x1-x0)*(W-2*p),Y=y=>H-p-(y-y0)/(y1-y0)*(H-2*p);
+  const T=(x,y,t,c='#22304a')=>`<text x="${x}" y="${y}" font-family="KaTeX_Math,Times,serif" font-style="italic" font-size="16" fill="${c}" text-anchor="middle">${t}</text>`;
+  let s=`<path d="M4 ${Y(0)}H${W-4}m-7-4l7 4-7 4M${X(0)} ${H-4}V4m-4 7l4-7 4 7" fill="none" stroke="#66758c" stroke-width="1.4"/>`+T(W-9,Y(0)-8,'x')+T(X(0)+12,14,'y');
+  for(const [a,b,c,d] of o.dash||[])s+=`<path d="M${X(a)} ${Y(b)}L${X(c)} ${Y(d)}" stroke="#d9882f" stroke-width="1.8" stroke-dasharray="6 5"/>`;
+  for(const [a,b,c,d,k] of o.seg||[])s+=`<path d="M${X(a)} ${Y(b)}L${X(c)} ${Y(d)}" stroke="${k||'#1BA39C'}" stroke-width="2.6"/>`;
+  for(const [f,a,b] of o.fn||[]){let d='',on=0;for(let i=0;i<=300;i++){const x=a+(b-a)*i/300,y=f(x);if(!isFinite(y)||y<y0||y>y1){on=0;continue}d+=(on?'L':'M')+X(x).toFixed(1)+' '+Y(y).toFixed(1);on=1}s+=`<path d="${d}" fill="none" stroke="#12877f" stroke-width="2.8"/>`}
+  for(const [a,b,r] of o.circ||[])s+=`<ellipse cx="${X(a)}" cy="${Y(b)}" rx="${X(r)-X(0)}" ry="${Y(0)-Y(r)}" fill="none" stroke="#12877f" stroke-width="2.8"/>`;
+  for(const [a,b,c,big] of o.pt||[])s+=`<circle cx="${X(a)}" cy="${Y(b)}" r="${big?5.5:4.5}" fill="${c||'#2F3E55'}"/>`;
+  for(const [a,b,t,dx=0,dy=-9] of o.lab||[])s+=T(X(a)+dx,Y(b)+dy,t);
+  return `<svg viewBox="0 0 ${W} ${H}" direction="ltr" role="img" aria-label="${o.alt||'שרטוט'}">${s}</svg>`;
+}
+
+/* ---------- שאלות: [שאלה, תשובות (הראשונה נכונה), רמז, הסבר, שרטוט] ---------- */
+const S=[
+{id:'stat',n:'סטטיסטיקה',x:300,y:490,q:[
+[R`ציוני חמש תלמידות: $70,\ 80,\ 80,\ 90,\ 100$. מהו הממוצע $\bar{x}$?`,['$84$','$80$','$85$','$90$'],'מחברים את כל הציונים, גם את מה שחוזר פעמיים, ומחלקים במספר התלמידות.',R`$\bar{x}=\dfrac{70+80+80+90+100}{5}=\dfrac{420}{5}=84$. שימי לב: $80$ הוא החציון והשכיח.`],
+[R`הנתונים הם $2,\ 4,\ 4,\ 6$. מהי סטיית התקן $S$?`,[R`$\sqrt{2}$`,'$2$','$8$','$4$'],R`קודם מוצאים את $\bar{x}$, ולא שוכחים להוציא שורש בסוף.`,R`$\bar{x}=4$, והמרחקים מהממוצע הם $-2,\ 0,\ 0,\ 2$. לכן $S=\sqrt{\dfrac{(-2)^2+0^2+0^2+2^2}{4}}=\sqrt{\dfrac{8}{4}}=\sqrt{2}$.`],
+[R`המורה הוסיפה $5$ נקודות לכל הציונים. מה קרה ל־$\bar{x}$ ול־$S$?`,[R`$\bar{x}$ גדל ב־$5$, ו־$S$ לא השתנתה`,R`שניהם גדלו ב־$5$`,R`$\bar{x}$ לא השתנה, ו־$S$ גדלה ב־$5$`,'שניהם לא השתנו'],'האם המרחקים בין הציונים השתנו?',R`כל הנתונים זזו יחד, ולכן הממוצע זז ב־$5$. המרחקים מהממוצע נשארו אותו דבר, ולכן $S$ לא השתנתה.`],
+[R`כל המחירים בחנות התייקרו ב־$10\%$. לפני ההתייקרות $S=20$. מהי $S$ עכשיו?`,['$22$','$20$','$30$','$2$'],R`להתייקר ב־$10\%$ זה לכפול במספר אחד קבוע. באיזה?`,R`כל מחיר הוכפל ב־$1.1$, ולכן גם הממוצע וגם $S$ הוכפלו ב־$1.1$: $20\cdot 1.1=22$.`],
+[R`בקבוצת נתונים לא כל הנתונים שווים. הוסיפו לה נתון אחד ששווה בדיוק ל־$\bar{x}$. מה קרה?`,[R`$\bar{x}$ לא השתנה, ו־$S$ קטנה`,'שניהם לא השתנו',R`$\bar{x}$ לא השתנה, ו־$S$ גדלה`,R`$\bar{x}$ גדל, ו־$S$ קטנה`],R`בנוסחה של $S$: מה נוסף למונה, ומה קרה למכנה $n$?`,R`הנתון החדש תורם למונה $(\bar{x}-\bar{x})^2=0$, אבל המכנה גדל ב־$1$. לכן $S$ קטנה, והממוצע נשאר.`],
+[R`הציונים מתפלגים נורמלית: $\bar{x}=70$, $S=10$. נתון $f(1)=0.8413$. איזה אחוז מהתלמידות קיבלו מעל $80$?`,[R`$15.87\%$`,R`$84.13\%$`,R`$34.13\%$`,R`$50\%$`],R`הטבלה נותנת את השטח שמשמאל ל־$z$. כאן צריך את מה שמימין.`,R`$z=\dfrac{80-70}{10}=1$. מתחת ל־$80$ נמצאות $84.13\%$, ולכן מעל $80$: $100\%-84.13\%=15.87\%$.`]]},
+{id:'regr',n:'רגרסיה',x:110,y:428,q:[
+[R`איזה מקדם מתאם $r$ מתאים לתרשים הפיזור?`,['$r=-0.95$','$r=0.95$','$r=-0.2$','$r=0$'],'האם הנקודות עולות או יורדות? האם הן קרובות לישר?','הנקודות קרובות מאוד לישר יורד, ולכן המתאם שלילי וחזק.',{r:[-.7,9,-.7,9],pt:[[1,8],[2,6.6],[3,6.7],[4,5],[5,4.6],[6,2.8],[7,2.9],[8,1]],alt:'תרשים פיזור יורד'}],
+[R`$x$ שעות לימוד, $y$ ציון. המורה הוסיפה $5$ נקודות לכל הציונים. מה קרה?`,[R`$\bar{y}$ גדל ב־$5$, ו־$S_y$ ו־$r$ לא השתנו`,R`$\bar{y}$ ו־$S_y$ גדלו ב־$5$, ו־$r$ לא השתנה`,R`$\bar{y}$ גדל ב־$5$, ו־$r$ גדל`,'שום דבר לא השתנה'],'דמייני שכל הנקודות בתרשים זזות יחד למעלה.',R`כל הענן זז למעלה באותה מידה. הצורה שלו לא השתנתה, ולכן $r$ ו־$S_y$ נשארו, ורק $\bar{y}$ השתנה.`],
+[R`$x$ הוא גובה. במקום בסנטימטרים רשמו את הגבהים במטרים (חילקו ב־$100$). מה קרה?`,[R`$r$ לא השתנה, $\bar{x}$ ו־$S_x$ קטנו פי $100$`,R`גם $r$, גם $\bar{x}$ וגם $S_x$ קטנו פי $100$`,R`$r$ ו־$S_x$ לא השתנו, $\bar{x}$ קטן פי $100$`,R`$r$ גדל פי $100$`],R`האם הקשר בין גובה למשקל תלוי ביחידות? ומה יכול להיות הערך הגדול ביותר של $r$?`,R`כפל או חילוק של כל הערכים במספר חיובי לא משנה את $r$. הממוצע וסטיית התקן מחולקים באותו מספר.`],
+[R`נתון $r=0.7$ ו־$S_y=4$. הכפילו את כל ערכי $y$ ב־$3$. מה הערכים החדשים?`,[R`$r=0.7,\ S_y=12$`,R`$r=2.1,\ S_y=12$`,R`$r=0.7,\ S_y=4$`,R`$r=2.1,\ S_y=4$`],R`זכרי: תמיד $-1\le r\le 1$.`,R`כפל במספר חיובי לא משנה את $r$, ו־$S_y$ מוכפלת: $4\cdot 3=12$. הערך $2.1$ בלתי אפשרי ל־$r$.`],
+[R`במבחן $20$ שאלות. $x$ שעות לימוד, $y$ מספר התשובות הנכונות, ו־$r=0.8$. במקום $y$ רשמו את מספר השגיאות, $20-y$. מהו $r$ החדש?`,['$-0.8$','$0.8$','$0.2$','$19.2$'],'מי שלומדת יותר עונה נכון על יותר שאלות. ומה קורה למספר השגיאות שלה?',R`כשכופלים במספר שלילי (כאן $-1$) הכיוון מתהפך: $r$ מחליף סימן אבל שומר על אותו גודל. הוספת $20$ לא משפיעה על $r$.`],
+[R`באותו מבחן של $20$ שאלות, לתשובות הנכונות $\bar{y}=14$ ו־$S_y=3$. מה הממוצע וסטיית התקן של מספר השגיאות?`,['ממוצע $6$, סטיית תקן $3$','ממוצע $6$, סטיית תקן $-3$','ממוצע $6$, סטיית תקן $17$','ממוצע $14$, סטיית תקן $3$'],'סטיית תקן מודדת פיזור. האם היא יכולה להיות שלילית?',R`הממוצע: $20-14=6$. הפיזור לא השתנה, ולכן $S=3$. סטיית תקן לעולם אינה שלילית.`],
+[R`בין $x$ ל־$y$ מקדם המתאם הוא $0.6$. החליפו בין המשתנים: $x$ נהיה $y$ ולהפך. מהו $r$?`,['$0.6$','$-0.6$',R`$\dfrac{1}{0.6}$`,'אי אפשר לדעת'],'האם עוצמת הקשר תלויה בשאלה מי רשום ראשון?',R`מקדם המתאם סימטרי, ולכן נשאר $0.6$. לעומת זאת, ישר הרגרסיה בדרך כלל כן משתנה.`],
+[R`לנתונים שלא כולם על ישר אחד הוסיפו תלמידה שהנתונים שלה הם בדיוק $(\bar{x},\bar{y})$. מה קרה?`,[R`$r$ והממוצעים לא השתנו, $S_x$ ו־$S_y$ קטנו`,'שום דבר לא השתנה',R`$r$ גדל, והממוצעים לא השתנו`,R`$r$ קטן, $S_x$ ו־$S_y$ לא השתנו`],R`המרחק של הנקודה החדשה מהממוצעים הוא $0$. מה זה עושה לסטיות התקן?`,R`הנקודה לא מוסיפה סטיות, ולכן $r$ והממוצעים נשארים. מספר הנתונים גדל, ולכן סטיות התקן קטנות.`],
+[R`בתרשים מסומנת בכתום נקודה חריגה. מה יקרה ל־$r$ אם נמחק אותה?`,[R`$r$ יגדל ויתקרב ל־$1$`,R`$r$ יקטן ויתקרב ל־$0$`,R`$r$ לא ישתנה`,R`$r$ יהיה שלילי`],'איך נראות הנקודות שנשארו?',R`בלי הנקודה החריגה, הנקודות קרובות מאוד לישר עולה, ולכן $r$ מתקרב ל־$1$.`,{r:[-.7,9,-.7,9],pt:[[1,1.5],[2,2.2],[3,3.4],[4,4],[5,5.3],[6,5.8],[7,7.2],[8,1,'#D9882F',1]],alt:'תרשים פיזור עולה עם נקודה חריגה למטה'}],
+[R`נתון $\bar{x}=4,\ \bar{y}=15$, ושיפוע ישר הרגרסיה הוא $2$. מהי משוואת הישר?`,['$y=2x+7$','$y=2x+15$','$y=2x-26$','$y=2x+4$'],'דרך איזו נקודה ישר הרגרסיה עובר תמיד?',R`הישר עובר תמיד ב־$(\bar{x},\bar{y})$: $15=2\cdot 4+b$, ולכן $b=7$.`],
+[R`נתון $r=0.6,\ S_x=3,\ S_y=10$. מהו שיפוע ישר הרגרסיה של $y$ לפי $x$?`,['$2$','$0.18$','$0.6$','$18$'],R`$m=r\cdot\dfrac{S_y}{S_x}$`,R`$m=r\cdot\dfrac{S_y}{S_x}=0.6\cdot\dfrac{10}{3}=2$. לשיפוע ול־$r$ יש תמיד אותו סימן.`],
+[R`ישר הרגרסיה הוא $y=5x+40$, כאשר $x$ שעות לימוד ו־$y$ ציון. מה הציון החזוי למי שלמדה $6$ שעות?`,['$70$','$46$','$51$','$240$'],R`מציבים את שעות הלימוד במקום $x$.`,R`$y=5\cdot 6+40=70$. זה ניבוי בלבד, והציון בפועל יכול להיות אחר.`]]},
+{id:'anal',n:'אנליטית',x:285,y:364,q:[
+[R`מהו שיפוע הישר שעובר דרך $A(1,2)$ ו־$B(4,8)$?`,['$2$',R`$\dfrac{1}{2}$`,'$-2$','$3$'],R`הפרש ערכי $y$ במונה, הפרש ערכי $x$ במכנה.`,R`$m=\dfrac{8-2}{4-1}=\dfrac{6}{3}=2$`],
+[R`מהי נקודת החיתוך של $y=2x-1$ ו־$y=-x+5$?`,['$(2,3)$','$(3,2)$','$(4,7)$','$(2,5)$'],'משווים בין שני הביטויים.',R`$2x-1=-x+5$, ולכן $3x=6$, $x=2$. מציבים: $y=2\cdot 2-1=3$.`],
+[R`מהי משוואת הישר שמאונך ל־$y=2x-3$ ועובר ב־$(4,1)$?`,[R`$y=-\dfrac{1}{2}x+3$`,R`$y=2x-7$`,R`$y=\dfrac{1}{2}x-1$`,R`$y=-2x+9$`],R`מכפלת השיפועים של ישרים מאונכים היא $-1$.`,R`השיפוע המאונך הוא $-\dfrac{1}{2}$. מציבים: $1=-\dfrac{1}{2}\cdot 4+b$, ולכן $b=3$.`],
+[R`מהו אורך הקטע $AB$, כאשר $A(-1,2)$ ו־$B(5,10)$?`,['$10$','$14$',R`$\sqrt{80}$`,'$100$'],R`זהירות עם המינוס: $5-(-1)$.`,R`$AB=\sqrt{(5+1)^2+(10-2)^2}=\sqrt{36+64}=10$`],
+[R`$M(3,1)$ היא אמצע הקטע $AB$, ונתון $A(1,5)$. מהם שיעורי $B$?`,['$(5,-3)$','$(2,3)$','$(4,6)$','$(-1,9)$'],R`כאן האמצע נתון, ומחפשים קצה.`,R`$\dfrac{1+x_B}{2}=3$, ולכן $x_B=5$. $\dfrac{5+y_B}{2}=1$, ולכן $y_B=-3$.`],
+[R`נתון $A(0,4),\ B(2,0),\ C(6,2)$. מהו $S_{{\scriptscriptstyle\triangle} ABC}$?`,['$10$','$20$','$5$',R`$\sqrt{20}$`],R`בדקי את השיפועים של $AB$ ושל $BC$.`,R`$m_{AB}=-2,\ m_{BC}=\dfrac{1}{2}$, ולכן הזווית ב־$B$ ישרה. $AB=BC=\sqrt{20}$, והשטח: $\dfrac{\sqrt{20}\cdot\sqrt{20}}{2}=10$.`,{r:[-1,7.4,-1,5.4],seg:[[0,4,2,0],[2,0,6,2],[6,2,0,4]],pt:[[0,4],[2,0],[6,2]],lab:[[0,4,'A',-9,4],[2,0,'B',0,17],[6,2,'C',13,5]],alt:'משולש ABC במערכת צירים'}]]},
+{id:'circ',n:'מעגל',x:125,y:300,q:[
+[R`מהם המרכז והרדיוס של המעגל $(x-3)^2+(y+2)^2=25$?`,['$(3,-2),\\ R=5$','$(-3,2),\\ R=5$','$(3,-2),\\ R=25$','$(3,2),\\ R=5$'],R`הסימנים בסוגריים הפוכים לשיעורי המרכז.`,R`$(x-a)^2+(y-b)^2=R^2$, ולכן $a=3,\ b=-2$ ו־$R=\sqrt{25}=5$.`],
+[R`מעגל שמרכזו בראשית עובר דרך $(6,8)$. מהי משוואתו?`,['$x^2+y^2=100$','$x^2+y^2=10$','$x^2+y^2=14$','$x^2+y^2=196$'],'מציבים את הנקודה במשוואה.',R`$6^2+8^2=36+64=100$, ולכן $x^2+y^2=100$ והרדיוס הוא $10$.`],
+[R`היכן נמצאת הנקודה $(5,1)$ ביחס למעגל $(x-2)^2+(y-1)^2=16$?`,['בתוך המעגל','על המעגל','מחוץ למעגל','במרכז המעגל'],R`מציבים ומשווים ל־$R^2$.`,R`$(5-2)^2+(1-1)^2=9$, וזה קטן מ־$16$. לכן הנקודה בתוך המעגל.`],
+[R`מעגל שמרכזו $M(4,3)$ משיק לציר $x$. מהי משוואתו?`,['$(x-4)^2+(y-3)^2=9$','$(x-4)^2+(y-3)^2=16$','$(x-4)^2+(y-3)^2=25$','$(x+4)^2+(y+3)^2=9$'],R`מה המרחק של $M$ מציר $x$?`,R`המרחק מציר $x$ הוא שיעור ה־$y$ של המרכז, ולכן $R=3$ ו־$R^2=9$.`,{w:300,h:260,r:[-1,8.6,-1,7.13],circ:[[4,3,3]],pt:[[4,3]],dash:[[4,3,4,0]],lab:[[4,3,'M']],alt:'מעגל שמשיק לציר x'}],
+[R`היכן המעגל $(x-4)^2+(y-3)^2=25$ חותך את ציר $x$?`,['$(0,0),\\ (8,0)$','$(0,0),\\ (0,6)$','$(-1,0),\\ (9,0)$','$(4,0)$ בלבד'],R`על ציר $x$ מתקיים $y=0$.`,R`$(x-4)^2+9=25$, ולכן $(x-4)^2=16$, כלומר $x-4=\pm 4$ ומכאן $x=0$ או $x=8$.`],
+[R`מהי משוואת המשיק למעגל $x^2+y^2=25$ בנקודה $(3,4)$?`,[R`$y=-\dfrac{3}{4}x+\dfrac{25}{4}$`,R`$y=\dfrac{4}{3}x$`,R`$y=\dfrac{3}{4}x+\dfrac{7}{4}$`,R`$y=-\dfrac{4}{3}x+8$`],'המשיק מאונך לרדיוס בנקודת ההשקה.',R`שיפוע הרדיוס $\dfrac{4}{3}$, ולכן שיפוע המשיק $-\dfrac{3}{4}$. מציבים: $4=-\dfrac{3}{4}\cdot 3+b$, ומכאן $b=\dfrac{25}{4}$.`]]},
+{id:'quot',n:'חקירת מנה',x:265,y:235,q:[
+[R`מהו תחום ההגדרה של $f(x)=\dfrac{x}{x^2-9}$?`,[R`$x\ne 3,\ x\ne -3$`,R`$x\ne 3$`,R`$x\ne 0$`,R`$x\ne 9$`],'מתי המכנה מתאפס? כמה פתרונות יש?',R`$x^2-9=0$ כאשר $x=\pm 3$, ולכן מוציאים את שניהם.`],
+[R`מהן האסימפטוטות של $f(x)=\dfrac{4x-1}{2x+6}$?`,['$x=-3,\\ y=2$','$x=3,\\ y=2$','$x=-3,\\ y=4$','$x=2,\\ y=-3$'],R`אנכית: איפוס המכנה. אופקית: יחס המקדמים של $x$.`,R`$2x+6=0$ נותן $x=-3$ (והמונה שם שונה מאפס). אופקית: $y=\dfrac{4}{2}=2$.`],
+[R`מהי הנגזרת של $f(x)=\dfrac{x+1}{x-2}$?`,[R`$\dfrac{-3}{(x-2)^2}$`,R`$\dfrac{3}{(x-2)^2}$`,'$1$',R`$\dfrac{2x-1}{(x-2)^2}$`],'נגזרת המונה כפול המכנה, פחות המונה כפול נגזרת המכנה.',R`$f'(x)=\dfrac{1\cdot(x-2)-(x+1)\cdot 1}{(x-2)^2}=\dfrac{-3}{(x-2)^2}$. הנגזרת תמיד שלילית, ולכן אין נקודות קיצון.`],
+[R`נתון $f(x)=\dfrac{x^2+3}{x-1}$. מהם שיעורי ה־$x$ של נקודות הקיצון?`,[R`$x=3,\ x=-1$`,R`$x=-3,\ x=1$`,R`$x=1$`,R`$x=0$`],R`גוזרים ומשווים את המונה של $f'(x)$ לאפס.`,R`$f'(x)=\dfrac{2x(x-1)-(x^2+3)}{(x-1)^2}=\dfrac{x^2-2x-3}{(x-1)^2}$. $x^2-2x-3=0$ נותן $x=3$ או $x=-1$, והנגזרת מחליפה סימן בשתיהן.`],
+[R`תחום ההגדרה של $f$ הוא $x\ne\pm 2$, ונתון $f'(x)=\dfrac{-8x}{(x^2-4)^2}$. מהם תחומי העלייה?`,[R`$x<-2,\ \ -2<x<0$`,R`$0<x<2,\ \ x>2$`,R`$-2<x<2$`,'אין תחומי עלייה'],'המכנה חיובי תמיד. מתי המונה חיובי?',R`$-8x>0$ כאשר $x<0$. מוציאים את $x=-2$ שאינו בתחום ההגדרה, ולכן יש שני תחומי עלייה.`],
+[R`לאיזו פונקציה מתאים הגרף? האסימפטוטות מסומנות בכתום.`,[R`$f(x)=\dfrac{2x}{x-1}$`,R`$f(x)=\dfrac{2x}{x+1}$`,R`$f(x)=\dfrac{x}{x-1}$`,R`$f(x)=\dfrac{x}{x-2}$`],'מצאי את שתי האסימפטוטות בגרף ובדקי מי מתאימה לשתיהן.',R`בגרף $x=1$ ו־$y=2$. רק $\dfrac{2x}{x-1}$ מתאימה לשתיהן, והיא גם עוברת בראשית.`,{r:[-5,7,-4,8],fn:[[x=>2*x/(x-1),-5,.99],[x=>2*x/(x-1),1.01,7]],dash:[[1,-4,1,8],[-5,2,7,2]],lab:[[1,0,'1',9,16],[0,2,'2',-9,-5]],alt:'גרף פונקציית מנה עם אסימפטוטות x=1 ו־y=2'}]]},
+{id:'root',n:'חקירת שורש',x:160,y:171,q:[
+[R`מהו תחום ההגדרה של $f(x)=\sqrt{2x-6}$?`,[R`$x\ge 3$`,'$x>3$',R`$x\le 3$`,R`$x\ne 3$`],'הביטוי שבתוך השורש יכול להיות גם אפס.',R`$2x-6\ge 0$, ולכן $x\ge 3$. הנקודה $x=3$ כלולה, כי $\sqrt{0}=0$.`],
+[R`מהי הנגזרת של $f(x)=\sqrt{x^2+9}$?`,[R`$\dfrac{x}{\sqrt{x^2+9}}$`,R`$\dfrac{1}{2\sqrt{x^2+9}}$`,R`$\dfrac{2x}{\sqrt{x^2+9}}$`,R`$\dfrac{x}{2\sqrt{x^2+9}}$`],'אל תשכחי את הנגזרת הפנימית.',R`$f'(x)=\dfrac{2x}{2\sqrt{x^2+9}}=\dfrac{x}{\sqrt{x^2+9}}$`],
+[R`מהי נקודת הקצה של $f(x)=\sqrt{x-2}+1$, ומה סוגה?`,['$(2,1)$, מינימום','$(2,1)$, מקסימום','$(2,0)$, מינימום','$(-2,1)$, מינימום'],'מציבים את קצה תחום ההגדרה בפונקציה, ובודקים אם היא עולה או יורדת.',R`תחום ההגדרה $x\ge 2$ ו־$f(2)=1$. הפונקציה עולה, ולכן $(2,1)$ היא מינימום.`],
+[R`נתון $f(x)=x-4\sqrt{x}$. מהי נקודת המינימום?`,['$(4,-4)$','$(4,4)$','$(2,-2)$','$(16,0)$'],R`$(\sqrt{x})'=\dfrac{1}{2\sqrt{x}}$. לאחר מכן מציבים בפונקציה המקורית.`,R`$f'(x)=1-\dfrac{2}{\sqrt{x}}=0$, ולכן $\sqrt{x}=2$, כלומר $x=4$. $f(4)=4-4\cdot 2=-4$.`],
+[R`נתון $f(x)=x\sqrt{6-x}$. מהו שיעור ה־$x$ של נקודת המקסימום?`,['$4$','$6$','$3$','$2$'],'זו מכפלה, וגם יש נגזרת פנימית שלילית.',R`$f'(x)=\sqrt{6-x}-\dfrac{x}{2\sqrt{6-x}}=\dfrac{12-3x}{2\sqrt{6-x}}$, ולכן $12-3x=0$ ו־$x=4$.`],
+['לאיזו פונקציה מתאים הגרף?',[R`$f(x)=\sqrt{4-x}$`,R`$f(x)=\sqrt{x-4}$`,R`$f(x)=\sqrt{x+4}$`,R`$f(x)=-\sqrt{4-x}$`],'מהו תחום ההגדרה לפי הגרף? האם הפונקציה חיובית או שלילית?',R`הגרף קיים עבור $x\le 4$, נמצא מעל ציר $x$ ועובר ב־$(0,2)$. לכן $f(x)=\sqrt{4-x}$.`,{r:[-6,6,-2,4.5],fn:[[x=>Math.sqrt(4-x),-6,4]],pt:[[4,0],[0,2]],lab:[[4,0,'4',0,18],[0,2,'2',10,-7]],alt:'גרף שורש יורד שמסתיים בנקודה (4,0)'}]]}
+];
+
+/* ---------- תרגול נוסף: כל פונקציה יוצרת שאלה עם מספרים חדשים ---------- */
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),pk=a=>a[ri(0,a.length-1)],sh=a=>{a=[...a];for(let j=a.length-1;j>0;j--){const r=ri(0,j);[a[j],a[r]]=[a[r],a[j]]}return a};
+const pl=n=>n?(n<0?'-'+-n:'+'+n):'',lin=(m,b)=>(m===1?'':m===-1?'-':m)+'x'+pl(b),rd=n=>Math.round(n*1e4)/1e4;
+const fr=(a,b)=>{const g=(p,q)=>q?g(q,p%q):Math.abs(p),d=g(a,b);a/=d;b/=d;if(b<0){a=-a;b=-b}return b===1?''+a:(a<0?'-':'')+R`\dfrac{${Math.abs(a)}}{${b}}`};
+const sq=(v,a)=>a?`(${v}${pl(-a)})^2`:v+'^2',ci=(a,b,c)=>`$${sq('x',a)}+${sq('y',b)}=${c}$`,pt=(a,b)=>`$(${a},${b})$`,nz=(a,b)=>ri(0,1)?ri(a,b):-ri(a,b);
+const X2=(p,q,t)=>R`$\bar{x}=${p},\ S=${q}$`;
+const G={
+stat:[
+()=>{const m=ri(72,86),d=sh(pk([[-10,-4,0,5,9],[-8,-2,2,3,5],[-12,-1,3,4,6]])),v=d.map(e=>m+e);return[R`נתונים חמישה ציונים: $${v.join(R`,\ `)}$. מהו $\bar{x}$?`,[`$${m}$`,`$${m+2}$`,`$${m-3}$`,`$${m+5}$`],'סכום כל הציונים חלקי מספר הציונים.',R`$\bar{x}=\dfrac{${v.reduce((a,b)=>a+b)}}{5}=${m}$`]},
+()=>{const a=ri(3,7),m=ri(20,40);return[R`הנתונים הם $${m-a},\ ${m-a},\ ${m+a},\ ${m+a}$. מהי סטיית התקן $S$?`,[`$${a}$`,`$${a*a}$`,`$${2*a}$`,'$0$'],R`מה הממוצע? ומה המרחק של כל נתון ממנו?`,R`$\bar{x}=${m}$, וכל נתון רחוק מהממוצע ב־$${a}$. לכן $S=\sqrt{\dfrac{4\cdot ${a}^2}{4}}=${a}$.`]},
+()=>{const m=ri(60,75),s=ri(6,12),c=ri(3,5);return[R`בכיתה ${X2(m,s)}. הוסיפו $${c}$ נקודות לכל תלמידה. מה עכשיו?`,[X2(m+c,s),X2(m+c,s+c),X2(m,s+c),X2(m,s)],'הזזה של כל הנתונים יחד: האם הפיזור השתנה?',R`הממוצע גדל ב־$${c}$, והפיזור נשאר, ולכן $S=${s}$.`]},
+()=>{const m=ri(11,20),s=ri(3,6),k=pk([2,3]);return[R`נתון ${X2(m,s)}. הכפילו כל נתון ב־$${k}$. מה עכשיו?`,[X2(k*m,k*s),X2(k*m,s),X2(m,k*s),X2(k*m,k*k*s)],'בכפל, גם המרחקים מהממוצע מוכפלים.',R`שניהם מוכפלים ב־$${k}$: ${X2(k*m,k*s)}.`]},
+()=>{const m=ri(11,20),s=ri(3,6),k=pk([2,3]),c=ri(4,9);return[R`נתון ${X2(m,s)}. כל נתון הוכפל ב־$${k}$, ואז הוסיפו לו $${c}$. מה עכשיו?`,[X2(k*m+c,k*s),X2(k*m+c,k*s+c),X2(k*m,k*s),X2(k*m+c,s)],R`איזו משתי הפעולות משפיעה על $S$?`,R`$\bar{x}=${k}\cdot ${m}+${c}=${k*m+c}$. על $S$ משפיע רק הכפל: $S=${k}\cdot ${s}=${k*s}$.`]},
+()=>{const m=ri(70,85);return[R`הממוצע של ארבעה ציונים הוא $${m}$. שלושה מהם: $${m-3},\ ${m+1},\ ${m+4}$. מהו הציון הרביעי?`,[`$${m-2}$`,`$${m}$`,`$${m+2}$`,`$${m-4}$`],'מה חייב להיות סכום כל ארבעת הציונים?',R`הסכום הוא $4\cdot ${m}=${4*m}$. מחסרים: $${4*m}-${3*m+2}=${m-2}$.`]},
+()=>{const [a,b,c]=pk([[2,5,3],[1,6,3],[4,5,1],[5,3,2],[2,4,4]]),d=c-a;return[R`בכיתה $10$ תלמידות: $${a}$ קיבלו $70$, $${b}$ קיבלו $80$ ו־$${c}$ קיבלו $90$. מהו הממוצע?`,[`$${80+d}$`,'$80$',`$${80-d}$`,`$${80+2*d}$`],'כל ציון נספר כמספר התלמידות שקיבלו אותו.',R`$\bar{x}=\dfrac{${70*a}+${80*b}+${90*c}}{10}=\dfrac{${800+10*d}}{10}=${80+d}$`]},
+()=>{const m=ri(60,80);return[R`מהו החציון של $${m+6},\ ${m-3},\ ${m+9},\ ${m},\ ${m+2}$?`,[`$${m+2}$`,`$${m+9}$`,`$${m}$`,`$${m+6}$`],'קודם מסדרים לפי הגודל.',R`הסדר: $${m-3},\ ${m},\ ${m+2},\ ${m+6},\ ${m+9}$. האמצעי הוא $${m+2}$.`]},
+()=>{const m=pk([60,70,75]),s=pk([4,8,10]),z=pk([1.5,2,-1,-2]);return[R`בהתפלגות נורמלית ${X2(m,s)}. מהו ציון התקן $z$ של הציון $${m+z*s}$?`,[`$${z}$`,`$${-z}$`,`$${z*s}$`,`$${z+1}$`],R`$z=\dfrac{x-\bar{x}}{S}$`,R`$z=\dfrac{${m+z*s}-${m}}{${s}}=${z}$. ${z>0?'הציון מעל הממוצע, ולכן $z$ חיובי.':'הציון מתחת לממוצע, ולכן $z$ שלילי.'}`]},
+()=>{const m=pk([60,70,75]),s=pk([4,8,10]),[z,f]=pk([[1,.8413],[2,.9772],[1.5,.9332]]),P=v=>R`$${rd(v*100)}\%$`;return[R`בהתפלגות נורמלית ${X2(m,s)}, ונתון $f(${z})=${f}$. איזה אחוז נמצא מתחת ל־$${m-z*s}$?`,[P(1-f),P(f),P(f-.5),R`$50\%$`],R`הציון נמצא מתחת לממוצע. השתמשי בסימטריה.`,R`$z=-${z}$. לפי הסימטריה, $f(-${z})=1-${f}=${rd(1-f)}$, כלומר ${P(1-f)}.`]}],
+regr:[
+()=>{const g=ri(0,1),n=[.3,-.4,.3,.1,-.3,.4,-.3,.2],p=n.map((e,i)=>[i+1,(g?i+.6:7.6-i)+e]);return['איזה מקדם מתאם מתאים לתרשים?',g?['$r=0.98$','$r=-0.98$','$r=0.1$','$r=0$']:['$r=-0.98$','$r=0.98$','$r=-0.1$','$r=0$'],'קודם הכיוון (סימן), אחר כך הצפיפות סביב ישר (גודל).',`הנקודות קרובות מאוד לישר ${g?'עולה':'יורד'}, ולכן המתאם ${g?'חיובי':'שלילי'} וחזק.`,{r:[-.7,9,-.7,9],pt:p,alt:'תרשים פיזור'}]},
+()=>{const r=pk([.6,.7,.8,-.6,-.8]),m=ri(10,20),s=ri(2,5),c=ri(3,6),o=(a,b,q)=>R`$\bar{x}=${a},\ S_x=${b},\ r=${q}$`;return[R`נתון ${o(m,s,r)}. הוסיפו $${c}$ לכל ערכי $x$. מה עכשיו?`,[o(m+c,s,r),o(m+c,s+c,r),o(m+c,s,-r),o(m,s,r)],'כל הנקודות זזות ימינה באותה מידה.',R`רק הממוצע זז: ${o(m+c,s,r)}.`]},
+()=>{const r=pk([.3,.4,-.3,-.4]),s=ri(3,7),k=pk([2,3]),o=(q,b)=>R`$r=${rd(q)},\ S_y=${b}$`;return[R`נתון ${o(r,s)}. הכפילו כל $y$ ב־$${k}$. מה עכשיו?`,[o(r,k*s),o(k*r,k*s),o(r,s),o(-r,k*s)],'כפל במספר חיובי: האם הנקודות התקרבו לישר או התרחקו ממנו?',R`$r$ לא משתנה בכפל במספר חיובי. $S_y=${k}\cdot ${s}=${k*s}$.`]},
+()=>{const r=pk([.4,.3,-.4,-.3]),s=ri(3,7),k=pk([2,3]),o=(q,b)=>R`$r=${rd(q)},\ S_y=${b}$`;return[R`נתון ${o(r,s)}. הכפילו כל $y$ ב־$-${k}$. מה עכשיו?`,[o(-r,k*s),o(-r,-k*s),o(r,k*s),o(-k*r,k*s)],'מה קורה לכיוון? והאם סטיית תקן יכולה להיות שלילית?',R`כפל במספר שלילי הופך את סימן $r$ ושומר על גודלו. סטיית התקן מוכפלת בערך המוחלט: $${k}\cdot ${s}=${k*s}$.`]},
+()=>{const m=ri(2,5),x=ri(3,8),b=ri(3,9),y=m*x+b;return[R`ממוצעי הנתונים: $\bar{x}=${x},\ \bar{y}=${y}$. שיפוע ישר הרגרסיה הוא $${m}$. מהי משוואת הישר?`,[`$y=${lin(m,b)}$`,`$y=${lin(m,y)}$`,`$y=${lin(m,b+m)}$`,`$y=${lin(m,-b)}$`],R`הישר עובר ב־$(\bar{x},\bar{y})$.`,R`$${y}=${m}\cdot ${x}+b$, ולכן $b=${b}$.`]},
+()=>{const [r,a,b,m]=pk([[.5,2,8,2],[.8,4,10,2],[.6,2,10,3],[-.5,3,12,-2],[-.8,2,5,-2],[.9,3,10,3]]);return[R`נתון $r=${r},\ S_x=${a},\ S_y=${b}$. מהו שיפוע ישר הרגרסיה?`,[`$${m}$`,`$${-m}$`,`$${r}$`,`$${m+2}$`],R`$m=r\cdot\dfrac{S_y}{S_x}$`,R`$m=${r}\cdot\dfrac{${b}}{${a}}=${m}$`]},
+()=>{const m=ri(3,6),b=ri(30,45),x=ri(4,8);return[R`ישר הרגרסיה: $y=${lin(m,b)}$, $x$ שעות לימוד ו־$y$ ציון. מה הציון החזוי למי שלמדה $${x}$ שעות?`,[`$${m*x+b}$`,`$${m+x+b}$`,`$${m*(x+b)}$`,`$${m*x}$`],R`מציבים במקום $x$.`,R`$y=${m}\cdot ${x}+${b}=${m*x+b}$`]},
+()=>{const m=ri(3,6),b=ri(30,45),x=ri(4,9),y=m*x+b;return[R`ישר הרגרסיה: $y=${lin(m,b)}$, $x$ שעות לימוד ו־$y$ ציון. עבור כמה שעות לימוד הציון החזוי הוא $${y}$?`,[`$${x}$`,`$${x+2}$`,`$${m*x}$`,`$${x-1}$`],R`הפעם $y$ נתון.`,R`$${y}=${lin(m,b)}$, ולכן $${m}x=${m*x}$ ו־$x=${x}$.`]},
+()=>{const m=ri(2,5),b=ri(4,20),x=ri(3,9);return[R`ישר הרגרסיה הוא $y=${lin(m,b)}$, ונתון $\bar{x}=${x}$. מהו $\bar{y}$?`,[`$${m*x+b}$`,`$${m*x}$`,`$${b}$`,'אי אפשר לדעת'],R`איזו נקודה מיוחדת נמצאת תמיד על ישר הרגרסיה?`,R`$(\bar{x},\bar{y})$ על הישר, ולכן $\bar{y}=${m}\cdot ${x}+${b}=${m*x+b}$.`]},
+()=>{const [a,k]=pk([['שעות עברו לדקות',60],['קילוגרמים עברו לגרמים',1000],['מטרים עברו לסנטימטרים',100]]);return[R`בנתוני $x$ שינו יחידות: ${a}, כלומר כפלו ב־$${k}$. מה קרה?`,[R`$\bar{x}$ ו־$S_x$ הוכפלו ב־$${k}$, ו־$r$ לא השתנה`,R`$\bar{x}$, $S_x$ ו־$r$ הוכפלו ב־$${k}$`,R`$\bar{x}$ הוכפל ב־$${k}$, ו־$S_x$ ו־$r$ לא השתנו`,'שום דבר לא השתנה'],'האם עוצמת הקשר תלויה ביחידות המידה?',R`כפל במספר חיובי: הממוצע וסטיית התקן מוכפלים, ו־$r$ נשאר.`]},
+()=>['המורה הוסיפה נקודות בונוס רק לתלמידה אחת, ולא לכל הכיתה. מה נכון לגבי $r$ של שעות הלימוד והציון?',['$r$ עשוי להשתנות, כי השינוי לא נעשה לכולן','$r$ לא ישתנה, כי הוספת נקודות לא משנה אותו','$r$ בהכרח יגדל, כי הציון עלה','$r$ בהכרח יחליף סימן'],'האם כל ענן הנקודות זז יחד?','הכלל "הוספה לא משנה את $r$" נכון רק כשמוסיפים את אותו מספר לכל הערכים. כאן זזה נקודה אחת בלבד.']],
+anal:[
+()=>{const m=pk([2,3,-2,-3]),d=ri(2,4),a=ri(-2,3),b=ri(-3,5);return[R`מהו שיפוע הישר דרך $A(${a},${b})$ ו־$B(${a+d},${b+m*d})$?`,[`$${m}$`,`$${-m}$`,`$${fr(1,m)}$`,`$${m+1}$`],R`הפרש ערכי $y$ חלקי הפרש ערכי $x$, באותו סדר.`,R`הפרש ערכי $y$ הוא $${m*d}$ והפרש ערכי $x$ הוא $${d}$: $m=\dfrac{${m*d}}{${d}}=${m}$.`]},
+()=>{const m=pk([2,3,4,-2,-3]),b=nz(1,7),x=ri(1,4),y=m*x+b;return[R`מהי משוואת הישר ששיפועו $${m}$ ועובר ב־$(${x},${y})$?`,[b,-b,y,b+2].map(t=>`$y=${lin(m,t)}$`),R`מציבים את הנקודה ב־$y=mx+b$.`,R`$${y}=${m}\cdot ${x}+b$, ולכן $b=${b}$.`]},
+()=>{const m=pk([2,3,4,5,-2,-3,-4]),b=nz(1,6);return[R`מהו השיפוע של ישר שמאונך ל־$y=${lin(m,b)}$?`,[fr(-1,m),fr(1,m),-m,m].map(t=>`$${t}$`),R`מכפלת השיפועים היא $-1$.`,R`הופכים את השבר ומחליפים סימן: $${fr(-1,m)}$.`]},
+()=>{const m=pk([2,3,-2,-3]),n=nz(1,6),b=nz(1,8),x=ri(1,3),y=m*x+b;return[R`מהי משוואת הישר שמקביל ל־$y=${lin(m,n)}$ ועובר ב־$(${x},${y})$?`,[`$y=${lin(m,b)}$`,`$y=${lin(-m,y+m*x)}$`,`$y=${lin(m,y)}$`,`$y=${lin(m,n)}$`],'לישרים מקבילים אותו שיפוע.',R`השיפוע $${m}$. מציבים: $${y}=${m}\cdot ${x}+b$, ולכן $b=${b}$.`]},
+()=>{const [p,q,d]=pk([[3,4,5],[6,8,10],[5,12,13],[8,6,10],[4,3,5]]),a=ri(-4,2),b=ri(-5,1);return[R`מהו אורך הקטע $AB$, כאשר $A(${a},${b})$ ו־$B(${a+p},${b+q})$?`,[d,p+q,Math.abs(p-q),d*d].map(t=>`$${t}$`),R`זהירות עם המינוסים, ואל תשכחי את השורש.`,R`הפרשי השיעורים הם $${p}$ ו־$${q}$: $AB=\sqrt{${p}^2+${q}^2}=\sqrt{${d*d}}=${d}$.`]},
+()=>{const x=nz(1,5),y=nz(1,5),p=ri(2,4),q=ri(1,4);return[R`מהי נקודת האמצע של $AB$, כאשר $A(${x-p},${y+q})$ ו־$B(${x+p},${y-q})$?`,[pt(x,y),pt(p,-q),pt(2*x,2*y),pt(y,x)],'ממוצע של שיעורי ה־$x$ וממוצע של שיעורי ה־$y$.',R`$x_M=\dfrac{${2*x}}{2}=${x}$, $y_M=\dfrac{${2*y}}{2}=${y}$. במונה: סכום השיעורים.`]},
+()=>{const a=ri(-2,3),b=ri(-2,4),p=ri(1,4),q=nz(1,4);return[R`$M(${a+p},${b+q})$ היא אמצע $AB$, ונתון $A(${a},${b})$. מהי $B$?`,[pt(a+2*p,b+2*q),pt(a-p,b-q),pt(2*a+p,2*b+q),pt(p,q)],R`מ־$A$ ל־$M$ זזים בדיוק כמו מ־$M$ ל־$B$.`,R`$x_B=2\cdot x_M-x_A=${a+2*p}$, $y_B=2\cdot y_M-y_A=${b+2*q}$.`]},
+()=>{const m=pk([2,3,4,-2,-3]),k=nz(1,5);return[R`היכן הישר $y=${lin(m,-m*k)}$ חותך את ציר $x$?`,[pt(k,0),pt(0,-m*k),pt(-k,0),pt(0,k)],R`על ציר $x$ מציבים $y=0$.`,R`$${lin(m,-m*k)}=0$, ולכן $x=${k}$.`]},
+()=>{const p=nz(1,5),q=nz(1,6),m=pk([2,3]),n=pk([-1,-2,1]);return[R`מהי נקודת החיתוך של $y=${lin(m,q-m*p)}$ ו־$y=${lin(n,q-n*p)}$?`,[pt(p,q),pt(q,p),pt(p,-q),pt(-p,q)],'משווים את שני הביטויים ופותרים.',R`$${lin(m,q-m*p)}=${lin(n,q-n*p)}$ נותן $x=${p}$, והצבה נותנת $y=${q}$.`]},
+()=>{const a=ri(1,2),w=pk([4,6]),h=ri(3,5),c=a+ri(1,w-1),b=a+w;return[R`נתון $A(${a},0),\ B(${b},0),\ C(${c},${h})$. מהו $S_{{\scriptscriptstyle\triangle} ABC}$?`,[w*h/2,w*h,b*h/2,w+h].map(t=>`$${t}$`),R`הבסיס $AB$ נמצא על ציר $x$. מהו הגובה?`,R`$AB=${b}-${a}=${w}$, והגובה הוא $${h}$: $\dfrac{${w}\cdot ${h}}{2}=${w*h/2}$.`,{r:[-1,9.4,-1.2,6],seg:[[a,0,b,0],[b,0,c,h],[c,h,a,0]],dash:[[c,h,c,0]],pt:[[a,0],[b,0],[c,h]],lab:[[a,0,'A',0,18],[b,0,'B',0,18],[c,h,'C']],alt:'משולש שבסיסו על ציר x'}]}],
+circ:[
+()=>{const a=nz(1,6),b=nz(1,6),r=ri(3,9),o=(p,q,t)=>R`$(${p},${q}),\ R=${t}$`;return[R`מהם המרכז והרדיוס של $${ci(a,b,r*r).slice(1,-1)}$?`,[o(a,b,r),o(-a,-b,r),o(a,b,r*r),o(a,-b,r)],'הסימנים מתהפכים, והרדיוס הוא השורש.',R`המרכז $(${a},${b})$, והרדיוס $R=\sqrt{${r*r}}=${r}$.`]},
+()=>{const a=nz(1,6),b=nz(1,6),r=ri(3,8);return[R`מהי משוואת המעגל שמרכזו $(${a},${b})$ ורדיוסו $${r}$?`,[ci(a,b,r*r),ci(-a,-b,r*r),ci(a,b,r),ci(a,b,2*r)],R`$(x-a)^2+(y-b)^2=R^2$`,R`מציבים, ו־$R^2=${r}^2=${r*r}$.`]},
+()=>{const [p,q,d]=pk([[3,4,5],[4,3,5],[5,12,13],[-3,4,5],[8,6,10],[-6,8,10]]);return[R`מעגל שמרכזו בראשית עובר ב־$(${p},${q})$. מהי משוואתו?`,[d*d,d,Math.abs(p)+q,(Math.abs(p)+q)**2].map(t=>`$x^2+y^2=${t}$`),'מציבים את הנקודה.',R`$${p*p}+${q*q}=${d*d}$`]},
+()=>{const a=ri(1,4),b=ri(1,4),[p,q,k]=pk([[3,4,1],[2,3,0],[4,4,2],[1,4,0],[3,5,2],[4,3,1]]),n=['בתוך המעגל','על המעגל','מחוץ למעגל'],v=p*p+q*q;return[R`היכן נמצאת $(${a+p},${b+q})$ ביחס למעגל $${ci(a,b,25).slice(1,-1)}$?`,[n[k],...n.filter(t=>t!==n[k]),'במרכז המעגל'],R`מציבים ומשווים ל־$25$.`,R`$${p}^2+${q}^2=${v}$, וזה ${k===1?'שווה ל־$25$':k?'גדול מ־$25$':'קטן מ־$25$'}. לכן הנקודה ${n[k]}.`]},
+()=>{const a=ri(2,5),b=ri(2,6);return[R`מעגל שמרכזו $(${a},${b})$ משיק לציר $y$. מהי משוואתו?`,[a*a,b*b,a,a*a+b*b].map(t=>ci(a,b,t)),R`מה המרחק של המרכז מציר $y$?`,R`המרחק מציר $y$ הוא שיעור ה־$x$: $R=${a}$, ולכן $R^2=${a*a}$.`]},
+()=>{const [h,p]=pk([[3,4],[4,3]]),a=ri(1,7),o=(u,v)=>R`$(${u},0),\ (${v},0)$`;return[R`היכן המעגל $${ci(a,h,25).slice(1,-1)}$ חותך את ציר $x$?`,[o(a-p,a+p),o(a-5,a+5),o(-a-p,-a+p),R`$(0,${a-p}),\ (0,${a+p})$`],R`מציבים $y=0$.`,R`$${sq('x',a)}+${h*h}=25$, ולכן $${sq('x',a)}=${p*p}$. מכאן $x=${a}\pm ${p}$.`]},
+()=>{const [p,q]=pk([[3,4],[4,3],[-3,4],[-4,3],[3,-4]]);return[R`מהו שיפוע המשיק למעגל $x^2+y^2=25$ בנקודה $(${p},${q})$?`,[fr(-p,q),fr(q,p),fr(p,q),fr(-q,p)].map(t=>`$${t}$`),'קודם שיפוע הרדיוס, ואז שיפוע מאונך.',R`שיפוע הרדיוס $${fr(q,p)}$, ולכן שיפוע המשיק $${fr(-p,q)}$.`]},
+()=>{const a=ri(1,5),b=nz(1,3),[p,q]=pk([[3,4],[4,3]]);return[R`$AB$ הוא קוטר במעגל: $A(${a-p},${b-q}),\ B(${a+p},${b+q})$. מהי משוואת המעגל?`,[ci(a,b,25),ci(a,b,100),ci(-a,-b,25),ci(a,b,10)],'המרכז הוא אמצע הקוטר.',R`המרכז $(${a},${b})$. אורך הקוטר $\sqrt{${4*p*p}+${4*q*q}}=10$, ולכן $R=5$ ו־$R^2=25$.`]},
+()=>{const r=ri(3,9),u=ri(0,1);return[R`מהי משוואת המשיק למעגל $x^2+y^2=${r*r}$ בנקודה $${u?`(${r},0)`:`(0,${r})`}$?`,(u?[`x=${r}`,`y=${r}`,`x=-${r}`,'y=0']:[`y=${r}`,`x=${r}`,`y=-${r}`,'x=0']).map(t=>`$${t}$`),'ציירי: לאיזה ציר המשיק מקביל?',u?R`הרדיוס מונח על ציר $x$, ולכן המשיק מקביל לציר $y$: $x=${r}$.`:R`הרדיוס מונח על ציר $y$, ולכן המשיק מקביל לציר $x$: $y=${r}$.`]},
+()=>{const a=nz(1,5),b=nz(1,5),[p,q,d]=pk([[3,4,5],[4,3,5],[6,8,10]]);return[R`מעגל שמרכזו $M(${a},${b})$ עובר ב־$(${a+p},${b+q})$. מהי משוואתו?`,[d*d,(p+q)**2,d,p+q].map(t=>ci(a,b,t)),'הרדיוס הוא המרחק מהמרכז לנקודה.',R`$R^2=${p}^2+${q}^2=${d*d}$`]}],
+quot:[
+()=>{const p=ri(1,4),q=p+ri(1,3);return[R`מהו תחום ההגדרה של $f(x)=\dfrac{1}{x^2-${p+q}x+${p*q}}$?`,[R`$x\ne ${p},\ x\ne ${q}$`,R`$x\ne -${p},\ x\ne -${q}$`,R`$x\ne ${p+q}$`,R`$x\ne 0$`],'פותרים משוואה ריבועית: המכנה שווה אפס.',R`$x^2-${p+q}x+${p*q}=(x-${p})(x-${q})$, ולכן מוציאים את $${p}$ ואת $${q}$.`]},
+()=>{const a=nz(1,5),m=ri(2,6),n=pk([1,3,5,7].filter(t=>m*a+t)),o=(u,v)=>R`$x=${u},\ y=${v}$`;return[R`מהן האסימפטוטות של $f(x)=\dfrac{${lin(m,n)}}{${lin(1,-a)}}$?`,[o(a,m),o(-a,m),o(m,a),o(a,0)],'מתי המכנה מתאפס? ומה יחס המקדמים?',R`המכנה מתאפס ב־$x=${a}$, והמונה שם שונה מאפס. יחס המקדמים של $x$ הוא $\dfrac{${m}}{1}$, ולכן $y=${m}$.`]},
+()=>{const k=ri(2,7),c=ri(1,9);return[R`מהי האסימפטוטה האופקית של $f(x)=\dfrac{${k}x}{x^2+${c}}$?`,['$y=0$',`$y=${k}$`,R`$y=${fr(k,c)==k?k+1:fr(k,c)}$`,'אין אסימפטוטה אופקית'],'איפה החזקה הגבוהה יותר, במונה או במכנה?',R`החזקה במכנה גבוהה יותר, ולכן כש־$x$ גדול מאוד הערך שואף ל־$0$.`]},
+()=>{const b=nz(1,6),a=pk([-5,-3,-1,1,2,4].filter(t=>t!==b)),D=lin(1,b),o=t=>R`$\dfrac{${t}}{(${D})^2}$`;return[R`מהי הנגזרת של $f(x)=\dfrac{${lin(1,a)}}{${D}}$?`,[o(b-a),o(a-b),'$1$',o(lin(2,a+b))],'נגזרת המונה כפול המכנה, פחות המונה כפול נגזרת המכנה.',R`במונה: $(${D})-(${lin(1,a)})=${b-a}$. במכנה: $(${D})^2$.`]},
+()=>{const a=ri(2,6);return[R`מהם שיעורי ה־$x$ של נקודות הקיצון של $f(x)=\dfrac{x^2+${a*a}}{x}$?`,[R`$x=${a},\ x=-${a}$`,R`$x=${a}$ בלבד`,R`$x=${a*a},\ x=-${a*a}$`,'אין נקודות קיצון'],R`גוזרים, ומשווים את המונה לאפס.`,R`$f'(x)=\dfrac{2x\cdot x-(x^2+${a*a})}{x^2}=\dfrac{x^2-${a*a}}{x^2}$, ולכן $x=\pm ${a}$, והנגזרת מחליפה סימן בשתיהן.`]},
+()=>{const a=ri(2,6);return[R`נתון $f(x)=\dfrac{x^2+${a*a}}{x}$ בתחום $x>0$. מהי נקודת המינימום?`,[pt(a,2*a),pt(a,a),pt(a,a*a),pt(-a,-2*a)],R`$f'(x)=\dfrac{x^2-${a*a}}{x^2}$. לאחר מכן מציבים ב־$f(x)$.`,R`בתחום $x>0$: $x=${a}$. $f(${a})=\dfrac{${a*a}+${a*a}}{${a}}=${2*a}$.`]},
+()=>{const c=ri(1,3),p=c-ri(1,3),q=c+ri(1,3),f=t=>t?`(${lin(1,-t)})`:'x';return[R`תחום ההגדרה של $f$ הוא $x\ne ${c}$, ונתון $f'(x)=\dfrac{${f(p)}${f(q)}}{(x-${c})^2}$. מהם תחומי העלייה?`,[R`$x<${p},\ \ x>${q}$`,R`$${p}<x<${c},\ \ ${c}<x<${q}$`,R`$x>${q}$ בלבד`,R`$x<${c}$`],'המכנה חיובי, והמונה הוא פרבולה. מתי היא חיובית?',R`הפרבולה במונה "מחייכת" ומתאפסת ב־$${p}$ וב־$${q}$. היא חיובית מחוץ לשורשים.`]},
+()=>{const k=ri(2,6),c=ri(2,5),a=pk([1,2,3,4,5].filter(t=>t!==k));return[R`היכן $f(x)=\dfrac{${lin(a,k*c)}}{x+${c}}$ חותכת את ציר $y$?`,[pt(0,k),pt(k,0),pt(0,k*c),pt(0,a)],R`על ציר $y$ מציבים $x=0$.`,R`$f(0)=\dfrac{${k*c}}{${c}}=${k}$`]},
+()=>{const k=ri(2,4),p=ri(1,5),c=ri(1,6);return[R`היכן $f(x)=\dfrac{${lin(k,-k*p)}}{x+${c}}$ חותכת את ציר $x$?`,[pt(p,0),pt(-p,0),pt(-c,0),pt(0,p)],'מתי שבר שווה לאפס?',R`המונה מתאפס: $${lin(k,-k*p)}=0$, ולכן $x=${p}$. המכנה שם שונה מאפס.`]},
+()=>{const a=pk([1,2,-1,-2]),k=pk([2,3]),o=(u,v)=>R`$f(x)=\dfrac{${u}x}{${lin(1,-v)}}$`,f=x=>k*x/(x-a);return['לאיזו פונקציה מתאים הגרף? האסימפטוטות בכתום.',[o(k,a),o(k,-a),o(k+2,a),o(k+2,-a)],'קראי מהגרף את שתי האסימפטוטות.',R`בגרף $x=${a}$ ו־$y=${k}$.`,{r:[-7,7,-5,9],fn:[[f,-7,a-.01],[f,a+.01,7]],dash:[[a,-5,a,9],[-7,k,7,k]],lab:[[a,0,a,a>0?10:-11,17],[0,k,k,a>0?-9:10,-5]],alt:'גרף פונקציית מנה'}]}],
+root:[
+()=>{const a=ri(1,6),k=ri(2,5);return[R`מהו תחום ההגדרה של $f(x)=\sqrt{${lin(k,-k*a)}}$?`,[R`$x\ge ${a}$`,`$x>${a}$`,R`$x\le ${a}$`,R`$x\ge -${a}$`],'מה שבתוך השורש גדול או שווה לאפס.',R`$${lin(k,-k*a)}\ge 0$, ולכן $x\ge ${a}$.`]},
+()=>{const a=ri(1,9);return[R`מהו תחום ההגדרה של $f(x)=\sqrt{${a}-x}$?`,[R`$x\le ${a}$`,R`$x\ge ${a}$`,`$x<${a}$`,R`$x\le -${a}$`],R`שימי לב לסימן של $x$ בתוך השורש.`,R`$${a}-x\ge 0$, ולכן $x\le ${a}$.`]},
+()=>{const a=ri(1,9);return[R`מהו תחום ההגדרה של $f(x)=\dfrac{1}{\sqrt{x-${a}}}$?`,[`$x>${a}$`,R`$x\ge ${a}$`,R`$x\ne ${a}$`,`$x<${a}$`],'השורש נמצא במכנה. האם הוא יכול להיות אפס?',R`צריך גם שורש מוגדר וגם מכנה שונה מאפס, ולכן $x-${a}>0$.`]},
+()=>{const k=pk([3,5,7]),c=ri(1,9),r=R`\sqrt{${lin(k,c)}}`,o=(a,b)=>R`$\dfrac{${a}}{${b}${r}}$`;return[R`מהי הנגזרת של $f(x)=${r}$?`,[o(k,2),o(1,2),o(k,''),o(k+'x',2)],'נגזרת השורש כפול הנגזרת הפנימית.',R`הנגזרת הפנימית היא $${k}$, ולכן $f'(x)=\dfrac{${k}}{2${r}}$.`]},
+()=>{const k=pk([3,5,7]),r=R`\sqrt{x^2+${k}x}`,o=(a,b)=>R`$\dfrac{${a}}{${b}${r}}$`;return[R`מהי הנגזרת של $f(x)=${r}$?`,[o('2x+'+k,2),o(1,2),o('2x+'+k,''),o('x+'+k,2)],R`הנגזרת הפנימית היא הנגזרת של $x^2+${k}x$.`,R`הנגזרת הפנימית היא $2x+${k}$, והיא במונה. במכנה $2${r}$.`]},
+()=>{const a=ri(1,6),b=ri(1,6),u=ri(0,1),t=u?['מינימום','מקסימום']:['מקסימום','מינימום'];return[R`מהי נקודת הקצה של $f(x)=${u?R`\sqrt{x-${a}}+${b}`:R`${b}-\sqrt{x-${a}}`}$, ומה סוגה?`,[`${pt(a,b)}, ${t[0]}`,`${pt(a,b)}, ${t[1]}`,`${pt(-a,b)}, ${t[0]}`,`${pt(a,0)}, ${t[0]}`],'הציבי את קצה התחום. האם הפונקציה עולה או יורדת משם?',R`$f(${a})=${b}$, והפונקציה ${u?'עולה':'יורדת'} לכל אורך התחום. לכן זו נקודת ${t[0]}.`]},
+()=>{const k=pk([3,4,5]),s=k*k;return[R`מהי נקודת המינימום של $f(x)=x-${2*k}\sqrt{x}$?`,[pt(s,-s),pt(s,s),pt(k,-k),pt(4*s,0)],R`$(\sqrt{x})'=\dfrac{1}{2\sqrt{x}}$`,R`$f'(x)=1-\dfrac{${k}}{\sqrt{x}}=0$, ולכן $\sqrt{x}=${k}$ ו־$x=${s}$. $f(${s})=${s}-${2*k}\cdot ${k}=-${s}$.`]},
+()=>{const a=pk([3,9,12,15]);return[R`מהו שיעור ה־$x$ של נקודת המקסימום של $f(x)=x\sqrt{${a}-x}$?`,[`$${2*a/3}$`,`$${a}$`,`$${fr(a,2)}$`,`$${a/3}$`],'נגזרת מכפלה, ואז מכנה משותף.',R`$f'(x)=\dfrac{${2*a}-3x}{2\sqrt{${a}-x}}$, ולכן $3x=${2*a}$ ו־$x=${2*a/3}$.`]},
+()=>{const b=ri(2,5),a=pk([1,2,3,5,6,7].filter(t=>t!==b&&t!==b*b));return[R`היכן $f(x)=\sqrt{x+${a}}-${b}$ חותכת את ציר $x$?`,[pt(b*b-a,0),pt(b-a,0),pt(b*b+a,0),pt(-a,0)],'מבודדים את השורש ומעלים בריבוע.',R`$\sqrt{x+${a}}=${b}$, ולכן $x+${a}=${b*b}$ ו־$x=${b*b-a}$.`]},
+()=>{const a=ri(1,3),k=ri(0,2),L=[R`\sqrt{x-${a}}`,R`\sqrt{${a}-x}`,R`-\sqrt{x-${a}}`,R`\sqrt{x+${a}}`],F=[x=>Math.sqrt(x-a),x=>Math.sqrt(a-x),x=>-Math.sqrt(x-a)][k],o=t=>`$f(x)=${t}$`;return['לאיזו פונקציה מתאים הגרף?',[o(L[k]),...L.filter((_,i)=>i!==k).map(o)],'מאיפה הגרף מתחיל, לאיזה צד הוא הולך, והאם הוא מעל הציר?',R`הגרף קיים עבור $x${k===1?R`\le`:R`\ge`} ${a}$ ונמצא ${k===2?'מתחת לציר':'מעל ציר'} $x$. לכן $f(x)=${L[k]}$.`,{r:[-6,7,-3.6,3.6],fn:[k===1?[F,-6,a]:[F,a,7]],pt:[[a,0]],lab:[[a,0,a,0,k===2?-9:18]],alt:'גרף של פונקציית שורש'}]}]
+};
+const more=id=>sh(G[id]).slice(0,10).map(g=>{let q;do q=g();while(new Set(q[1]).size<4);return q});
+
+/* ---------- מצב ---------- */
+const NAMES=[];
+const KEY='masa471b',TK='masa471t';let users={},st={name:'',res:{},first:{},prac:{},last:'stat'},cur=null;
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
+const save=()=>{if(st.name)users[st.name]=st;try{localStorage.setItem(KEY,JSON.stringify({now:st.name,users}))}catch(e){}};
+/* שליחה אוטומטית לגיליון של המורה: אחרי כל תשובה, ושוב בכניסה הבאה אם לא היה אינטרנט */
+const SEND='https://script.google.com/macros/s/AKfycbyi_yVibwo4otCTl1ppQxaKjrJ7KLE22nPpRww91SQasHXtXVw9fYyZQYUfWPHn3m3q2Q/exec';let qT=0;
+const pack=()=>JSON.stringify({name:st.name,t:S.map(s=>s.q.map((_,i)=>fst(s)[i]??'-').join('')+'.'+(st.prac[s.id]??'x'))});
+function send(){clearTimeout(qT);qT=0;if(!SEND||!st.name||!S.some(s=>cnt(s)||st.prac[s.id]!=null))return;fetch(SEND,{method:'POST',mode:'no-cors',keepalive:true,body:pack()}).catch(()=>{})}
+const later=()=>{clearTimeout(qT);qT=setTimeout(send,1200)};
+addEventListener('pagehide',()=>{if(qT)send()});addEventListener('online',send);
+const fst=s=>st.first[s.id]||(st.first[s.id]=[]);
+const missN=f=>[...f].filter(v=>v!=null&&v!=='-'&&+v<2).length;
+/* צריכה תגבור: יותר מטעות אחת בנושא, ועוד לא הצליחה 8 מתוך 10 בתרגול הנוסף */
+const status=(f,pr,n)=>{const d=[...f].filter(v=>v!=null&&v!=='-').length;return missN(f)>1?(pr>=8?'up':'need'):d<n?(d?'mid':'none'):'ok'};
+const sta=s=>status(Array.from(fst(s)),st.prac[s.id],s.q.length);
+const by=id=>S.find(s=>s.id===id),res=s=>st.res[s.id]||(st.res[s.id]=[]);
+const cnt=s=>s.q.filter((_,i)=>res(s)[i]!=null).length,pts=s=>s.q.reduce((a,_,i)=>a+(res(s)[i]||0),0),pct=s=>Math.round(pts(s)/(2*s.q.length)*100);
+function show(v){for(const i of['who','home','play','end','lab','rep','teach'])$(i).hidden=i!==v;$('homeb').hidden=v==='home'||v==='who';$('homeb').textContent=v==='teach'?'חזרה':'חזרה למפה';scrollTo(0,0)}
+function home(){
+  if(!st.name)return who();$('hi').textContent='שלום '+st.name+'!';
+  $('pins').innerHTML=S.map(s=>`<button data-s="${s.id}" class="${cnt(s)===s.q.length?'done':''}" style="left:${s.x/4}%;top:${s.y/5.6}%">${s.n}<small>${cnt(s)===s.q.length?pct(s)+'% <span class="s">'+'★'.repeat(pct(s)>=90?3:pct(s)>=75?2:1)+'</span>':cnt(s)+' מתוך '+s.q.length}</small></button>`).join('');
+  const dn=S.filter(s=>cnt(s)===s.q.length).length,sky=[['#7cc6dc','#fbe3bd','#fff3c9'],['#4fa9d6','#d5eef0','#ffe27a'],['#6a6fb0','#f7a76c','#ffb14d'],['#101c3a','#3c4f86','#f4f1de']][dn>5?3:dn>3?2:dn>1?1:0];
+  $('c1').setAttribute('stop-color',sky[0]);$('c2').setAttribute('stop-color',sky[1]);$('sun').setAttribute('fill',sky[2]);$('cl').setAttribute('opacity',dn>5?.2:.85);
+  $('stars').innerHTML=dn>5?Array.from({length:45},(_,i)=>`<circle cx="${i*97%400}" cy="${i*53%250}" r="${1+i%3*.6}"/>`).join(''):'';
+  const col=st.col||COL[0][0];$('dress').setAttribute('fill',col);$('cols').innerHTML=COL.map(c=>`<button style="background:${c[0]}" data-c="${c[0]}" aria-label="${c[1]}" aria-pressed="${c[0]===col}"></button>`).join('');
+  const all=S.every(s=>cnt(s)===s.q.length),l=by(st.last);
+  $('hiker').setAttribute('transform',all?'translate(180 66)':`translate(${l.x>200?l.x-98:l.x+98} ${l.y-4})`);show('home')}
+function start(s,list){
+  st.last=s.id;save();
+  if(!list){list=s.q.map((_,i)=>i).filter(i=>res(s)[i]==null);if(!list.length)return finish(s)}
+  cur={s,list,k:0,qs:s.q};ask()}
+function practice(s){st.last=s.id;cur={s,qs:more(s.id),k:0,pr:[]};cur.list=cur.qs.map((_,i)=>i);ask()}
+function ask(){
+  const {s,list,k,qs,pr}=cur,i=list[k],q=qs[i],val=j=>pr?pr[j]:res(s)[j];let tries=0;
+  $('st').textContent=pr?'תרגול נוסף: '+s.n:s.n;$('num').textContent=`שאלה ${i+1} מתוך ${qs.length}`;
+  const dots=()=>$('dots').innerHTML=qs.map((_,j)=>`<i class="${j===i&&tries<9?'now':val(j)!=null?'r'+val(j):''}"></i>`).join('');dots();
+  $('qt').innerHTML=tx(q[0]);$('fig').innerHTML=q[4]?plot(q[4]):'';$('fb').innerHTML='';
+  const o=[0,1,2,3];for(let j=3;j>0;j--){const r=Math.floor(Math.random()*(j+1));[o[j],o[r]]=[o[r],o[j]]}
+  $('ops').innerHTML=o.map(j=>`<button data-o="${j}">${tx(q[1][j])}</button>`).join('');
+  const bs=[...$('ops').children];
+  const done=p=>{
+    if(pr)pr[i]=p;else{res(s)[i]=Math.max(p,res(s)[i]||0);if(fst(s)[i]==null)fst(s)[i]=p}save();later();const offer=!pr&&p<2&&sta(s)==='need';tries=9;dots();bs.forEach(b=>{b.disabled=true;if(b.dataset.o==='0')b.classList.add('ok')});
+    $('fb').innerHTML=`<div class="note"><b>${p===2?'נכון, מהניסיון הראשון!':p===1?'נכון!':'התשובה הנכונה מסומנת.'}</b><p>${tx(q[3])}</p></div>${offer?`<div class="note hint"><b>כדאי לתרגל עוד קצת ${s.n}.</b> מחכות לך 10 שאלות חדשות, עם רמזים והסברים.</div>`:''}<div class="row">${offer?'<button class="go" id="mr">10 שאלות תרגול</button>':''}<button class="${offer?'':'go'}" id="next">${k+1<list.length?'לשאלה הבאה':pr?'לסיום התרגול':'לסיום התחנה'}</button></div>`;if(offer)$('mr').onclick=()=>practice(s);
+    $('next').onclick=()=>{if(++cur.k<list.length){ask();scrollTo(0,0)}else pr?endPrac(s,pr):finish(s)};$('next').scrollIntoView({block:'nearest'})};
+  bs.forEach(b=>b.onclick=()=>{
+    if(b.dataset.o==='0')return done(tries?1:2);
+    b.disabled=true;b.classList.add('no');
+    if(++tries>1)return done(0);
+    $('fb').innerHTML=`<div class="note hint"><b>עוד לא. רמז:</b> ${tx(q[2])}</div>`;$('fb').scrollIntoView({block:'nearest'})});
+  show('play')}
+function buttons(B){$('eb').innerHTML=B.map((b,i)=>`<button class="${i?'':'go'}">${b[0]}</button>`).join('');[...$('eb').children].forEach((b,i)=>b.onclick=B[i][1]);show('end')}
+function endPrac(s,pr){const n=pr.filter(v=>v===2).length;st.prac[s.id]=Math.max(n,st.prac[s.id]||0);save();later();
+  $('et').textContent=`תרגול ${s.n}: ${n} מתוך 10`;if(n>=8)party();$('ep').textContent=n>=8?'איזו התקדמות! הנושא הזה כבר הרבה יותר חזק אצלך.':'כל תרגול מקדם. אפשר לעשות סבב נוסף עם מספרים חדשים, או לבקש עזרה מהמורה בנושא הזה.';
+  const left=cnt(s)<s.q.length,A=['עוד 10 שאלות חדשות',()=>practice(s)],C=[left?'להמשיך בתחנה':'חזרה למפה',()=>left?start(s):home()];buttons([...(n>=8?[C,A]:[A,C]),['לדוח שלי',report]])}
+function finish(s){
+  const miss=s.q.map((_,i)=>i).filter(i=>res(s)[i]!==2),nx=S.find(t=>cnt(t)<t.q.length);
+  $('et').textContent=`${s.n}: ${pct(s)}%`;if(pct(s)>=80)party();
+  $('ep').textContent=(miss.length?`ב־${s.q.length-miss.length} מתוך ${s.q.length} שאלות ענית נכון מהניסיון הראשון. כדאי לחזור על השאר.`:'ענית נכון על הכול מהניסיון הראשון. התחנה כבושה!')+' עכשיו הזמן לפתור שאלת בגרות מלאה בנושא הזה, על דף ועם שעון.';
+  const B=[];if(sta(s)==='need')B.push(['10 שאלות תרגול ב'+s.n,()=>practice(s)]);if(miss.length)B.push(['לתרגל שוב את מה שהתפספס',()=>start(s,miss)]);
+  if(nx)B.push(['לתחנה הבאה: '+nx.n,()=>start(nx)]);B.push(['לדוח שלי',report],['התחנה מהתחלה',()=>start(s,s.q.map((_,i)=>i))]);
+  buttons(B)}
+
+/* ---------- דוח ---------- */
+const LB={need:'צריכה תגבור',up:'התחזקה בתרגול',ok:'שולטת',mid:'באמצע',none:'טרם התחילה'};
+const line=s=>(cnt(s)===s.q.length?pct(s)+'%':`${cnt(s)} מתוך ${s.q.length} שאלות`)+(st.prac[s.id]!=null?`, תרגול ${st.prac[s.id]} מתוך 10`:'');
+const names=(l,k)=>l.filter(s=>sta(s)===k).map(s=>s.n).join(', ');
+function advice(){const a=names(S,'need'),b=names(S,'up'),c=names(S,'ok');return[a&&'כדאי לחזק: '+a+'.',b&&'התחזקת בתרגול: '+b+'.',c&&'חזקה ב: '+c+'.'].filter(Boolean).join(' ')||'עוד אין מספיק תשובות. בחרי תחנה במפה והמשיכי.'}
+const code=()=>`[471/${st.name.replace(/[\/\[\]]/g,' ')}/${S.map(s=>s.q.map((_,i)=>fst(s)[i]??'-').join('')+'.'+(st.prac[s.id]??'x')).join('/')}]`;
+const msg=()=>['מסע לבגרות 471',st.name,...S.map(s=>s.n+': '+line(s)),advice(),code()].join('\n');
+function report(){$('rn').textContent='הדוח של '+st.name;$('cs').textContent='';
+  $('bars').innerHTML=S.map(s=>`<div class="bar"><p><b>${s.n}</b><span>${line(s)}</span></p><div><i style="width:${pct(s)}%"></i></div>${sta(s)==='need'?`<button data-p="${s.id}">10 שאלות תרגול</button>`:''}</div>`).join('');
+  $('adv').textContent=advice();$('wa').href='https://wa.me/?text='+encodeURIComponent(msg());show('rep')}
+$('bars').onclick=e=>{const b=e.target.closest('[data-p]');if(b)practice(by(b.dataset.p))};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(msg());$('cs').textContent='הדוח הועתק. אפשר להדביק אותו בהודעה למורה.'}catch(e){$('cs').textContent='ההעתקה לא הצליחה. אפשר לשלוח בוואטסאפ.'}};
+let sure=0;$('reset').onclick=e=>{if(!sure){sure=1;e.target.textContent='למחוק הכול? לחצי שוב';setTimeout(()=>{sure=0;e.target.textContent='איפוס ההתקדמות שלי'},4000);return}sure=0;e.target.textContent='איפוס ההתקדמות שלי';st={name:st.name,res:{},first:{},prac:{},last:'stat'};save();report()};
+
+const COL=[['#1ba39c','טורקיז'],['#c9508a','ורוד'],['#7a5bb8','סגול'],['#d8473f','אדום'],['#e2b02e','צהוב']];
+$('cols').onclick=e=>{const b=e.target.closest('button');if(b){const y=scrollY;st.col=b.dataset.c;save();home();scrollTo(0,y)}};
+function party(){const d=el('div','conf');d.setAttribute('aria-hidden','true');for(let i=0;i<50;i++){const x=el('i');x.style.cssText=`left:${i*37%100}%;background:${COL[i%5][0]};animation-delay:${i%10*.09}s;animation-duration:${2+i%5*.35}s`;d.append(x)}document.body.append(d);setTimeout(()=>d.remove(),4800)}
+
+/* ---------- בחירת שם ---------- */
+function who(){$('names').innerHTML=NAMES.map((n,i)=>`<button data-n="${i}">${n}</button>`).join('');show('who')}
+function enter(n){st=Object.assign({name:n,res:{},first:{},prac:{},last:'stat'},users[n]);save();home();send()}
+$('names').onclick=e=>{const b=e.target.closest('button');if(b)enter(NAMES[b.dataset.n])};
+$('of').onsubmit=e=>{e.preventDefault();const n=$('other').value.trim().replace(/\s+/g,' ');if(n)enter(n)};
+$('sw').onclick=who;
+
+/* ---------- אזור המורה ---------- */
+let T=load(TK,{});
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+function teach(){
+  const N=Object.keys(T),stt=(n,i)=>status(T[n][i][0],T[n][i][1],S[i].q.length),o=$('tr');o.textContent='';
+  $('miss').textContent=N.length?(NAMES.some(n=>!T[n])?'עוד לא התקבל דוח מ: '+NAMES.filter(n=>!T[n]).join(', '):'התקבלו דוחות מכולן.'):'עוד אין דוחות. הדביקי כאן את ההודעות שהבנות שלחו.';
+  if(N.length){o.append(el('h2','','לפי נושא'));
+    S.forEach((s,i)=>{const d=el('div','tp');d.append(el('b','',s.n));const w=el('div','chips');
+      for(const k of['need','up','mid','ok'])N.filter(n=>stt(n,i)===k).forEach(n=>w.append(el('span','c '+k,n)));if(!w.children.length)w.append(el('span','','אף אחת עוד לא התחילה'));d.append(w);o.append(d)});
+    o.append(el('h2','','לפי תלמידה'));
+    N.forEach(n=>{const d=el('details'),need=S.filter((_,i)=>stt(n,i)==='need'),h=el('summary');h.append(el('b','',n),el('span','',need.length?'תגבור ב: '+need.map(s=>s.n).join(', '):'אין כרגע נושא לתגבור'));d.append(h);
+      S.forEach((s,i)=>{const [f,p]=T[n][i],k=stt(n,i),a=[...f].filter(v=>v==='2').length,b=el('div','sb');b.append(el('p','',`${s.n}: ${LB[k]}`+(k==='none'?'':`. ${a} מתוך ${[...f].filter(v=>v!=='-').length} נכון בניסיון הראשון`)+(p!=null?`, בתרגול הנוסף ${p} מתוך 10`:'')));
+        const u=el('ul');[...f].forEach((v,j)=>{if(v==='0'||v==='1'){const l=el('li');l.innerHTML=tx(s.q[j][0]);u.append(l)}});if(u.children.length){b.append(el('small','','שאלות שהתקשתה בהן:'),u)}d.append(b)});
+      o.append(d)})}
+  show('teach')}
+$('tb').onclick=()=>{$('ts').textContent='';teach()};
+$('add').onclick=()=>{let n=0;for(const m of $('paste').value.matchAll(/\[471\/([^\/\]]{1,30})\/([^\]]+)\]/g)){
+    const v=m[2].split('/').map(x=>{const y=x.trim().match(/^([012-]+)\.(x|\d+)$/);return y&&[y[1],y[2]==='x'?null:Math.min(10,+y[2])]});
+    if(v.length===S.length&&v.every((x,i)=>x&&x[0].length===S[i].q.length)){T[m[1].trim()]=v;n++}}
+  if(n){try{localStorage.setItem(TK,JSON.stringify(T))}catch(e){}$('paste').value=''}
+  $('ts').textContent=n?(n===1?'נקלט דוח אחד.':`נקלטו ${n} דוחות.`):'לא נמצא דוח. העתיקי את ההודעה המלאה, כולל השורה האחרונה שבסוגריים המרובעים.';teach()};
+let tsu=0;$('clr').onclick=e=>{if(!tsu){tsu=1;e.target.textContent='למחוק את כל הדוחות? לחצי שוב';setTimeout(()=>{tsu=0;e.target.textContent='מחיקת הדוחות'},4000);return}tsu=0;e.target.textContent='מחיקת הדוחות';T={};try{localStorage.removeItem(TK)}catch(x){}teach()};
+
+/* ---------- מעבדה ---------- */
+const D=[[1,3],[2,5],[3,4],[4,6],[5,5],[6,8],[7,7],[8,10]];
+const A=[
+[R`להוסיף $5$ לכל $y$`,d=>d.map(([x,y])=>[x,y+5]),R`הזזנו את כל הנקודות יחד: רק $\bar{y}$ השתנה. $S_y$ ו־$r$ נשארו.`],
+[R`לכפול כל $y$ ב־$2$`,d=>d.map(([x,y])=>[x,2*y]),R`$\bar{y}$ ו־$S_y$ הוכפלו ב־$2$. $r$ לא השתנה, כי כפלנו במספר חיובי.`],
+[R`לכפול כל $y$ ב־$-1$`,d=>d.map(([x,y])=>[x,-y]),R`$r$ החליף סימן, כי העלייה נהפכה לירידה. $\bar{y}$ החליף סימן, ו־$S_y$ נשארה חיובית ולא השתנתה.`],
+[R`להחליף בין $x$ ל־$y$`,d=>d.map(([x,y])=>[y,x]),R`הממוצעים וסטיות התקן התחלפו בין המשתנים, אבל $r$ נשאר בדיוק אותו דבר.`],
+[R`להוסיף את $(\bar{x},\bar{y})$`,d=>[...d,[4.5,6]],R`הממוצעים ו־$r$ לא השתנו. סטיות התקן קטנו, כי נוסף נתון בלי סטייה.`],
+[R`להוסיף נקודה חריגה $(9,0)$`,d=>[...d,[9,0]],R`נקודה אחת חריגה שינתה את כל המדדים, ו־$r$ נחלש מאוד.`]];
+function sts(d){const n=d.length,m=i=>d.reduce((a,p)=>a+p[i],0)/n,a=m(0),b=m(1),v=(i,j,c,e)=>d.reduce((t,p)=>t+(p[i]-c)*(p[j]-e),0)/n,sx=Math.sqrt(v(0,0,a,a)),sy=Math.sqrt(v(1,1,b,b));return[a,sx,b,sy,v(0,1,a,b)/(sx*sy)]}
+function lab(k=0){
+  $('acts').innerHTML=A.map((a,i)=>`<button aria-pressed="${i===k}">${tx(a[0])}</button>`).join('');[...$('acts').children].forEach((b,i)=>b.onclick=()=>{const y=scrollY;lab(i);scrollTo(0,y)});
+  const e=A[k][1](D),a=sts(D),b=sts(e),m=b[4]*b[3]/b[1],f=x=>b[2]+m*(x-b[0]),f2=v=>(Math.round(v*100)/100).toFixed(2);
+  $('lp').innerHTML=plot({w:400,h:300,r:[-1,11,-11,21],seg:[[0,f(0),10,f(10)]],pt:[...D.map(p=>[...p,'#aab4c0']),...e.map((p,i)=>[...p,i>7?'#D9882F':'#12877f',i>7])],alt:'תרשים הפיזור לפני השינוי ואחריו'});
+  $('lt').innerHTML=[R`$\bar{x}$`,'$S_x$',R`$\bar{y}$`,'$S_y$','$r$'].map((n,i)=>{const c=Math.abs(a[i]-b[i])>1e-9;return`<tr><td>${tx(n)}</td><td><bdi dir="ltr">${f2(a[i])}</bdi></td><td><bdi dir="ltr">${f2(b[i])}</bdi></td><td class="${c?'ch':'sm'}">${c?'השתנה':'לא השתנה'}</td></tr>`}).join('');
+  $('lc').innerHTML=tx(A[k][2]);if($('lab').hidden)show('lab')}
+const N='<span class="sm">לא</span>',C=t=>`<span class="ch">${t}</span>`;
+$('rules').innerHTML=[['הוסיפו מספר קבוע',C('גדל באותו מספר'),N,N],['כפלו במספר חיובי',C('מוכפל בו'),C('מוכפלת בו'),N],['כפלו במספר שלילי',C('מוכפל בו'),C('מוכפלת בערך המוחלט שלו'),C('מחליף סימן')],[R`הוסיפו את $(\bar{x},\bar{y})$`,N,C('קטנה'),N],['החליפו בין המשתנים',C('מתחלפים'),C('מתחלפות'),N],['הוסיפו או מחקו נקודה חריגה',C('משתנה'),C('משתנה'),C('משתנה בדרך כלל')]].map(r=>'<tr>'+r.map(c=>`<td>${tx(c)}</td>`).join('')+'</tr>').join('');
+document.querySelectorAll('.m').forEach(e=>e.innerHTML=tx(e.textContent));
+
+$('pins').onclick=e=>{const b=e.target.closest('button');if(b)start(by(b.dataset.s))};
+$('homeb').onclick=home;$('labb').onclick=()=>lab();$('repb').onclick=report;$('torg').onclick=()=>start(by('regr'));
+const h=window.claude&&window.claude.hot;
+function boot(d){const a=load(KEY,{});users=a.users||{};const n=(d&&d.name)||a.now;
+  if(n&&users[n])st=Object.assign({name:n,res:{},first:{},prac:{},last:'stat'},users[n]);
+  if(d&&d.paste)$('paste').value=d.paste;
+  if(d&&d.teach)teach();else if(d&&d.cur&&st.name)start(by(d.cur));else home();send()}
+if(h&&h.snapshot)h.snapshot(()=>({name:st.name,teach:!$('teach').hidden,paste:$('paste').value,cur:$('play').hidden||cur.pr?null:cur.s.id}));
+if(h&&h.ready)h.ready(boot);else boot(h&&h.data);
+}
+</script>
+</body>
+</html>
