@@ -5207,5 +5207,37 @@
     "title": "משחק – מסע לבגרות 471: סטטיסטיקה, רגרסיה, אנליטית, מעגל, חקירת מנה וחקירת שורש",
     "type": "game",
     "file": "materials/11/11-471-journey-game.html"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "מבחן – משוואות וחקירת פולינום עם פרמטר, גאומטרייה (דצמבר 2026)",
+    "type": "exam",
+    "file": "materials/10/10-test-polynomials-geometry-dec.pdf"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "פתרון מלא ומחוון – מבחן פולינום עם פרמטר וגאומטרייה",
+    "type": "solution",
+    "file": "materials/10/10-test-polynomials-geometry-dec-solution.pdf"
+  },
+  {
+    "grade": "11",
+    "level": "4",
+    "topic": "הכנה לבגרות",
+    "title": "מתכונת 2 – שאלון 471",
+    "type": "exam",
+    "file": "materials/11/11-471-mock-2.pdf"
+  },
+  {
+    "grade": "11",
+    "level": "4",
+    "topic": "הכנה לבגרות",
+    "title": "פתרון מלא ומחוון – מתכונת 2, שאלון 471",
+    "type": "solution",
+    "file": "materials/11/11-471-mock-2-solution.pdf"
   }
 ]
