@@ -5124,6 +5124,22 @@
     "grade": "10",
     "level": "5",
     "topic": "חזרות ומבחנים",
+    "title": "חוברת פתרונות מורחבת לחוברת החזרה – גיאומטריה בטבלאות טענה ונימוק",
+    "type": "solution",
+    "file": "materials/10/10-review-booklet-dec-solutions-full.pdf"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
+    "title": "פלאייר הכנה למבחן – כל דפי החזרה, החוברות והסימולציה במקום אחד",
+    "type": "summary",
+    "file": "https://claude.ai/artifact/BKmsuqMQnBN8vu1xMKqBgX"
+  },
+  {
+    "grade": "10",
+    "level": "5",
+    "topic": "חזרות ומבחנים",
     "title": "דף חזרה בנושא משוואת משיק – משפטים, שאלות ופתרונות מלאים",
     "type": "worksheet",
     "file": "materials/10/10-practice-01-tangent.pdf"
