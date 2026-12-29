@@ -26,15 +26,19 @@
     .copy:focus-visible { outline: 3px solid #d98a1c; }
     .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
     .chips button { min-height: 44px; padding: 8px 18px; font: inherit; font-weight: 600; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 999px; cursor: pointer; }
-    .chips button[aria-pressed=true] { background: #23727d; border-color: #23727d; color: #fff; }
-    .chips button:focus-visible, .pick summary:focus-visible { outline: 3px solid #d98a1c; }
+    .chips button:focus-visible { outline: 3px solid #d98a1c; }
     .find { display: block; font-weight: 500; }
     .find input { display: block; width: 100%; margin-top: 4px; padding: 10px 14px; font: inherit; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--text); }
     #prompts { margin-bottom: 20px; }
-    .pick { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 12px; padding: 0 20px; }
-    .pick summary { cursor: pointer; min-height: 48px; padding: 12px 0; font-weight: 700; }
-    .pick summary .tag { margin-inline-start: 8px; font-weight: 500; }
-    .pick .copy { margin-bottom: 16px; }
+    .pick { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 20px; }
+    .pick .copy { margin-bottom: 12px; }
+    .names { display: grid; gap: 10px; margin-bottom: 20px; }
+    .names:empty { display: none; }
+    .names button { min-height: 52px; padding: 12px 20px; font: inherit; font-weight: 700; text-align: start; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-inline-start: 4px solid var(--primary); border-radius: var(--radius); cursor: pointer; }
+    .names .tag { margin-inline-start: 8px; font-weight: 500; }
+    .back { min-height: 44px; margin-bottom: 12px; padding: 8px 20px; font: inherit; font-weight: 600; color: #23727d; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; cursor: pointer; }
+    .names button:focus-visible, .back:focus-visible { outline: 3px solid #d98a1c; }
+    #results-title:focus { outline: none; }
     .tools a { margin-inline-end: 14px; }
   </style>
 </head>
@@ -50,14 +54,18 @@
       <p>בוחרים מה להכין ולאיזו רמה, ומעתיקים בקשה מוכנה לבינה מלאכותית.</p>
     </section>
 
-    <section class="topic">
-      <h2>1. מה תרצו להכין?</h2>
+    <section class="topic" id="step-type">
+      <h2>מה תרצו להכין?</h2>
       <div class="chips" id="types" role="group" aria-label="סוג החומר"></div>
       <label class="find">או חיפוש חופשי<input type="search" id="find" placeholder="למשל: גרסאות, הורים, אתגר"></label>
     </section>
 
-    <section class="topic">
-      <h2>2. לאיזו כיתה ורמה?</h2>
+    <button type="button" class="back" id="back" hidden>→ חזרה</button>
+    <h2 class="domain-title" id="results-title" aria-live="polite" tabindex="-1" hidden></h2>
+    <div class="names" id="names"></div>
+
+    <section class="topic" id="step-details" hidden>
+      <h2>לאיזו כיתה ורמה?</h2>
       <div class="fields">
         <label>מקצוע<input data-field="מקצוע" placeholder="מתמטיקה"></label>
         <label>כיתה<input data-field="כיתה" placeholder="ח׳"></label>
@@ -85,7 +93,6 @@
       <p class="muted small">חטיבת ביניים או תיכון? כדאי להוריד את הפריסה או את המיקוד מ<a href="https://pop.education.gov.il" target="_blank" rel="noopener noreferrer">המרחב הפדגוגי של משרד החינוך</a> ולצרף את הקובץ לשיחה. כך התוצאה מדויקת הרבה יותר.</p>
     </section>
 
-    <h2 class="domain-title" id="results-title" aria-live="polite"></h2>
     <div id="prompts"></div>
 
     <div class="warn">
@@ -96,8 +103,8 @@
     <details class="curriculum">
       <summary>פעם ראשונה עם בינה מלאכותית? כך עושים</summary>
       <ol class="steps">
-        <li>בוחרים למעלה מה להכין, וממלאים כיתה, נושא ורמה.</li>
-        <li>פותחים את הפרומפט שמתאים ולוחצים "העתקה".</li>
+        <li>בוחרים מה להכין, ואז את הפרומפט שמתאים.</li>
+        <li>ממלאים כיתה, נושא ורמה, ולוחצים "העתקה".</li>
         <li>נכנסים לכלי בינה מלאכותית, מדביקים, משלימים את מה שנשאר בסוגריים ושולחים.</li>
         <li>לא יצא טוב? כותבים מה לשנות: "קל יותר", "קצר יותר", "עוד שתי שאלות".</li>
       </ol>
@@ -170,7 +177,6 @@
     const stage = document.getElementById("stage");
     const values = {};
     const items = [];
-    let chosen = null;
 
     // מרכיב את הפרומפט: הטקסט, הרמה, תוכנית הלימודים, העיצוב, והניקוד במבחנים.
     function compose(category, name, base) {
@@ -205,39 +211,56 @@
       }
     }
 
-    // מציג רק את הפרומפטים של הסוג שנבחר או של החיפוש, ולא את כולם יחד.
-    function show() {
-      const words = find.value.trim().split(/\s+/).filter(Boolean);
-      const visible = items.filter(i => words.length ? words.every(w => i.search.includes(w)) : i.category === chosen);
-      for (const i of items) {
-        i.node.hidden = !visible.includes(i);
-        i.node.open = visible.length === 1 && visible[0] === i;
-        i.tag.hidden = !words.length;
-      }
-      for (const b of types.children) b.setAttribute("aria-pressed", String(!words.length && b.textContent === chosen));
-      title.textContent = words.length ? (visible.length ? `נמצאו: ${visible.length}` : "לא נמצא פרומפט. נסו מילה אחרת, או בחרו סוג למעלה.")
-        : chosen ? `3. ${chosen}: בחרו פרומפט` : "3. בחרו למעלה מה להכין, והפרומפטים יופיעו כאן";
+    // שלושה מסכים: סוג, שמות הפרומפטים מהסוג, ופרומפט אחד. הכתובת קובעת מה מוצג, וכפתור "חזרה" בדפדפן עובד.
+    const go = (...parts) => { location.hash = parts.map(encodeURIComponent).join("/"); };
+
+    function list(found, withTag) {
+      document.getElementById("names").replaceChildren(...found.map(i => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.append(i.name);
+        if (withTag) {
+          const tag = document.createElement("span");
+          tag.className = "tag";
+          tag.textContent = i.category;
+          b.append(tag);
+        }
+        b.addEventListener("click", () => go(i.category, i.name));
+        return b;
+      }));
     }
 
-    for (const [category, list] of Object.entries(PROMPTS)) {
+    function show(moved) {
+      const [category, name] = location.hash.slice(1).split("/").map(decodeURIComponent);
+      const type = PROMPTS[category] ? category : "";
+      const one = type && items.find(i => i.category === type && i.name === name);
+      const words = type ? [] : find.value.trim().split(/\s+/).filter(Boolean);
+      const found = words.length ? items.filter(i => words.every(w => i.search.includes(w))) : [];
+      document.getElementById("step-type").hidden = !!type;
+      document.getElementById("step-details").hidden = !one || type === NO_RTL && !/\[(מקצוע|כיתה|נושא)\]/.test(one.text());
+      document.getElementById("back").hidden = !type;
+      items.forEach(i => { i.node.hidden = i !== one; });
+      list(one ? [] : type ? items.filter(i => i.category === type) : found, !type);
+      title.hidden = !type && !words.length;
+      title.textContent = one ? one.name : type || (found.length ? `נמצאו: ${found.length}` : "לא נמצא פרומפט. נסו מילה אחרת, או בחרו סוג למעלה.");
+      if (moved) { window.scrollTo(0, 0); if (type) title.focus({ preventScroll: true }); }
+    }
+
+    document.getElementById("back").addEventListener("click", () => {
+      const [category, name] = location.hash.slice(1).split("/").map(decodeURIComponent);
+      name ? go(category) : go();
+    });
+
+    for (const [category, prompts] of Object.entries(PROMPTS)) {
       const chip = document.createElement("button");
       chip.type = "button";
       chip.textContent = category;
-      chip.addEventListener("click", () => {
-        find.value = "";
-        chosen = category;
-        history.replaceState(null, "", "#" + encodeURIComponent(category));
-        show();
-      });
+      chip.addEventListener("click", () => { find.value = ""; go(category); });
       types.append(chip);
-      for (const [name, base] of list) {
-        const node = document.createElement("details");
+      for (const [name, base] of prompts) {
+        const node = document.createElement("article");
         node.className = "pick";
-        const summary = document.createElement("summary");
-        const tag = document.createElement("span");
-        tag.className = "tag";
-        tag.textContent = category;
-        summary.append(name, tag);
+        node.hidden = true;
         const box = document.createElement("p");
         box.className = "prompt-text";
         const button = document.createElement("button");
@@ -252,9 +275,9 @@
           button.classList.toggle("ok", ok);
           setTimeout(() => { button.textContent = "העתקה"; button.classList.remove("ok"); }, 2200);
         });
-        node.append(summary, button, box);
+        node.append(button, box);
         root.append(node);
-        const item = { category, name, text, box, node, tag, search: `${category} ${name} ${base} ${category === NO_RTL ? "הורים תלמידים" : ""}` };
+        const item = { category, name, text, box, node, search: `${category} ${name} ${base} ${category === NO_RTL ? "הורים תלמידים" : ""}` };
         items.push(item);
         draw(item);
       }
@@ -270,11 +293,10 @@
       items.forEach(draw);
     }));
     stage.addEventListener("change", () => items.forEach(draw));
-    find.addEventListener("input", show);
+    find.addEventListener("input", () => show());
+    window.addEventListener("hashchange", () => show(true));
 
-    // קישור ישיר לסוג, למשל prompts.html#מבחנים
-    const wanted = decodeURIComponent(location.hash.slice(1));
-    if (PROMPTS[wanted]) chosen = wanted;
+    // אפשר לקשר ישירות לסוג או לפרומפט, למשל prompts.html#מבחנים
     show();
   </script>
 </body>
