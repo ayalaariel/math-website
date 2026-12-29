@@ -24,6 +24,17 @@
     .copy { min-height: 44px; padding: 8px 22px; font: inherit; font-weight: 700; color: #fff; background: #23727d; border: 0; border-radius: 999px; cursor: pointer; }
     .copy.ok { background: #1f7a4d; }
     .copy:focus-visible { outline: 3px solid #d98a1c; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .chips button { min-height: 44px; padding: 8px 18px; font: inherit; font-weight: 600; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 999px; cursor: pointer; }
+    .chips button[aria-pressed=true] { background: #23727d; border-color: #23727d; color: #fff; }
+    .chips button:focus-visible, .pick summary:focus-visible { outline: 3px solid #d98a1c; }
+    .find { display: block; font-weight: 500; }
+    .find input { display: block; width: 100%; margin-top: 4px; padding: 10px 14px; font: inherit; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--text); }
+    #prompts { margin-bottom: 20px; }
+    .pick { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 12px; padding: 0 20px; }
+    .pick summary { cursor: pointer; min-height: 48px; padding: 12px 0; font-weight: 700; }
+    .pick summary .tag { margin-inline-start: 8px; font-weight: 500; }
+    .pick .copy { margin-bottom: 16px; }
     .tools a { margin-inline-end: 14px; }
   </style>
 </head>
@@ -36,24 +47,36 @@
   <main class="container">
     <section class="hero">
       <h1>פרומפטים מוכנים למורים</h1>
-      <p>פרומפט הוא הבקשה שכותבים לבינה מלאכותית. כאן מעתיקים בקשה מוכנה, במקום להתחיל מדף ריק.</p>
+      <p>בוחרים מה להכין ולאיזו רמה, ומעתיקים בקשה מוכנה לבינה מלאכותית.</p>
     </section>
 
     <section class="topic">
-      <h2>איך מתחילים</h2>
-      <ol class="steps">
-        <li>ממלאים כאן למטה מקצוע, כיתה ונושא. הם ייכנסו לכל הפרומפטים, וגם הפריסה או המיקוד לפי השכבה.</li>
-        <li>לוחצים "העתקה" ליד הפרומפט שמתאים.</li>
-        <li>פותחים כלי בינה מלאכותית, מדביקים, משלימים את מה שנשאר בסוגריים ושולחים.</li>
-        <li>לא יצא טוב? כותבים מה לשנות: "קל יותר", "קצר יותר", "עוד שתי שאלות".</li>
-      </ol>
-      <p class="tools">לפתיחה: <a href="https://claude.ai" target="_blank" rel="noopener noreferrer">Claude</a><a href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">ChatGPT</a><a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">Gemini</a><a href="https://muse.ai" target="_blank" rel="noopener noreferrer">Muse</a><a href="https://instinct.com" target="_blank" rel="noopener noreferrer">Instinct</a></p>
-      <p class="muted small">Muse ו-Instinct הם עוזרים אישיים שגם מבצעים פעולות בשמכם. הם מיועדים לגיל 18 ומעלה, וייתכן שאינם זמינים בכל מקום.</p>
+      <h2>1. מה תרצו להכין?</h2>
+      <div class="chips" id="types" role="group" aria-label="סוג החומר"></div>
+      <label class="find">או חיפוש חופשי<input type="search" id="find" placeholder="למשל: גרסאות, הורים, אתגר"></label>
+    </section>
+
+    <section class="topic">
+      <h2>2. לאיזו כיתה ורמה?</h2>
       <div class="fields">
         <label>מקצוע<input data-field="מקצוע" placeholder="מתמטיקה"></label>
         <label>כיתה<input data-field="כיתה" placeholder="ח׳"></label>
         <label>נושא<input data-field="נושא" placeholder="פונקציה קווית"></label>
-        <label>שכבה<select id="stage">
+        <label>רמה<select data-field="רמה">
+          <option value="">לבחור רמה</option>
+          <optgroup label="יסודי וחטיבה">
+            <option value="מתקשה, עם הרבה תמיכה ודוגמאות">מתקשה / הקבצה ב׳</option>
+            <option value="רגילה">רגילה</option>
+            <option value="גבוהה, כולל שאלות אתגר">גבוהה / הקבצה א׳</option>
+            <option value="כיתה הטרוגנית, לכלול שאלות בשלוש רמות">כיתה הטרוגנית</option>
+          </optgroup>
+          <optgroup label="תיכון">
+            <option value="3 יחידות לימוד">3 יחידות</option>
+            <option value="4 יחידות לימוד">4 יחידות</option>
+            <option value="5 יחידות לימוד">5 יחידות</option>
+          </optgroup>
+        </select></label>
+        <label>תוכנית לימודים<select id="stage">
           <option value="">לא לציין</option>
           <option value="middle">חטיבת ביניים: לפי פריסת ההוראה</option>
           <option value="high">תיכון: לפי מיקוד הבגרות</option>
@@ -62,12 +85,25 @@
       <p class="muted small">חטיבת ביניים או תיכון? כדאי להוריד את הפריסה או את המיקוד מ<a href="https://pop.education.gov.il" target="_blank" rel="noopener noreferrer">המרחב הפדגוגי של משרד החינוך</a> ולצרף את הקובץ לשיחה. כך התוצאה מדויקת הרבה יותר.</p>
     </section>
 
+    <h2 class="domain-title" id="results-title" aria-live="polite"></h2>
+    <div id="prompts"></div>
+
     <div class="warn">
       <p><strong>לא מכניסים פרטים של תלמידים:</strong> בלי שמות, ציונים, אבחונים או מידע אישי.</p>
       <p><strong>בודקים לפני שמחלקים:</strong> בינה מלאכותית טועה לפעמים, גם בחישובים ובתשובות.</p>
     </div>
 
-    <div id="prompts"></div>
+    <details class="curriculum">
+      <summary>פעם ראשונה עם בינה מלאכותית? כך עושים</summary>
+      <ol class="steps">
+        <li>בוחרים למעלה מה להכין, וממלאים כיתה, נושא ורמה.</li>
+        <li>פותחים את הפרומפט שמתאים ולוחצים "העתקה".</li>
+        <li>נכנסים לכלי בינה מלאכותית, מדביקים, משלימים את מה שנשאר בסוגריים ושולחים.</li>
+        <li>לא יצא טוב? כותבים מה לשנות: "קל יותר", "קצר יותר", "עוד שתי שאלות".</li>
+      </ol>
+      <p class="tools">לפתיחה: <a href="https://claude.ai" target="_blank" rel="noopener noreferrer">Claude</a><a href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">ChatGPT</a><a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">Gemini</a><a href="https://muse.ai" target="_blank" rel="noopener noreferrer">Muse</a><a href="https://instinct.com" target="_blank" rel="noopener noreferrer">Instinct</a></p>
+      <p class="muted small">Muse ו-Instinct הם עוזרים אישיים שגם מבצעים פעולות בשמכם. הם מיועדים לגיל 18 ומעלה, וייתכן שאינם זמינים בכל מקום.</p>
+    </details>
   </main>
 
   <footer class="site-footer">
@@ -81,41 +117,46 @@
     const RTL = "\nעיצוב: כל המסמך בעברית מימין לשמאל (RTL), הטקסט מיושר לימין והמספור בצד ימין. תרגילים, נוסחאות ומילים באנגלית נשארים משמאל לימין, כדי שלא יתהפכו.\nאם יש נוסחאות: לכתוב אותן בכתיב מתמטי מסודר (LaTeX), ושברים עם קו שבר.\nאם יש שאלות: למספר אותן ברצף, עם רווח ברור בין שאלה לשאלה ומקום לכתיבת הפתרון.\nאם השאלה בגיאומטריה: להוסיף שרטוט ברור בצד שמאל של השאלה, ולידו מימין הנתונים כרשימה. השרטוט יתאים בדיוק לנתונים, עם שמות הנקודות וסימון של צלעות שוות, מקבילים וזווית ישרה.";
     // נוספת רק למבחנים ולבגרות.
     const EXAM = "\nליד המספר של כל שאלה לכתוב את הנקודות שלה, למשל: שאלה 1 (20 נקודות), ולפרט ניקוד לכל סעיף. סך הכול 100 נקודות, אלא אם ציינתי אחרת.";
-    const EXAMS = ["מבחן או בוחן מלא", "שתי גרסאות למבחן", "שאלה בסגנון בגרות", "מתכונת מלאה"];
+    const EXAMS = ["מבחן מלא", "מבדק קצר", "שאלות אמריקאיות", "שתי גרסאות למבחן", "שאלה בסגנון בגרות", "מתכונת מלאה"];
     // השורה הזו נוספת לפי השכבה שנבחרה.
     const STAGES = {
       middle: "\nתוכנית הלימודים: היצמד לפריסת ההוראה העדכנית של משרד החינוך ב[מקצוע] לכיתה [כיתה], לשנת הלימודים [תשפ״ז]. אם צירפתי את הפריסה, עבוד לפיה. אם לא, חפש אותה באתר משרד החינוך וציין באיזה מסמך השתמשת, ואם לא מצאת, בקש אותה ממני ואל תנחש. אל תכלול נושאים שלפי הפריסה עדיין לא נלמדו.",
       high: "\nבגרות: היצמד למיקוד ולתוכנית הלימודים העדכניים של משרד החינוך ב[מקצוע], שאלון [מספר השאלון], לשנת הלימודים [תשפ״ז]. אם צירפתי את המיקוד, עבוד לפיו. אם לא, חפש אותו באתר משרד החינוך וציין באיזה מסמך השתמשת, ואם לא מצאת, בקש אותו ממני ואל תנחש. אל תכלול נושאים שאינם במיקוד."
     };
     const BAGRUT = "הכנה לבגרות";
-    const NO_RTL = "הודעות להורים ולתלמידים";
+    const NO_RTL = "הודעות";
     const PROMPTS = {
-      "דפי עבודה": [
-        ["דף עבודה מקל לקשה", "אני מלמד/ת [מקצוע] בכיתה [כיתה], ברמה [רגילה / מתקשה / גבוהה].\nהכן דף עבודה בנושא [נושא] עם 10 שאלות, מהקל לקשה.\nכתוב בעברית פשוטה, עם הוראה אחת קצרה בראש הדף.\nבסוף, בעמוד נפרד, הוסף תשובות מלאות עם דרך הפתרון."],
+      "דף עבודה": [
+        ["דף עבודה מקל לקשה", "אני מלמד/ת [מקצוע] בכיתה [כיתה].\nרמה: [רמה].\nהכן דף עבודה בנושא [נושא] עם 10 שאלות, מהקל לקשה.\nכתוב בעברית פשוטה, עם הוראה אחת קצרה בראש הדף.\nבסוף, בעמוד נפרד, הוסף תשובות מלאות עם דרך הפתרון."],
         ["תרגול של טעות נפוצה", "תלמידים בכיתה [כיתה] טועים הרבה בנושא [נושא]. הטעות היא: [לתאר את הטעות].\nהסבר בקצרה למה הם טועים כך, והכן 6 תרגילים קצרים שעוזרים לתקן את הטעות.\nהתחל בתרגיל פתור, והוסף תשובות בסוף."],
         ["שאלות מחיי היומיום", "כתוב 5 שאלות מילוליות ב[מקצוע] לכיתה [כיתה] בנושא [נושא].\nהשאלות יעסקו ב[ספורט / קניות / טיול / מוזיקה], עם מספרים הגיוניים.\nכל שאלה עד 4 שורות. הוסף פתרון מלא לכל שאלה."]
       ],
-      "מבחנים והערכה": [
-        ["מבחן או בוחן מלא", "הכן [מבחן / בוחן] של [45] דקות ב[מקצוע] לכיתה [כיתה] בנושא [נושא], ברמה [רגילה / מתקשה / גבוהה].\nבראש הדף: כותרת, מקום לשם ולכיתה, משך המבחן, סך הנקודות וחומר עזר מותר: [מחשבון / דף נוסחאות / ללא].\nמתחת, מסגרת הנחיות לנבחנים: לקרוא את כל השאלות לפני שמתחילים, להציג דרך מלאה, לכתוב ברור, לבדוק את התשובות בסוף, ומשפט \"בהצלחה!\".\nכלול [5] שאלות, מהקל לקשה, עם מקום לתשובה. רשום ניקוד ליד כל סעיף, סך הכול 100, ובדוק שהסכום נכון.\nבעמוד נפרד, למורה בלבד: פתרון מלא ומפתח ניקוד."],
+      "מבדק קצר": [
+        ["מבדק קצר", "הכן מבדק קצר של [15] דקות ב[מקצוע] לכיתה [כיתה] בנושא [נושא].\nרמה: [רמה].\nבראש הדף: כותרת, מקום לשם ולכיתה, משך המבדק והנחיה קצרה אחת.\nכלול [3] שאלות: שאלת בסיס, שאלה בינונית ושאלה שבודקת הבנה. הכול בעמוד אחד.\nבעמוד נפרד, למורה בלבד: תשובות וניקוד."],
+        ["כרטיס יציאה", "הכן כרטיס יציאה ל-5 הדקות האחרונות של שיעור ב[מקצוע] בכיתה [כיתה] בנושא [נושא].\nרמה: [רמה].\nכלול 2 שאלות קצרות ושאלה אחת לתלמיד/ה: \"מה עוד לא ברור לי?\".\nסדר 4 כרטיסים זהים בעמוד אחד, לגזירה. הוסף תשובות למורה, ומה כדאי לעשות בשיעור הבא אם רבים טעו."],
+        ["שאלות אמריקאיות", "הכן [8] שאלות אמריקאיות ב[מקצוע] לכיתה [כיתה] בנושא [נושא].\nרמה: [רמה].\nלכל שאלה 4 תשובות, ורק אחת נכונה. התשובות השגויות יתבססו על טעויות נפוצות של תלמידים.\nבעמוד נפרד: התשובה הנכונה לכל שאלה, ואיזו טעות מסתתרת מאחורי כל תשובה שגויה."]
+      ],
+      "מבחנים": [
+        ["מבחן מלא", "הכן מבחן של [45] דקות ב[מקצוע] לכיתה [כיתה] בנושא [נושא].\nרמה: [רמה].\nבראש הדף: כותרת, מקום לשם ולכיתה, משך המבחן, סך הנקודות וחומר עזר מותר: [מחשבון / דף נוסחאות / ללא].\nמתחת, מסגרת הנחיות לנבחנים: לקרוא את כל השאלות לפני שמתחילים, להציג דרך מלאה, לכתוב ברור, לבדוק את התשובות בסוף, ומשפט \"בהצלחה!\".\nכלול [5] שאלות, מהקל לקשה, עם מקום לתשובה. רשום ניקוד ליד כל סעיף, סך הכול 100, ובדוק שהסכום נכון.\nבעמוד נפרד, למורה בלבד: פתרון מלא ומפתח ניקוד."],
         ["דף הנחיות לקראת מבחן", "הכן דף הכנה למבחן ב[מקצוע] לכיתה [כיתה] בנושא [נושא], לחלוקה לתלמידים לפני המבחן.\nהמבחן יתקיים ב[תאריך ושעה] ויימשך [45] דקות.\nכלול: רשימת הנושאים למבחן, מה להביא, חומר עזר מותר, תוכנית חזרה קצרה ל-[4] ימים, 5 שאלות לדוגמה עם תשובות, ורשימת סימון \"אני יודע/ת\".\nסיים ב-3 טיפים לזמן המבחן ובמשפט מעודד. הכול בעמוד אחד או שניים."],
         ["שתי גרסאות למבחן", "הנה שאלות המבחן שלי: [להדביק את השאלות].\nהכן גרסה ב׳ באותה רמת קושי ובאותו מבנה, עם מספרים או דוגמאות אחרים, ועם אותן הנחיות ואותו ניקוד.\nהצג תשובות לשתי הגרסאות זו ליד זו, ובדוק שכל התשובות יוצאות הגיוניות."],
         ["מחוון להערכת פרויקט", "הכן מחוון לפרויקט ב[מקצוע] לכיתה [כיתה] בנושא [נושא].\nהמשימה: [לתאר את הפרויקט].\nבנה טבלה עם 4 קריטריונים ו-3 רמות ביצוע, עם ניקוד שמסתכם ב-100, בשפה שתלמידים מבינים."]
       ],
       "הכנה לבגרות": [
-        ["שאלה בסגנון בגרות", "כתוב [3] שאלות בסגנון בגרות ב[מקצוע], ברמת [מספר] יחידות לימוד, בנושא [נושא].\nכל שאלה עם כמה סעיפים שנבנים זה על זה, בניסוח ובאורך של שאלון בגרות. כתוב שאלות חדשות, אל תעתיק מבחינות קיימות.\nרשום ניקוד לכל סעיף. בעמוד נפרד הוסף פתרון מלא, שלב אחר שלב."],
-        ["מתכונת מלאה", "הכן מבחן מתכונת ב[מקצוע], ברמת [מספר] יחידות לימוד, לכיתה [כיתה].\nשמור על המבנה של השאלון האמיתי: פרקים, מספר שאלות לבחירה, משך הבחינה, ניקוד וחומר עזר מותר. אם אינך בטוח במבנה, בקש ממני שאלון לדוגמה.\nבעמוד הראשון: כותרת, מקום לשם ולכיתה, והנחיות לנבחנים כמו בבגרות.\nבקובץ או בעמוד נפרד, למורה בלבד: פתרון מלא ומחוון ניקוד."]
+        ["שאלה בסגנון בגרות", "כתוב [3] שאלות בסגנון בגרות ב[מקצוע] בנושא [נושא].\nרמה: [רמה].\nכל שאלה עם כמה סעיפים שנבנים זה על זה, בניסוח ובאורך של שאלון בגרות. כתוב שאלות חדשות, אל תעתיק מבחינות קיימות.\nרשום ניקוד לכל סעיף. בעמוד נפרד הוסף פתרון מלא, שלב אחר שלב."],
+        ["מתכונת מלאה", "הכן מבחן מתכונת ב[מקצוע] לכיתה [כיתה].\nרמה: [רמה].\nשמור על המבנה של השאלון האמיתי: פרקים, מספר שאלות לבחירה, משך הבחינה, ניקוד וחומר עזר מותר. אם אינך בטוח במבנה, בקש ממני שאלון לדוגמה.\nבעמוד הראשון: כותרת, מקום לשם ולכיתה, והנחיות לנבחנים כמו בבגרות.\nבקובץ או בעמוד נפרד, למורה בלבד: פתרון מלא ומחוון ניקוד."]
       ],
-      "תכנון שיעור": [
+      "מערך שיעור": [
         ["מערך שיעור", "הכן מערך שיעור של [45] דקות ב[מקצוע] לכיתה [כיתה] בנושא [נושא].\nהתלמידים כבר יודעים: [מה למדו].\nחלק לפתיחה, הקניה, תרגול וסיכום, עם זמן לכל חלק.\nהוסף שתי שאלות לדיון וכרטיס יציאה."],
         ["פתיחה שמעוררת עניין", "הצע 3 פתיחות שונות של 5 דקות לשיעור ב[מקצוע] בכיתה [כיתה] בנושא [נושא].\nאחת עם חידה, אחת מחיי היומיום ואחת עם פעילות בזוגות.\nבלי ציוד מיוחד. לכל פתיחה כתוב מה אני אומר/ת ומה התלמידים עושים."],
         ["להסביר בפשטות", "הסבר את הנושא [נושא] לתלמיד/ה בכיתה [כיתה] שלא הבין/ה בשיעור.\nהשתמש בדוגמה אחת מהחיים ובשפה פשוטה.\nאחר כך תן 3 שאלות קצרות לבדיקת הבנה, עם תשובות."]
       ],
-      "התאמה לרמות שונות": [
+      "התאמה לרמות": [
         ["אותו תרגיל בשלוש רמות", "הנה תרגיל: [להדביק את התרגיל].\nכתוב אותו בשלוש רמות: תמיכה, רגילה ואתגר.\nשמור על אותו נושא ועל אותה מטרה. ברמת התמיכה הוסף רמזים או שלב ראשון פתור. הוסף תשובות."],
         ["לפשט טקסט או הוראות", "הנה טקסט: [להדביק את הטקסט].\nכתוב אותו מחדש לתלמידים שמתקשים בקריאה: משפטים קצרים, מילים מוכרות, הוראה אחת בכל שורה.\nאל תשנה את התוכן. הוסף הסבר קצר ל-5 מילים קשות."],
         ["אתגר למי שמסיים מהר", "הכן 4 משימות העשרה ב[מקצוע] לכיתה [כיתה] בנושא [נושא], למי שסיים את העבודה.\nהמשימות דורשות חשיבה ולא עוד מאותו דבר, ואפשר לעשות אותן לבד.\nהוסף רמז ופתרון לכל משימה."]
       ],
-      "הודעות להורים ולתלמידים": [
+      "הודעות": [
         ["הודעה להורים", "נסח הודעה קצרה ומכבדת להורי כיתה [כיתה] על [מבחן / טיול / ציוד / אירוע].\nהפרטים: [תאריך, שעה, מה להביא].\nטון חם וברור, עד 5 שורות, מתאים לוואטסאפ."],
         ["שיחה עדינה עם הורה", "אני מתכונן/ת לשיחה עם הורה על [קושי בלימודים / היעדרויות / התנהגות], בלי לציין שמות.\nהצע פתיחה טובה, 3 נקודות לומר ו-2 שאלות לשאול את ההורה.\nטון מכבד, לא מאשים, עם הצעה לצעד הבא."],
         ["משוב מעודד לתלמיד/ה", "כתוב משוב קצר על עבודה ב[מקצוע] בנושא [נושא], בלי שם.\nמה היה טוב: [לכתוב]. מה לשפר: [לכתוב].\nהתחל בחוזקה, המשך בצעד אחד ברור לשיפור וסיים בעידוד. עד 4 שורות."]
@@ -123,11 +164,22 @@
     };
 
     const root = document.getElementById("prompts");
+    const title = document.getElementById("results-title");
+    const types = document.getElementById("types");
+    const find = document.getElementById("find");
+    const stage = document.getElementById("stage");
     const values = {};
     const items = [];
-    const stage = document.getElementById("stage");
+    let chosen = null;
 
-    function fill(text) { return text.replace(/\[(מקצוע|כיתה|נושא)\]/g, (all, key) => values[key] || all); }
+    // מרכיב את הפרומפט: הטקסט, הרמה, תוכנית הלימודים, העיצוב, והניקוד במבחנים.
+    function compose(category, name, base) {
+      if (category === NO_RTL) return base;
+      const level = values["רמה"] && !base.includes("[רמה]") && category !== "התאמה לרמות" ? "\nרמת הכיתה: [רמה]." : "";
+      return base + level + (STAGES[category === BAGRUT ? "high" : stage.value] || "") + RTL + (EXAMS.includes(name) ? EXAM : "");
+    }
+
+    function fill(text) { return text.replace(/\[(מקצוע|כיתה|נושא|רמה)\]/g, (all, key) => values[key] || all); }
 
     function draw(item) {
       item.box.replaceChildren(...item.text().split(/(\[[^\]]+\])/).map(part => {
@@ -153,19 +205,39 @@
       }
     }
 
+    // מציג רק את הפרומפטים של הסוג שנבחר או של החיפוש, ולא את כולם יחד.
+    function show() {
+      const words = find.value.trim().split(/\s+/).filter(Boolean);
+      const visible = items.filter(i => words.length ? words.every(w => i.search.includes(w)) : i.category === chosen);
+      for (const i of items) {
+        i.node.hidden = !visible.includes(i);
+        i.node.open = visible.length === 1 && visible[0] === i;
+        i.tag.hidden = !words.length;
+      }
+      for (const b of types.children) b.setAttribute("aria-pressed", String(!words.length && b.textContent === chosen));
+      title.textContent = words.length ? (visible.length ? `נמצאו: ${visible.length}` : "לא נמצא פרומפט. נסו מילה אחרת, או בחרו סוג למעלה.")
+        : chosen ? `3. ${chosen}: בחרו פרומפט` : "3. בחרו למעלה מה להכין, והפרומפטים יופיעו כאן";
+    }
+
     for (const [category, list] of Object.entries(PROMPTS)) {
-      const section = document.createElement("section");
-      section.className = "domain";
-      const title = document.createElement("h2");
-      title.className = "domain-title";
-      title.textContent = category;
-      section.append(title);
+      const chip = document.createElement("button");
+      chip.type = "button";
+      chip.textContent = category;
+      chip.addEventListener("click", () => {
+        find.value = "";
+        chosen = category;
+        history.replaceState(null, "", "#" + encodeURIComponent(category));
+        show();
+      });
+      types.append(chip);
       for (const [name, base] of list) {
-        const text = () => category === NO_RTL ? base : base + (STAGES[category === BAGRUT ? "high" : stage.value] || "") + RTL + (EXAMS.includes(name) ? EXAM : "");
-        const card = document.createElement("article");
-        card.className = "topic";
-        const heading = document.createElement("h3");
-        heading.textContent = name;
+        const node = document.createElement("details");
+        node.className = "pick";
+        const summary = document.createElement("summary");
+        const tag = document.createElement("span");
+        tag.className = "tag";
+        tag.textContent = category;
+        summary.append(name, tag);
         const box = document.createElement("p");
         box.className = "prompt-text";
         const button = document.createElement("button");
@@ -173,31 +245,37 @@
         button.type = "button";
         button.textContent = "העתקה";
         button.setAttribute("aria-label", `העתקה: ${name}`);
+        const text = () => compose(category, name, base);
         button.addEventListener("click", async () => {
           const ok = await copy(fill(text()));
           button.textContent = ok ? "הועתק ✓" : "לא הועתק, סמנו והעתיקו ידנית";
           button.classList.toggle("ok", ok);
           setTimeout(() => { button.textContent = "העתקה"; button.classList.remove("ok"); }, 2200);
         });
-        card.append(heading, box, button);
-        section.append(card);
-        const item = { text, box };
+        node.append(summary, button, box);
+        root.append(node);
+        const item = { category, name, text, box, node, tag, search: `${category} ${name} ${base} ${category === NO_RTL ? "הורים תלמידים" : ""}` };
         items.push(item);
         draw(item);
       }
-      root.append(section);
     }
 
     document.querySelectorAll("[data-field]").forEach(input => input.addEventListener("input", () => {
       values[input.dataset.field] = input.value.trim();
       if (input.dataset.field === "כיתה") {
-        // בוחר שכבה לפי הכיתה. אפשר לשנות ידנית.
+        // בוחר תוכנית לימודים לפי הכיתה. אפשר לשנות ידנית.
         const g = input.value.replace(/כיתה|[^א-ת\d]/g, "");
         stage.value = /^(ז|ח|ט|7|8|9)\d?$/.test(g) ? "middle" : /^(י|יא|יב|10|11|12)\d?$/.test(g) ? "high" : "";
       }
       items.forEach(draw);
     }));
     stage.addEventListener("change", () => items.forEach(draw));
+    find.addEventListener("input", show);
+
+    // קישור ישיר לסוג, למשל prompts.html#מבחנים
+    const wanted = decodeURIComponent(location.hash.slice(1));
+    if (PROMPTS[wanted]) chosen = wanted;
+    show();
   </script>
 </body>
 </html>
