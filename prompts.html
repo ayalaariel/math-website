@@ -7,8 +7,8 @@
   <meta name="referrer" content="no-referrer">
   <link rel="icon" href="img/icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=6">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=7">
   <style>
     .steps { margin: 0 0 12px; padding-inline-start: 22px; }
     .steps li { margin: 4px 0; }
@@ -24,6 +24,7 @@
     .copy { min-height: 44px; padding: 8px 22px; font: inherit; font-weight: 700; color: #fff; background: #23727d; border: 0; border-radius: 999px; cursor: pointer; }
     .copy.ok { background: #1f7a4d; }
     .copy:focus-visible { outline: 3px solid #d98a1c; }
+    .intro { background: linear-gradient(120deg, #fff, #fff4dc); border: 0; }
     .intro p { margin: 0 0 8px; }
     .intro .sign { margin: 0; font-weight: 700; color: #23727d; }
     .names small { display: block; font-size: .92rem; font-weight: 400; color: var(--muted); }
@@ -36,6 +37,14 @@
     .names { display: grid; gap: 10px; margin-bottom: 20px; }
     .names:empty { display: none; }
     .names button { min-height: 52px; padding: 12px 20px; font: inherit; font-weight: 700; text-align: start; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-inline-start: 4px solid var(--primary); border-radius: var(--radius); cursor: pointer; }
+    #types button { display: flex; align-items: center; gap: 14px; border: 0; padding: 14px 16px; }
+    #types .icon { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 16px; background: #fff; font-size: 1.5rem; }
+    #types small { color: #55526b; font-family: "Heebo", Arial, sans-serif; }
+    #types button:nth-child(1) { background: #ffe6de; } #types button:nth-child(2) { background: #fff0c9; }
+    #types button:nth-child(3) { background: #d8f5ec; } #types button:nth-child(4) { background: #eae3ff; }
+    #types button:nth-child(5) { background: #dcecff; } #types button:nth-child(6) { background: #ffe0ee; }
+    #types button:nth-child(7) { background: #e6f6d5; }
+    @media (min-width: 700px) { #types { grid-template-columns: 1fr 1fr; } }
     .names .tag { margin-inline-start: 8px; font-weight: 500; }
     .back { min-height: 44px; margin-bottom: 12px; padding: 8px 20px; font: inherit; font-weight: 600; color: #23727d; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; cursor: pointer; }
     .names button:focus-visible, .back:focus-visible { outline: 3px solid #d98a1c; }
@@ -56,7 +65,7 @@
     </section>
 
     <section class="topic intro" id="intro">
-      <h2>שלום, אני איילה אריאל</h2>
+      <h2>שלום, אני איילה אריאל 👋</h2>
       <p>אני מורה למתמטיקה. הרבה מורים שומעים על בינה מלאכותית ולא יודעים איך להתחיל, ולכן ריכזתי כאן בקשות מוכנות. לבקשה כזו קוראים "פרומפט".</p>
       <p>בוחרים מה להכין, ממלאים כיתה, נושא ורמה, מעתיקים ומדביקים ב-Claude או בכל כלי אחר. לא צריך ידע במחשבים.</p>
       <p>מה שמתקבל הוא טיוטה טובה. את הבדיקה ואת ההתאמה לכיתה עושים אנחנו, המורים.</p>
@@ -151,6 +160,7 @@
       "התאמה לרמות": "אותו חומר לתלמידים שמתקשים, לרמה רגילה ולמי שמסיים מהר.",
       "הודעות": "הודעות להורים, הכנה לשיחה רגישה ומשוב מעודד לתלמידים."
     };
+    const ICONS = { "דף עבודה": "✏️", "מבדק קצר": "⏱️", "מבחנים": "📋", "הכנה לבגרות": "🎓", "מערך שיעור": "🗓️", "התאמה לרמות": "🧩", "הודעות": "💬" };
     const PROMPTS = {
       "דף עבודה": [
         ["דף עבודה מקל לקשה", "אני מלמד/ת [מקצוע] בכיתה [כיתה].\nרמה: [רמה].\nהכן דף עבודה בנושא [נושא] עם 10 שאלות, מהקל לקשה.\nכתוב בעברית פשוטה, עם הוראה אחת קצרה בראש הדף.\nבסוף, בעמוד נפרד, הוסף תשובות מלאות עם דרך הפתרון."],
@@ -280,7 +290,13 @@
       chip.type = "button";
       const about = document.createElement("small");
       about.textContent = ABOUT[category] || "";
-      chip.append(category, about);
+      const icon = document.createElement("span");
+      icon.className = "icon";
+      icon.setAttribute("aria-hidden", "true");
+      icon.textContent = ICONS[category] || "✏️";
+      const words = document.createElement("span");
+      words.append(category, about);
+      chip.append(icon, words);
       chip.addEventListener("click", () => { find.value = ""; go(category); });
       types.append(chip);
       for (const [name, base] of prompts) {

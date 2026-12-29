@@ -1,15 +1,15 @@
 :root {
-  --bg: #f7f8fc;
+  --bg: #fffaf3;
   --surface: #ffffff;
-  --text: #3a3f58;
-  --muted: #667085;
-  --border: #e3e7ef;
-  --primary: #2b8793;
-  --primary-soft: #e2f3f5;
+  --text: #37364f;
+  --muted: #66637c;
+  --border: #efe4d6;
+  --primary: #1c7c87;
+  --primary-soft: #dcf5f3;
   --level-3: #2e9e6a;
   --level-4: #d98a1c;
   --level-5: #c2410c;
-  --radius: 14px;
+  --radius: 22px;
 }
 
 * { box-sizing: border-box; }
@@ -285,3 +285,61 @@ a { color: var(--primary); }
 
 .tag-other-source { background: #f1f1f1; color: #666; margin-inline-start: 6px; }
 .other-source-note { background: #f7f7f7; border-inline-start: 4px solid #999; padding: 10px 14px; color: #555; border-radius: 6px; }
+
+/* ===== מראה חם וצבעוני ===== */
+h1, h2, h3, .logo, .copy, .level-tabs a, .grade-nav a, .names button { font-family: "Fredoka", "Heebo", "Segoe UI", Arial, sans-serif; }
+h1 { color: #2b2a4a; font-weight: 600; letter-spacing: 0; }
+h2, h3 { font-weight: 600; }
+
+body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(420px 420px at 100% 120px, #ffe3d3 0, transparent 70%),
+    radial-gradient(460px 460px at 0 380px, #d9f4ef 0, transparent 70%),
+    radial-gradient(420px 420px at 90% 900px, #ece3ff 0, transparent 70%);
+  background-repeat: no-repeat;
+}
+
+.site-header { background: rgba(255, 255, 255, .94); border-bottom: 0; box-shadow: 0 2px 16px rgba(120, 80, 40, .08); }
+.site-header::after { content: ""; position: absolute; inset: auto 0 0 0; height: 4px; background: linear-gradient(90deg, #ff8a70, #ffc94d, #37b8a6, #8f7cf0); }
+.grade-nav a { font-size: 1.05rem; }
+
+.hero h1 { font-size: 2.3rem; line-height: 1.2; }
+.hero p { font-size: 1.08rem; }
+
+.topic, .curriculum, .now-materials, .pace { box-shadow: 0 6px 22px rgba(120, 80, 40, .06); }
+.domain-title { border-bottom: 4px solid #ffd98a; border-radius: 2px; }
+
+/* כרטיסי הכיתות: לכל כיתה צבע וסמל */
+.card { border: 0; border-radius: 26px; box-shadow: 0 8px 24px rgba(120, 80, 40, .09); }
+.card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(120, 80, 40, .15); }
+.card:focus-visible { outline: 3px solid #37364f; outline-offset: 3px; }
+.card h2 { font-size: 1.55rem; }
+.card .muted { color: #55526b; }
+.card-grid .card::before {
+  display: grid; place-items: center; width: 54px; height: 54px; margin-bottom: 12px;
+  border-radius: 18px; color: #fff; font: 600 1.6rem/1 "Fredoka", Arial, sans-serif; direction: ltr;
+  content: "+"; background: #e8644a;
+}
+.card-grid .card:nth-child(6n+1) { background: #ffe6de; }
+.card-grid .card:nth-child(6n+2) { background: #fff0c9; }
+.card-grid .card:nth-child(6n+3) { background: #d8f5ec; }
+.card-grid .card:nth-child(6n+4) { background: #dcecff; }
+.card-grid .card:nth-child(6n+5) { background: #eae3ff; }
+.card-grid .card:nth-child(6n+6) { background: #ffe0ee; }
+.card-grid .card:nth-child(6n+2)::before { content: "△"; background: #b97800; }
+.card-grid .card:nth-child(6n+3)::before { content: "x²"; background: #178a72; }
+.card-grid .card:nth-child(6n+4)::before { content: "ƒ"; background: #2f73c9; }
+.card-grid .card:nth-child(6n+5)::before { content: "∑"; background: #7659d6; }
+.card-grid .card:nth-child(6n+6)::before { content: "π"; background: #cc3f7f; }
+.hero > .card { background: linear-gradient(100deg, #ffe6de, #fff0c9 50%, #d8f5ec); }
+
+.level-tabs a { border-width: 2px; }
+.empty { background: #fff; border: 2px dashed #ffc94d; }
+.site-footer { border-top: 0; }
+@media (prefers-reduced-motion: reduce) { .card, .card:hover { transition: none; transform: none; } }
+@media (max-width: 600px) {
+  .card-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .card { padding: 18px 16px; }
+  .card h2 { font-size: 1.35rem; }
+}
