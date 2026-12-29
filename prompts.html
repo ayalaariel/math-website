@@ -24,9 +24,10 @@
     .copy { min-height: 44px; padding: 8px 22px; font: inherit; font-weight: 700; color: #fff; background: #23727d; border: 0; border-radius: 999px; cursor: pointer; }
     .copy.ok { background: #1f7a4d; }
     .copy:focus-visible { outline: 3px solid #d98a1c; }
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
-    .chips button { min-height: 44px; padding: 8px 18px; font: inherit; font-weight: 600; color: var(--text); background: var(--bg); border: 1px solid var(--border); border-radius: 999px; cursor: pointer; }
-    .chips button:focus-visible { outline: 3px solid #d98a1c; }
+    .intro p { margin: 0 0 8px; }
+    .intro .sign { margin: 0; font-weight: 700; color: #23727d; }
+    .names small { display: block; font-size: .92rem; font-weight: 400; color: var(--muted); }
+    #about { margin-bottom: 12px; }
     .find { display: block; font-weight: 500; }
     .find input { display: block; width: 100%; margin-top: 4px; padding: 10px 14px; font: inherit; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--text); }
     #prompts { margin-bottom: 20px; }
@@ -54,14 +55,23 @@
       <p>בוחרים מה להכין ולאיזו רמה, ומעתיקים בקשה מוכנה לבינה מלאכותית.</p>
     </section>
 
+    <section class="topic intro" id="intro">
+      <h2>שלום, אני איילה אריאל</h2>
+      <p>אני מורה למתמטיקה. הרבה מורים שומעים על בינה מלאכותית ולא יודעים איך להתחיל, ולכן ריכזתי כאן בקשות מוכנות. לבקשה כזו קוראים "פרומפט".</p>
+      <p>בוחרים מה להכין, ממלאים כיתה, נושא ורמה, מעתיקים ומדביקים ב-Claude או בכל כלי אחר. לא צריך ידע במחשבים.</p>
+      <p>מה שמתקבל הוא טיוטה טובה. את הבדיקה ואת ההתאמה לכיתה עושים אנחנו, המורים.</p>
+      <p class="sign">בהצלחה, איילה אריאל</p>
+    </section>
+
     <section class="topic" id="step-type">
       <h2>מה תרצו להכין?</h2>
-      <div class="chips" id="types" role="group" aria-label="סוג החומר"></div>
+      <div class="names" id="types" role="group" aria-label="סוג החומר"></div>
       <label class="find">או חיפוש חופשי<input type="search" id="find" placeholder="למשל: גרסאות, הורים, אתגר"></label>
     </section>
 
     <button type="button" class="back" id="back" hidden>→ חזרה</button>
     <h2 class="domain-title" id="results-title" aria-live="polite" tabindex="-1" hidden></h2>
+    <p class="muted" id="about" hidden></p>
     <div class="names" id="names"></div>
 
     <section class="topic" id="step-details" hidden>
@@ -132,6 +142,15 @@
     };
     const BAGRUT = "הכנה לבגרות";
     const NO_RTL = "הודעות";
+    const ABOUT = {
+      "דף עבודה": "תרגול מקל לקשה, שאלות מחיי היומיום ותיקון של טעויות נפוצות.",
+      "מבדק קצר": "בדיקה מהירה של מה הובן: מבדק של רבע שעה, כרטיס יציאה או שאלות אמריקאיות.",
+      "מבחנים": "מבחן מלא עם הנחיות וניקוד, גרסה נוספת, דף הכנה לתלמידים ומחוון לפרויקט.",
+      "הכנה לבגרות": "שאלות בסגנון בגרות ומתכונת, לפי המיקוד העדכני של משרד החינוך.",
+      "מערך שיעור": "תכנון שיעור עם זמנים, פתיחה מעניינת והסבר פשוט של נושא קשה.",
+      "התאמה לרמות": "אותו חומר לתלמידים שמתקשים, לרמה רגילה ולמי שמסיים מהר.",
+      "הודעות": "הודעות להורים, הכנה לשיחה רגישה ומשוב מעודד לתלמידים."
+    };
     const PROMPTS = {
       "דף עבודה": [
         ["דף עבודה מקל לקשה", "אני מלמד/ת [מקצוע] בכיתה [כיתה].\nרמה: [רמה].\nהכן דף עבודה בנושא [נושא] עם 10 שאלות, מהקל לקשה.\nכתוב בעברית פשוטה, עם הוראה אחת קצרה בראש הדף.\nבסוף, בעמוד נפרד, הוסף תשובות מלאות עם דרך הפתרון."],
@@ -237,6 +256,11 @@
       const words = type ? [] : find.value.trim().split(/\s+/).filter(Boolean);
       const found = words.length ? items.filter(i => words.every(w => i.search.includes(w))) : [];
       document.getElementById("step-type").hidden = !!type;
+      document.getElementById("intro").hidden = !!type;
+      document.querySelector(".hero").hidden = !!type;
+      const about = document.getElementById("about");
+      about.hidden = !type || !!one;
+      about.textContent = ABOUT[type] || "";
       document.getElementById("step-details").hidden = !one || type === NO_RTL && !/\[(מקצוע|כיתה|נושא)\]/.test(one.text());
       document.getElementById("back").hidden = !type;
       items.forEach(i => { i.node.hidden = i !== one; });
@@ -254,7 +278,9 @@
     for (const [category, prompts] of Object.entries(PROMPTS)) {
       const chip = document.createElement("button");
       chip.type = "button";
-      chip.textContent = category;
+      const about = document.createElement("small");
+      about.textContent = ABOUT[category] || "";
+      chip.append(category, about);
       chip.addEventListener("click", () => { find.value = ""; go(category); });
       types.append(chip);
       for (const [name, base] of prompts) {
