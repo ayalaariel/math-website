@@ -5255,5 +5255,23 @@
     "title": "פתרון מלא ומחוון – מתכונת 2, שאלון 471",
     "type": "solution",
     "file": "materials/11/11-471-mock-2-solution.pdf"
+  },
+  {
+    "grade": "8",
+    "level": "a",
+    "domain": "algebra",
+    "topic": "פונקציה קווית ושיפוע",
+    "title": "פונקציה קווית – מהמשוואה לגרף",
+    "type": "worksheet",
+    "file": "materials/8/a/linear-equation-to-graph.pdf"
+  },
+  {
+    "grade": "8",
+    "level": "a",
+    "domain": "algebra",
+    "topic": "פונקציה קווית ושיפוע",
+    "title": "פונקציה קווית – מהמשוואה לגרף, פתרונות",
+    "type": "solution",
+    "file": "materials/8/a/linear-equation-to-graph-solutions.pdf"
   }
 ]
