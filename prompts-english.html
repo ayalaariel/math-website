@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ready-made AI prompts for English teachers · Ayala Ariel</title>
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="img/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=7">
+  <link rel="stylesheet" href="css/prompts.css?v=1">
+</head>
+<body>
+  <header class="site-header">
+    <a href="./#/" class="logo"><img src="img/logo.png" alt="Ayala Ariel – Mathematics" height="40" style="height:40px;width:auto"></a>
+    <nav class="grade-nav"><a href="prompts.html" lang="he" dir="rtl">לעמוד בעברית</a></nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>AI prompts for English teachers</h1>
+      <p>Choose what to prepare and for which level, then copy a ready-made request.</p>
+    </section>
+
+    <section class="topic intro" id="intro">
+      <h2>Hi, I'm Ayala Ariel 👋</h2>
+      <p>I'm a math teacher. I collected ready-made AI requests ("prompts") for teachers, and this page is for my colleagues who teach English.</p>
+      <p>Choose what to prepare, fill in the grade, topic and level, copy, and paste into Claude or any other AI tool. No computer skills needed.</p>
+      <p>What you get is a good draft. Checking it and adapting it to the class is up to us, the teachers.</p>
+      <p class="sign">Good luck, Ayala Ariel</p>
+      <p class="idea">💡 Thanks to Tzofia Buchbut for the idea behind these pages.</p>
+    </section>
+
+    <section class="topic" id="step-type">
+      <h2>What would you like to prepare?</h2>
+      <div class="names" id="types" role="group" aria-label="Type of material"></div>
+      <label class="find">Or search<input type="search" id="find" placeholder="e.g. unseen, vocabulary, parents"></label>
+    </section>
+
+    <button type="button" class="back" id="back" hidden>← Back</button>
+    <h2 class="domain-title" id="results-title" aria-live="polite" tabindex="-1" hidden></h2>
+    <p class="muted" id="about" hidden></p>
+    <div class="names" id="names"></div>
+
+    <section class="topic" id="step-details" hidden>
+      <h2>Which class and level?</h2>
+      <div class="fields">
+        <label>Grade<input data-field="grade" placeholder="8"></label>
+        <label>Topic<input data-field="topic" placeholder="Travel / Past Simple"></label>
+        <label>English level<select data-field="level">
+          <option value="">Choose a level</option>
+          <optgroup label="Elementary and junior high">
+            <option value="Pre-A1 (Pre-Basic User)">Pre-A1: first steps</option>
+            <option value="A1 (Basic User I)">A1: Basic User I</option>
+            <option value="A2 (Basic User II)">A2: Basic User II (end of junior high)</option>
+          </optgroup>
+          <optgroup label="High school">
+            <option value="A2 (3-point Bagrut)">3 points: A2</option>
+            <option value="B1 (4-point Bagrut)">4 points: B1</option>
+            <option value="B2 (5-point Bagrut)">5 points: B2</option>
+          </optgroup>
+          <optgroup label="Other">
+            <option value="native or near-native English speakers">English speakers</option>
+          </optgroup>
+        </select></label>
+        <label>Type of class<select data-field="class type">
+          <option value="">Don't mention</option>
+          <option value="struggling learners who need a lot of support, examples and word banks">Struggling learners</option>
+          <option value="a regular class">Regular</option>
+          <option value="a strong class that needs extra challenge">Strong</option>
+          <option value="a mixed-ability class; include tasks at three levels: support, core and challenge">Mixed ability</option>
+        </select></label>
+        <label>Hebrew support<select data-field="Hebrew support">
+          <option value="">English only</option>
+          <option value="add a word bank with Hebrew translations">Word bank in Hebrew</option>
+          <option value="write each instruction in English and then in Hebrew, and add a word bank with Hebrew translations">Instructions and word bank in Hebrew</option>
+        </select></label>
+        <label>Curriculum<select id="stage">
+          <option value="">Don't mention</option>
+          <option value="school">Elementary / junior high: English Curriculum</option>
+          <option value="high">High school: Bagrut specifications</option>
+        </select></label>
+        <label id="module">Bagrut module<select data-field="module">
+          <option value="">Choose a module</option>
+          <option value="Module A (3 points)">A: 3 points</option>
+          <option value="Module C (3 and 4 points)">C: 3 and 4 points</option>
+          <option value="Module E (4 and 5 points)">E: 4 and 5 points</option>
+          <option value="Module G (5 points)">G: 5 points</option>
+          <option value="Module B (literature, 3 points)">B: literature, 3 points</option>
+          <option value="Module D (literature, 4 points)">D: literature, 4 points</option>
+          <option value="Module F (literature, 5 points)">F: literature, 5 points</option>
+        </select></label>
+        <label class="wide" id="prior">Words and grammar already learned (optional)<textarea data-field="already learned" rows="2" placeholder="e.g. Present Simple, Past Simple regular verbs, Unit 3 vocabulary"></textarea></label>
+      </div>
+      <p class="muted small">For a much more accurate result, download the curriculum or the Bagrut specifications from the <a href="https://pop.education.gov.il/tchumey_daat/english/" target="_blank" rel="noopener noreferrer">Ministry of Education website</a> and attach the file to the chat.</p>
+    </section>
+
+    <div id="prompts"></div>
+
+    <div class="warn">
+      <p><strong>Never enter student details:</strong> no names, grades, diagnoses or personal information.</p>
+      <p><strong>Check before you hand it out:</strong> AI makes mistakes, including in answer keys and in the level of the language.</p>
+    </div>
+
+    <details class="curriculum">
+      <summary>First time using AI? Here's how</summary>
+      <ol class="steps">
+        <li>Choose what to prepare, then the prompt that fits.</li>
+        <li>Fill in the grade, topic and level, and press "Copy".</li>
+        <li>Open an AI tool, paste, complete anything left in brackets, and send.</li>
+        <li>Not quite right? Say what to change: "easier words", "shorter text", "two more questions".</li>
+      </ol>
+      <p class="tools">Open: <a href="https://claude.ai" target="_blank" rel="noopener noreferrer">Claude</a><a href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">ChatGPT</a><a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">Gemini</a></p>
+    </details>
+  </main>
+
+  <footer class="site-footer">
+    <p><a href="prompts.html" lang="he" dir="rtl">פרומפטים לכל המקצועות, בעברית</a></p>
+    <p class="credit">Built by Ayala Ariel and Claude</p>
+  </footer>
+
+  <script>
+    // להוספת פרומפט: מוסיפים שורה [כותרת, טקסט] בקטגוריה. מה שבסוגריים מרובעים מסומן כשדה למילוי.
+    // השורה הזו נוספת לסוף כל פרומפט שיוצר דף (לא להודעות).
+    const LAYOUT = "\nLanguage: use natural, correct English. Keep the vocabulary, grammar and sentence length of texts and instructions within the class level.\nLayout: the whole document is in English, left to right (LTR), aligned to the left, with numbering on the left. If there is any Hebrew, write it right to left (RTL) in its own column or line, so the two languages don't get mixed up.\nNumber the questions in order, leave clear space between them, and leave lines for writing answers.";
+    // נוספת רק למבחנים ולבגרות.
+    const EXAM = "\nNext to each question number write its points, for example: Question 1 (20 points), and give the points for each part. The total is 100 points unless I said otherwise. Check that the points add up.";
+    const EXAMS = ["Full test", "Short quiz", "Two versions of a test", "Bagrut-style practice", "Full mock exam"];
+    // השורה הזו נוספת לפי השכבה שנבחרה.
+    const STAGES = {
+      school: "\nCurriculum: follow the current English Curriculum of the Israeli Ministry of Education (aligned with the CEFR) for grade [grade], including its vocabulary and grammar bands. If I attached it, work from the file. If not, look for it on the Ministry of Education website and tell me which document you used. If you can't find it, ask me for it and don't guess.",
+      high: "\nBagrut: follow the current Israeli Ministry of Education specifications and focus document (mikud) for [module], school year [2026-2027]. If I attached them, work from the file. If not, look for them on the Ministry of Education website and tell me which document you used. If you can't find them, ask me for them and don't guess."
+    };
+    const BAGRUT = "Bagrut";
+    const NO_LAYOUT = "Messages";
+    const ABOUT = {
+      "Worksheets": "Grammar, vocabulary and fixing common mistakes.",
+      "Reading": "A text at the right level with questions, or questions for your own text.",
+      "Writing & speaking": "Writing tasks, model answers, rubrics and pair work.",
+      "Quizzes & tests": "A full test, a short quiz, an exit ticket and a second version.",
+      "Bagrut": "Practice by module, a mock exam and literature questions.",
+      "Lesson plans": "A timed lesson, a warm-up and a simple explanation.",
+      "Adapting to levels": "The same material for struggling, regular and strong students.",
+      "Messages": "Messages to parents and encouraging feedback for students."
+    };
+    const ICONS = { "Worksheets": "✏️", "Reading": "📖", "Writing & speaking": "🗣️", "Quizzes & tests": "📋", "Bagrut": "🎓", "Lesson plans": "🗓️", "Adapting to levels": "🧩", "Messages": "💬" };
+    const PROMPTS = {
+      "Worksheets": [
+        ["Grammar worksheet", "I teach English in Israel, grade [grade].\nLevel: [level].\nCreate a worksheet on this grammar point: [topic].\nStart with a short rule box with 2 examples. Then write 10 items from easy to hard: recognizing the form, completing sentences, correcting mistakes, and writing 3 sentences of their own.\nPut all the sentences in one everyday context, such as [school / friends / travel].\nOn a separate page, add an answer key."],
+        ["Vocabulary worksheet", "Create a vocabulary worksheet for grade [grade] on the topic [topic].\nLevel: [level].\nWords to practice: [paste your word list, or write \"choose 10 useful words\"].\nInclude: matching words to simple definitions, completing sentences, one odd-one-out task, and a short task in which students use 5 of the words.\nUse each word at least twice. On a separate page, add an answer key."],
+        ["Fixing a common mistake", "My grade [grade] students often make this mistake in English: [describe the mistake, e.g. \"He go to school\"].\nLevel: [level].\nExplain briefly why Hebrew speakers make this mistake, for the teacher only.\nThen create 8 short exercises that help fix it. Start with a solved example, and add an answer key at the end."]
+      ],
+      "Reading": [
+        ["Reading text with questions", "Write an original reading text for grade [grade] on the topic [topic].\nLevel: [level].\nLength: about [150] words, with a title and short paragraphs.\nThen write [6] questions: finding information, understanding a word from context, making an inference, and one open question about the student's opinion. Mix multiple choice, sentence completion and short answers.\nAdd a glossary of up to 8 difficult words.\nOn a separate page: an answer key that quotes the line supporting each answer."],
+        ["Questions for my own text", "Here is a text: [paste the text].\nMy class: grade [grade]. Level: [level].\nWrite [6] comprehension questions in the order of the text, from easy to hard, and include one inference question and one question about the main idea.\nAll the answers must be based on the text only. Add an answer key with the supporting line."],
+        ["Pre-reading and post-reading", "Here is a text my grade [grade] class is going to read: [paste the text].\nLevel: [level].\nPrepare a 5-minute pre-reading activity that introduces 6 key words and raises interest, and a 10-minute post-reading activity in pairs.\nFor each activity, write what I say and what the students do."]
+      ],
+      "Writing & speaking": [
+        ["Writing task with a rubric", "Create a writing task for grade [grade] on the topic [topic].\nLevel: [level].\nText type: [email / opinion paragraph / story / description]. Length: [60-80] words.\nInclude clear instructions, 3 guiding questions, a bank of useful words and connectors, and an outline to plan the writing.\nAdd a short model answer at the class level, and a rubric out of 100 for content, organization, vocabulary and grammar."],
+        ["Speaking activity in pairs", "Create a [15]-minute speaking activity in pairs for grade [grade] on the topic [topic].\nLevel: [level].\nPrepare different cards for Student A and Student B, so that they must ask and answer to complete the task.\nAdd useful sentence starters, a short demonstration dialogue, and an idea for shy students."],
+        ["Feedback on a piece of writing", "Here is a piece of writing by a student in grade [grade], without a name: [paste the text].\nThe task was: [write the task]. Level: [level].\nWrite feedback to the student in simple English: two strengths, and two things to improve with an example of each from the text.\nThen, for the teacher only: a list of the mistakes by type, with corrections. Don't rewrite the whole text."]
+      ],
+      "Quizzes & tests": [
+        ["Full test", "Create a [45]-minute English test for grade [grade] on the topic [topic].\nLevel: [level].\nAt the top: a title, space for name and class, the time, and permitted materials: [dictionary / none].\nInclude: a new reading text of about [150] words with questions, a vocabulary section, a grammar section, and a short writing task.\nAdd a small box of instructions for students, ending with \"Good luck!\".\nOn a separate page, for the teacher only: an answer key and a scoring guide, including the writing task."],
+        ["Short quiz", "Create a [15]-minute quiz for grade [grade] on [topic].\nLevel: [level].\nInclude [10] short items: translating or defining words, completing sentences, and writing 2 sentences. Everything on one page, with space for name and class.\nOn a separate page, for the teacher only: answers."],
+        ["Exit ticket", "Create an exit ticket for the last 5 minutes of an English lesson in grade [grade] on [topic].\nLevel: [level].\nInclude 2 short questions and one sentence to complete: \"I still don't understand...\".\nPut 4 identical tickets on one page, for cutting. Add answers, and what to do in the next lesson if many students made mistakes."],
+        ["Two versions of a test", "Here are my test questions: [paste the questions].\nCreate Version B with the same structure, level and points, but with different sentences and examples.\nShow the answers to both versions side by side, and check that each question has only one correct answer."]
+      ],
+      "Bagrut": [
+        ["Bagrut-style practice", "Create practice for the English Bagrut, [module].\nLevel: [level]. Topic of the text or task: [topic].\nKeep to the structure, question types and length of this module. If you are not sure about them, ask me for a sample exam.\nWrite new material, and don't copy from past exams.\nOn a separate page: a full answer key with explanations."],
+        ["Full mock exam", "Create a full mock exam for the English Bagrut, [module], for grade [grade].\nLevel: [level].\nKeep to the real exam: parts, number of questions, time, points and permitted materials. If you are not sure about the structure, ask me for a sample exam.\nUse a new, original text. On the first page: a title, space for name and class, and instructions like those in the Bagrut.\nIn a separate file or page, for the teacher only: an answer key and a scoring guide."],
+        ["Literature questions", "I teach this literary text: [name of the text and author]. I am attaching or pasting it here: [paste the text].\nMy class: grade [grade], [module]. Level: [level].\nWrite 4 basic comprehension questions, and 3 questions that require higher-order thinking skills. Name the thinking skill used in each one.\nAdd one bridging question that connects the text to background information, and a short model answer for each question.\nBase everything only on the text I gave you."]
+      ],
+      "Lesson plans": [
+        ["Lesson plan", "Create a [45]-minute English lesson plan for grade [grade] on [topic].\nLevel: [level].\nWrite one clear goal: \"By the end of the lesson, students can...\".\nDivide the lesson into a warm-up, presentation, guided practice, free practice and closing, with the time for each part. Include at least 10 minutes in which students speak English.\nAdd questions to check understanding, and an exit ticket."],
+        ["Warm-up ideas", "Suggest 3 different 5-minute warm-ups for an English lesson in grade [grade] on [topic].\nLevel: [level].\nOne word game, one question about everyday life, and one activity in pairs. No special equipment.\nFor each one, write what I say and what the students do."],
+        ["Explain it simply", "Explain [topic] to a grade [grade] student who did not understand it in class.\nLevel: [level].\nUse simple words, one example from everyday life, and a comparison to Hebrew if it helps.\nThen give 3 short questions to check understanding, with answers."]
+      ],
+      "Adapting to levels": [
+        ["One text at three levels", "Here is a text: [paste the text].\nRewrite it at three levels: support, core and challenge. Keep the same topic and main ideas, and change the sentence length, vocabulary and grammar.\nAfter each version, write 4 questions. The questions should allow the whole class to discuss the text together."],
+        ["One exercise at three levels", "Here is an exercise: [paste the exercise].\nWrite it at three levels: support, core and challenge, with the same goal.\nAt the support level, add a word bank, sentence starters or a solved first item. Add answers."],
+        ["For students who finish early", "Create 4 enrichment tasks in English for grade [grade] on [topic], for students who have finished their work.\nThe tasks should require thinking and creativity, not more of the same, and students should be able to do them alone.\nAdd an example or an answer for each task."]
+      ],
+      "Messages": [
+        ["Message to parents", "Write a short, respectful message to the parents of grade [grade] about [test / book / project / event].\nThe details: [date, time, what to bring].\nWrite it in [Hebrew], in a warm and clear tone, up to 5 lines, suitable for WhatsApp."],
+        ["Sensitive talk with a parent", "I am preparing for a talk with a parent about [difficulty in English / absences / behavior], without mentioning names.\nWrite in [Hebrew]: a good opening, 3 points to say and 2 questions to ask the parent.\nKeep a respectful tone, without blame, and suggest a next step."],
+        ["Encouraging feedback", "Write short feedback in simple English for a grade [grade] student, without a name, about their work on [topic].\nWhat was good: [write]. What to improve: [write].\nStart with a strength, continue with one clear step, and end with encouragement. Up to 4 lines."]
+      ]
+    };
+
+    const root = document.getElementById("prompts");
+    const title = document.getElementById("results-title");
+    const types = document.getElementById("types");
+    const find = document.getElementById("find");
+    const stage = document.getElementById("stage");
+    const values = {};
+    const items = [];
+
+    // מרכיב את הפרומפט: הטקסט, סוג הכיתה, תמיכה בעברית, תוכנית הלימודים, העיצוב, והניקוד במבחנים.
+    function compose(category, name, base) {
+      if (category === NO_LAYOUT) return base;
+      const adapting = category === "Adapting to levels";
+      const level = values["level"] && !base.includes("[level]") ? "\nClass level: [level]." : "";
+      const type = values["class type"] && !adapting ? "\nThe class: [class type]." : "";
+      const hebrew = values["Hebrew support"] ? "\nHebrew support: [Hebrew support]." : "";
+      const learned = values["already learned"] ? "\nThe students have already learned: [already learned]. Build on this, and don't rely on grammar they haven't learned yet." : "";
+      return base + level + type + hebrew + learned + (STAGES[category === BAGRUT ? "high" : stage.value] || "") + LAYOUT + (EXAMS.includes(name) ? EXAM : "");
+    }
+
+    function fill(text) { return text.replace(/\[([^\]]+)\]/g, (all, key) => values[key] || all); }
+
+    function draw(item) {
+      item.box.replaceChildren(...item.text().split(/(\[[^\]]+\])/).map(part => {
+        if (!/^\[.*\]$/.test(part)) return part;
+        const mark = document.createElement("mark");
+        const value = values[part.slice(1, -1)];
+        mark.textContent = value || part;
+        if (value) mark.className = "done";
+        return mark;
+      }));
+    }
+
+    async function copy(text) {
+      try { await navigator.clipboard.writeText(text); return true; } catch (e) {
+        const area = document.createElement("textarea");
+        area.value = text;
+        area.style.cssText = "position:fixed;top:0;opacity:0";
+        document.body.append(area);
+        area.select();
+        const ok = document.execCommand("copy");
+        area.remove();
+        return ok;
+      }
+    }
+
+    // שלושה מסכים: סוג, שמות הפרומפטים מהסוג, ופרומפט אחד. הכתובת קובעת מה מוצג, וכפתור "חזרה" בדפדפן עובד.
+    const go = (...parts) => { location.hash = parts.map(encodeURIComponent).join("/"); };
+
+    function list(found, withTag) {
+      document.getElementById("names").replaceChildren(...found.map(i => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.append(i.name);
+        if (withTag) {
+          const tag = document.createElement("span");
+          tag.className = "tag";
+          tag.textContent = i.category;
+          b.append(tag);
+        }
+        b.addEventListener("click", () => go(i.category, i.name));
+        return b;
+      }));
+    }
+
+    function show(moved) {
+      const [category, name] = location.hash.slice(1).split("/").map(decodeURIComponent);
+      const type = PROMPTS[category] ? category : "";
+      const one = type && items.find(i => i.category === type && i.name === name);
+      const words = type ? [] : find.value.trim().split(/\s+/).filter(Boolean);
+      const found = words.length ? items.filter(i => words.every(w => i.search.includes(w.toLowerCase()))) : [];
+      document.getElementById("step-type").hidden = !!type;
+      document.getElementById("intro").hidden = !!type;
+      document.querySelector(".hero").hidden = !!type;
+      const about = document.getElementById("about");
+      about.hidden = !type || !!one;
+      about.textContent = ABOUT[type] || "";
+      document.getElementById("step-details").hidden = !one || type === NO_LAYOUT && !/\[(grade|topic)\]/.test(one.text());
+      document.querySelectorAll("#step-details label").forEach(label => {
+        // בהודעות מציגים רק כיתה ונושא, ומודול רק כשהוא מופיע בפרומפט.
+        const key = (label.querySelector("[data-field]") || { dataset: {} }).dataset.field;
+        label.hidden = type === NO_LAYOUT ? !one || !one.text().includes(`[${key}]`) : key === "module" && type !== BAGRUT && stage.value !== "high";
+      });
+      document.querySelector("#step-details .small").hidden = type === NO_LAYOUT;
+      document.getElementById("back").hidden = !type;
+      items.forEach(i => { i.node.hidden = i !== one; });
+      list(one ? [] : type ? items.filter(i => i.category === type) : found, !type);
+      title.hidden = !type && !words.length;
+      title.textContent = one ? one.name : type || (found.length ? `Found: ${found.length}` : "No prompt found. Try another word, or choose a type above.");
+      if (moved) { window.scrollTo(0, 0); if (type) title.focus({ preventScroll: true }); }
+    }
+
+    document.getElementById("back").addEventListener("click", () => {
+      const [category, name] = location.hash.slice(1).split("/").map(decodeURIComponent);
+      name ? go(category) : go();
+    });
+
+    for (const [category, prompts] of Object.entries(PROMPTS)) {
+      const chip = document.createElement("button");
+      chip.type = "button";
+      const about = document.createElement("small");
+      about.textContent = ABOUT[category] || "";
+      const icon = document.createElement("span");
+      icon.className = "icon";
+      icon.setAttribute("aria-hidden", "true");
+      icon.textContent = ICONS[category] || "✏️";
+      const words = document.createElement("span");
+      words.append(category, about);
+      chip.append(icon, words);
+      chip.addEventListener("click", () => { find.value = ""; go(category); });
+      types.append(chip);
+      for (const [name, base] of prompts) {
+        const node = document.createElement("article");
+        node.className = "pick";
+        node.hidden = true;
+        const box = document.createElement("p");
+        box.className = "prompt-text";
+        const button = document.createElement("button");
+        button.className = "copy";
+        button.type = "button";
+        button.textContent = "Copy";
+        button.setAttribute("aria-label", `Copy: ${name}`);
+        const text = () => compose(category, name, base);
+        button.addEventListener("click", async () => {
+          const ok = await copy(fill(text()));
+          button.textContent = ok ? "Copied ✓" : "Not copied. Select the text and copy it";
+          button.classList.toggle("ok", ok);
+          setTimeout(() => { button.textContent = "Copy"; button.classList.remove("ok"); }, 2200);
+        });
+        node.append(button, box);
+        root.append(node);
+        const item = { category, name, text, box, node, search: `${category} ${name} ${base} ${category === "Reading" ? "unseen comprehension" : ""}`.toLowerCase() };
+        items.push(item);
+        draw(item);
+      }
+    }
+
+    document.querySelectorAll("[data-field]").forEach(input => input.addEventListener("input", () => {
+      values[input.dataset.field] = input.value.trim();
+      if (input.dataset.field === "grade") {
+        // בוחר תוכנית לימודים לפי הכיתה (במספר או באות). אפשר לשנות ידנית.
+        const g = input.value.replace(/כיתה|grade|[^א-ת\d]/gi, "");
+        stage.value = /^([ג-ט]|[3-9])$/.test(g) ? "school" : /^(י|יא|יב|10|11|12)$/.test(g) ? "high" : "";
+        show();
+      }
+      items.forEach(draw);
+    }));
+    stage.addEventListener("change", () => { items.forEach(draw); show(); });
+    find.addEventListener("input", () => show());
+    window.addEventListener("hashchange", () => show(true));
+
+    // אפשר לקשר ישירות לסוג או לפרומפט, למשל prompts-english.html#Bagrut
+    show();
+  </script>
+</body>
+</html>
