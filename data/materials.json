@@ -5291,5 +5291,14 @@
     "title": "דף עבודה – ישרים מקבילים וטרפז: חישוב והוכחה, עם בנק משפטים (כולל פתרונות)",
     "type": "worksheet",
     "file": "materials/9/9-parallel-lines-trapezoid-worksheet.pdf"
+  },
+  {
+    "grade": "8",
+    "level": "a",
+    "domain": "algebra",
+    "topic": "פונקציה קווית ושיפוע",
+    "title": "פונקציה קווית – מציאת משוואה לפי שיפוע ונקודה ולפי שתי נקודות, וקצב שינוי: בריכה ומונית (כולל פתרונות)",
+    "type": "worksheet",
+    "file": "materials/8/a/linear-find-equation-rate.pdf"
   }
 ]
