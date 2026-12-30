@@ -15,7 +15,10 @@
     .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
     .fields label { font-weight: 500; }
     .fields input, .fields select { display: block; width: 100%; margin-top: 4px; padding: 10px 14px; font: inherit; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--text); }
-    .fields input:focus, .fields select:focus { outline: 2px solid var(--primary); }
+    .fields textarea { display: block; width: 100%; margin-top: 4px; padding: 10px 14px; font: inherit; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); color: var(--text); resize: vertical; }
+    .fields .wide { grid-column: 1 / -1; }
+    .fields .wide[hidden] { display: none; }
+    .fields input:focus, .fields select:focus, .fields textarea:focus { outline: 2px solid var(--primary); }
     .warn { background: #fff4e5; border-inline-start: 4px solid #d98a1c; border-radius: 8px; padding: 10px 16px; margin-bottom: 16px; }
     .warn p { margin: 4px 0; }
     .prompt-text { white-space: pre-line; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; margin: 0 0 12px; }
@@ -110,6 +113,7 @@
           <option value="middle">חטיבת ביניים: לפי פריסת ההוראה</option>
           <option value="high">תיכון: לפי מיקוד הבגרות</option>
         </select></label>
+        <label class="wide" id="prior">נושאים קודמים שנלמדו (לא חובה)<textarea data-field="נושאים קודמים" rows="2" placeholder="למשל: מספרים מכוונים, ביטויים אלגבריים, משוואות עם נעלם אחד"></textarea></label>
       </div>
       <p class="muted small">חטיבת ביניים או תיכון? כדאי להוריד את הפריסה או את המיקוד מ<a href="https://pop.education.gov.il" target="_blank" rel="noopener noreferrer">המרחב הפדגוגי של משרד החינוך</a> ולצרף את הקובץ לשיחה. כך התוצאה מדויקת הרבה יותר.</p>
     </section>
@@ -125,7 +129,7 @@
       <summary>פעם ראשונה עם בינה מלאכותית? כך עושים</summary>
       <ol class="steps">
         <li>בוחרים מה להכין, ואז את הפרומפט שמתאים.</li>
-        <li>ממלאים כיתה, נושא ורמה, ולוחצים "העתקה".</li>
+        <li>ממלאים כיתה, נושא ורמה, ואם רוצים גם נושאים קודמים שנלמדו, ולוחצים "העתקה".</li>
         <li>נכנסים לכלי בינה מלאכותית, מדביקים, משלימים את מה שנשאר בסוגריים ושולחים.</li>
         <li>לא יצא טוב? כותבים מה לשנות: "קל יותר", "קצר יותר", "עוד שתי שאלות".</li>
       </ol>
@@ -185,7 +189,7 @@
         ["מתכונת מלאה", "הכן מבחן מתכונת ב[מקצוע] לכיתה [כיתה].\nרמה: [רמה].\nשמור על המבנה של השאלון האמיתי: פרקים, מספר שאלות לבחירה, משך הבחינה, ניקוד וחומר עזר מותר. אם אינך בטוח במבנה, בקש ממני שאלון לדוגמה.\nבעמוד הראשון: כותרת, מקום לשם ולכיתה, והנחיות לנבחנים כמו בבגרות.\nבקובץ או בעמוד נפרד, למורה בלבד: פתרון מלא ומחוון ניקוד."]
       ],
       "מערך שיעור": [
-        ["מערך שיעור", "הכן מערך שיעור של [45] דקות ב[מקצוע] לכיתה [כיתה] בנושא [נושא].\nהתלמידים כבר יודעים: [מה למדו].\nחלק לפתיחה, הקניה, תרגול וסיכום, עם זמן לכל חלק.\nהוסף שתי שאלות לדיון וכרטיס יציאה."],
+        ["מערך שיעור", "הכן מערך שיעור של [45] דקות ב[מקצוע] לכיתה [כיתה] בנושא [נושא].\nהתלמידים כבר יודעים: [נושאים קודמים].\nחלק לפתיחה, הקניה, תרגול וסיכום, עם זמן לכל חלק.\nהוסף שתי שאלות לדיון וכרטיס יציאה."],
         ["פתיחה שמעוררת עניין", "הצע 3 פתיחות שונות של 5 דקות לשיעור ב[מקצוע] בכיתה [כיתה] בנושא [נושא].\nאחת עם חידה, אחת מחיי היומיום ואחת עם פעילות בזוגות.\nבלי ציוד מיוחד. לכל פתיחה כתוב מה אני אומר/ת ומה התלמידים עושים."],
         ["להסביר בפשטות", "הסבר את הנושא [נושא] לתלמיד/ה בכיתה [כיתה] שלא הבין/ה בשיעור.\nהשתמש בדוגמה אחת מהחיים ובשפה פשוטה.\nאחר כך תן 3 שאלות קצרות לבדיקת הבנה, עם תשובות."]
       ],
@@ -213,10 +217,12 @@
     function compose(category, name, base) {
       if (category === NO_RTL) return base;
       const level = values["רמה"] && !base.includes("[רמה]") && category !== "התאמה לרמות" ? "\nרמת הכיתה: [רמה]." : "";
-      return base + level + (STAGES[category === BAGRUT ? "high" : stage.value] || "") + RTL + (EXAMS.includes(name) ? EXAM : "");
+      // נוספת רק אם המורה מילא/ה נושאים קודמים, ורק אם הפרומפט לא מזכיר אותם בעצמו.
+      const prior = values["נושאים קודמים"] ? (base.includes("[נושאים קודמים]") ? "" : "\nנושאים קודמים שהתלמידים כבר למדו: [נושאים קודמים].") + "\nאפשר להסתמך על הנושאים הקודמים ולשלב אותם כשזה מתאים. אל תשתמש בשיטות או במושגים שהתלמידים עדיין לא למדו." : "";
+      return base + level + prior + (STAGES[category === BAGRUT ? "high" : stage.value] || "") + RTL + (EXAMS.includes(name) ? EXAM : "");
     }
 
-    function fill(text) { return text.replace(/\[(מקצוע|כיתה|נושא|רמה)\]/g, (all, key) => values[key] || all); }
+    function fill(text) { return text.replace(/\[(מקצוע|כיתה|נושאים קודמים|נושא|רמה)\]/g, (all, key) => values[key] || all); }
 
     function draw(item) {
       item.box.replaceChildren(...item.text().split(/(\[[^\]]+\])/).map(part => {
@@ -274,6 +280,7 @@
       about.hidden = !type || !!one;
       about.textContent = ABOUT[type] || "";
       document.getElementById("step-details").hidden = !one || type === NO_RTL && !/\[(מקצוע|כיתה|נושא)\]/.test(one.text());
+      document.getElementById("prior").hidden = type === NO_RTL;
       document.getElementById("back").hidden = !type;
       items.forEach(i => { i.node.hidden = i !== one; });
       list(one ? [] : type ? items.filter(i => i.category === type) : found, !type);
