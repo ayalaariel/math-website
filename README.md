@@ -32,3 +32,5 @@ https://ayalaariel.github.io/math-website/
 סוגים: summary, worksheet, quiz (בוחן), exam (מבחן), solution, presentation, video, link, game (משחק).
 
 בדף של כל כיתה/רמה יש לשוניות: חומרי לימוד, מצגות (`presentation`), משחקים (`game`), ומבחנים ובחנים (`quiz`, `exam`, `summer`). כל חומר נכנס ללשונית לפי ה-`type` שלו, ובתוכה מסודר לפי תחום ונושא.
+
+חומרים עם `"source": "external"` מוסתרים מהמבקרים. כדי לראות אותם נכנסים לכתובת עם `?all`: https://ayalaariel.github.io/math-website/?all

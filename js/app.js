@@ -373,12 +373,14 @@ function assessmentRubrics(all) {
 // לשוניות בדף של כל כיתה/רמה: חומרי לימוד, מצגות, משחקים, מבחנים ובחנים
 // חומרים ממקורות אחרים (source: "external") מוצגים רק בלשונית נפרדת משלהם
 const own = m => m.source !== "external";
+// הם מוסתרים מהמבקרים. בכתובת עם ?all (לפני ה-#) רואים גם אותם.
+const SHOW_ALL = new URLSearchParams(location.search).has("all");
 const LEVEL_TABS = [
   { id: "", title: "חומרי לימוד", icon: "📚", test: m => own(m) && !["presentation", "game", "quiz", "exam", "summer"].includes(m.type) },
   { id: "presentations", title: "מצגות", icon: "🖥️", test: m => own(m) && m.type === "presentation" },
   { id: "games", title: "משחקים", icon: "🎲", test: m => own(m) && m.type === "game" },
   { id: "tests", title: "מבחנים ובחנים", icon: "📝", test: m => own(m) && ["quiz", "exam", "summer"].includes(m.type) },
-  { id: "other", title: "ממקורות אחרים", icon: "📂", test: m => !own(m) },
+  ...(SHOW_ALL ? [{ id: "other", title: "ממקורות אחרים", icon: "📂", test: m => !own(m) }] : []),
 ];
 
 function groupedContent(level, items, emptyText) {
@@ -516,6 +518,6 @@ window.addEventListener("hashchange", route);
 
 fetch("data/materials.json", { cache: "no-cache" })
   .then(r => r.json())
-  .then(data => { MATERIALS = data; })
+  .then(data => { MATERIALS = SHOW_ALL ? data : data.filter(own); })
   .catch(() => { MATERIALS = []; })
   .finally(route);
