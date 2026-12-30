@@ -5273,5 +5273,23 @@
     "title": "פונקציה קווית – מהמשוואה לגרף, פתרונות",
     "type": "solution",
     "file": "materials/8/a/linear-equation-to-graph-solutions.pdf"
+  },
+  {
+    "grade": "8",
+    "level": "b",
+    "domain": "algebra",
+    "topic": "פונקציה קווית ושיפוע",
+    "title": "דף עבודה – פונקציה קווית: שיפוע, חיתוך עם ציר y, טבלת ערכים וגרפים (כולל פתרונות)",
+    "type": "worksheet",
+    "file": "materials/8/8-linear-function-worksheet-b.pdf"
+  },
+  {
+    "grade": "9",
+    "level": "a",
+    "domain": "geometry",
+    "topic": "מרובעים: מקבילית, מלבן, מעוין, ריבוע, טרפז",
+    "title": "דף עבודה – ישרים מקבילים וטרפז: חישוב והוכחה, עם בנק משפטים (כולל פתרונות)",
+    "type": "worksheet",
+    "file": "materials/9/9-parallel-lines-trapezoid-worksheet.pdf"
   }
 ]
